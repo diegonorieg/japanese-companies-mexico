@@ -1,0 +1,6 @@
+folium
+jupyter
+matplotlib
+openpyxl
+pandas>=2.0
+seaborn

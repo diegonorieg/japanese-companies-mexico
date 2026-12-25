@@ -1,0 +1,10 @@
+﻿planta_id,marca,planta,municipio,estado,lat,lon,inicio,nota
+1,Nissan,Aguascalientes A1,Aguascalientes,Aguascalientes,21.817,-102.283,1992,
+2,Nissan,Aguascalientes A2,Aguascalientes,Aguascalientes,21.756,-102.262,2013,
+3,Nissan,COMPAS (con Mercedes-Benz),Aguascalientes,Aguascalientes,21.737,-102.29,2017,Joint venture; verificar estatus
+4,Nissan,CIVAC,Jiutepec,Morelos,18.888,-99.168,1966,Cierre anunciado en 2025; verificar estatus
+5,Toyota,TMMBC,Tecate,Baja California,32.551,-116.585,2004,Pickups Tacoma
+6,Toyota,TMMGT,Apaseo el Grande,Guanajuato,20.553,-100.687,2019,Pickups Tacoma
+7,Honda,Celaya,Celaya,Guanajuato,20.523,-100.878,2014,
+8,Honda,El Salto,El Salto,Jalisco,20.519,-103.181,1995,Motocicletas y partes; verificar líneas de autos
+9,Mazda,Salamanca (MMVO),Salamanca,Guanajuato,20.572,-101.197,2014,

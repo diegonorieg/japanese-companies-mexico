@@ -1,0 +1,352 @@
+﻿planta_id,marca,planta,empresa_id,empresa,matriz,anio_llegada,distancia_km
+1,Nissan,Aguascalientes A1,2,"INDUSTRIA DE ASIENTO SUPERIOR, S.A. DE C.V.",株式会社タチエス,1991,16.7
+1,Nissan,Aguascalientes A1,3,"SANOH INDUSTRIAL DE MEXICO, S.A. DE C.V.",三桜工業株式会社,1991,16.7
+1,Nissan,Aguascalientes A1,4,"YOROZU MEXICANA, S.A. DE C.V.",株式会社ヨロズ,1993,25.5
+1,Nissan,Aguascalientes A1,5,"Sistemas de Arneses K&S Mexicana, S.A. de C.V.",住友電装株式会社,1996,25.5
+1,Nissan,Aguascalientes A1,6,"SAN-S MEXICANA, S.A. DE C.V.",サンエス工業株式会社,1997,23.6
+1,Nissan,Aguascalientes A1,7,"CALSONICKANSEI MEXICANA, S. DE R.L. DE C.V.",マレリホールディングス株式会社,1997,16.7
+1,Nissan,Aguascalientes A1,8,"ADVANCED COMPOSITES MEXICANA, S.A. DE C.V.",三井化学株式会社,1994,22.2
+1,Nissan,Aguascalientes A1,9,"JATCO MEXICO, S.A. DE C.V.",ジヤトコ株式会社,2003,9.2
+1,Nissan,Aguascalientes A1,10,"DAI NIPPON TORYO MEXICANA, S.A. DE C.V.",大日本塗料株式会社,2003,25.5
+1,Nissan,Aguascalientes A1,11,"UNIPRES MEXICANA, S.A. DE C.V.",ユニプレス株式会社,2004,22.2
+1,Nissan,Aguascalientes A1,12,"SEWS MEXICO, S.A. DE C.V.",住友電装株式会社,2004,25.5
+1,Nissan,Aguascalientes A1,13,Nissan trading Corporation Americas Mexico Branch,日産トレーディング株式会社,2005,11.8
+1,Nissan,Aguascalientes A1,14,"NIFAST MEXICANA, S.A. DE C.V.",株式会社メタルワン,2006,16.3
+1,Nissan,Aguascalientes A1,15,"Productos Doblados de México, S.A. DE C.V. (PRODOMEX)",,2006,19.1
+1,Nissan,Aguascalientes A1,16,"SAKAIYA DE MEXICO, S.A. DE C.V.",株式会社サカイヤ,2007,23.6
+1,Nissan,Aguascalientes A1,17,"E&H PRECISION DE MEXICO, S.A. DE C.V.",平岡産業株式会社,2010,21.1
+1,Nissan,Aguascalientes A1,18,"EXEDY DYNAX MEXICO, S.A. DE C.V.",株式会社エクセディ,2010,9.2
+1,Nissan,Aguascalientes A1,19,"SUMITOMO ELECTRIC HARDMETAL DE MEXICO, S.A. DE C.V.",住友電工ハードメタル株式会社,2010,16.1
+1,Nissan,Aguascalientes A1,21,"KITAGAWA MEXICO, S.A. DE C.V.",株式会社北川鉄工所,2012,5.6
+1,Nissan,Aguascalientes A1,22,"TOHKEN THERMO MEXICANA, S.A. DE C.V.",株式会社東研サーモテック,2012,9.2
+1,Nissan,Aguascalientes A1,23,"KYOEI TECHSEED MEXICO, S.A. DE C.V.",株式会社共栄テクシード,2012,9.2
+1,Nissan,Aguascalientes A1,24,"TK MINTH MEXICO, S.A. de C.V.",東海興業株式会社,2012,5.6
+1,Nissan,Aguascalientes A1,25,"SHOSHIBA MEXICANA, S.A. DE C.V.",株式会社 昭芝製作所,2012,5.6
+1,Nissan,Aguascalientes A1,26,"MI METAL PROCESSING MEXICANA, S.A. DE C.V.",伊藤忠丸紅鉄鋼株式会社,2012,25.2
+1,Nissan,Aguascalientes A1,27,"TF-METAL MEXICO, S.A. DE C.V.",株式会社TF-METAL,2012,25.2
+1,Nissan,Aguascalientes A1,28,"TACHI-S ENGINEERING LATIN AMERICA, S.A. DE C.V.",株式会社タチエス,2013,16.7
+1,Nissan,Aguascalientes A1,29,"HOWA MEXICO, S.A. DE C.V.",株式会社HOWA,2013,9.2
+1,Nissan,Aguascalientes A1,30,"BEYONZ MEXICANA, S.A. DE C.V.",期待をこえるテクノロジーBeyonz,2013,22.2
+1,Nissan,Aguascalientes A1,31,"MOLITEC STEEL MEXICO, S.A. DE C.V.",モリテックスチール株式会社,2013,36.1
+1,Nissan,Aguascalientes A1,32,"TRIX INDUSTRIAL DE MEXICO, S.A. DE C.V.",トリックス株式会社,2013,16.7
+1,Nissan,Aguascalientes A1,33,"SUNCALL TECHNOLOGIES MEXICO, S.A. DE C.V.",サンコール株式会社,2013,25.2
+1,Nissan,Aguascalientes A1,34,"ASAHI SHO-KO-SHA MEXICO, S.A. DE C.V.",株式会社 旭商工社,2013,8.8
+1,Nissan,Aguascalientes A1,35,"DNT KANSAI MEXICANA, S.A. DE C.V.",大日本塗料株式会社,2013,25.5
+1,Nissan,Aguascalientes A1,37,"ATSUMITEC DE MEXICO, S.A. DE C.V.",株式会社アツミテック,2014,16.3
+1,Nissan,Aguascalientes A1,38,"GOHSYU MEXICANA, S.A. DE C.V.",株式会社 ゴーシュー,2014,25.2
+1,Nissan,Aguascalientes A1,39,"Riken México, S.A. DE. C.V.",株式会社 リケン,2014,9.2
+1,Nissan,Aguascalientes A1,40,"KUROTA MEXICO,S.A. DE C.V.",株式会社黒田精機製作所,2014,5.6
+1,Nissan,Aguascalientes A1,41,"MABUCHI MOTOR MEXICO, S.A. DE C.V.",マブチモーター株式会社,2014,22.2
+1,Nissan,Aguascalientes A1,42,"HS POWER SPRING MEXICO, S.A. DE C.V.",速水発条株式会社,2014,23.6
+1,Nissan,Aguascalientes A1,44,"NETUREN MEXICO, S.A. DE C.V.",高周波熱錬株式会社,2015,5.6
+1,Nissan,Aguascalientes A1,45,"SAN EN MEXICO, S.A. DE C.V.",三遠機材株式会社,2015,5.6
+1,Nissan,Aguascalientes A1,46,"ISEWAN DE MEXICO, S.A. DE C.V.",伊勢湾海運株式会社,2015,22.2
+1,Nissan,Aguascalientes A1,47,"MSSC MFG MEXICANA, S.A. DE C.V.",三菱製鋼株式会社,2016,10.1
+1,Nissan,Aguascalientes A1,48,"KOTANI MEXICO, S.A. DE C.V.",株式会社 コタニ,2017,3.1
+1,Nissan,Aguascalientes A1,49,"OROTEX INDUSTRIAL DE AGUASCALIENTES, S. DE R.L. DE C.V.",イイダ産業株式会社,2017,3.1
+1,Nissan,Aguascalientes A1,50,"MARELLI MEXICANA, S.A. DE C.V.",日本ラジエーター製造株式会社,2019,25.2
+1,Nissan,Aguascalientes A1,51,"KURABE MEXICO INDUSTRIAL, S.A. DE C.V.",株式会社クラベ,2021,23.6
+1,Nissan,Aguascalientes A1,208,"SHONAN MEXICO, S.A. DE C.V.",湘南,2016,3.1
+1,Nissan,Aguascalientes A1,739,SISTEMAS ARNESES K&S Mexicana,住友電装株式会社,2014,25.5
+2,Nissan,Aguascalientes A2,2,"INDUSTRIA DE ASIENTO SUPERIOR, S.A. DE C.V.",株式会社タチエス,1991,23.4
+2,Nissan,Aguascalientes A2,3,"SANOH INDUSTRIAL DE MEXICO, S.A. DE C.V.",三桜工業株式会社,1991,23.4
+2,Nissan,Aguascalientes A2,4,"YOROZU MEXICANA, S.A. DE C.V.",株式会社ヨロズ,1993,32.4
+2,Nissan,Aguascalientes A2,5,"Sistemas de Arneses K&S Mexicana, S.A. de C.V.",住友電装株式会社,1996,32.4
+2,Nissan,Aguascalientes A2,6,"SAN-S MEXICANA, S.A. DE C.V.",サンエス工業株式会社,1997,30.2
+2,Nissan,Aguascalientes A2,7,"CALSONICKANSEI MEXICANA, S. DE R.L. DE C.V.",マレリホールディングス株式会社,1997,23.4
+2,Nissan,Aguascalientes A2,8,"ADVANCED COMPOSITES MEXICANA, S.A. DE C.V.",三井化学株式会社,1994,29.0
+2,Nissan,Aguascalientes A2,9,"JATCO MEXICO, S.A. DE C.V.",ジヤトコ株式会社,2003,6.6
+2,Nissan,Aguascalientes A2,10,"DAI NIPPON TORYO MEXICANA, S.A. DE C.V.",大日本塗料株式会社,2003,32.4
+2,Nissan,Aguascalientes A2,11,"UNIPRES MEXICANA, S.A. DE C.V.",ユニプレス株式会社,2004,29.0
+2,Nissan,Aguascalientes A2,12,"SEWS MEXICO, S.A. DE C.V.",住友電装株式会社,2004,32.4
+2,Nissan,Aguascalientes A2,13,Nissan trading Corporation Americas Mexico Branch,日産トレーディング株式会社,2005,15.4
+2,Nissan,Aguascalientes A2,14,"NIFAST MEXICANA, S.A. DE C.V.",株式会社メタルワン,2006,23.4
+2,Nissan,Aguascalientes A2,15,"Productos Doblados de México, S.A. DE C.V. (PRODOMEX)",,2006,25.8
+2,Nissan,Aguascalientes A2,16,"SAKAIYA DE MEXICO, S.A. DE C.V.",株式会社サカイヤ,2007,30.2
+2,Nissan,Aguascalientes A2,17,"E&H PRECISION DE MEXICO, S.A. DE C.V.",平岡産業株式会社,2010,28.2
+2,Nissan,Aguascalientes A2,18,"EXEDY DYNAX MEXICO, S.A. DE C.V.",株式会社エクセディ,2010,6.6
+2,Nissan,Aguascalientes A2,19,"SUMITOMO ELECTRIC HARDMETAL DE MEXICO, S.A. DE C.V.",住友電工ハードメタル株式会社,2010,22.5
+2,Nissan,Aguascalientes A2,21,"KITAGAWA MEXICO, S.A. DE C.V.",株式会社北川鉄工所,2012,12.2
+2,Nissan,Aguascalientes A2,22,"TOHKEN THERMO MEXICANA, S.A. DE C.V.",株式会社東研サーモテック,2012,6.6
+2,Nissan,Aguascalientes A2,23,"KYOEI TECHSEED MEXICO, S.A. DE C.V.",株式会社共栄テクシード,2012,6.6
+2,Nissan,Aguascalientes A2,24,"TK MINTH MEXICO, S.A. de C.V.",東海興業株式会社,2012,12.2
+2,Nissan,Aguascalientes A2,25,"SHOSHIBA MEXICANA, S.A. DE C.V.",株式会社 昭芝製作所,2012,12.2
+2,Nissan,Aguascalientes A2,26,"MI METAL PROCESSING MEXICANA, S.A. DE C.V.",伊藤忠丸紅鉄鋼株式会社,2012,31.6
+2,Nissan,Aguascalientes A2,27,"TF-METAL MEXICO, S.A. DE C.V.",株式会社TF-METAL,2012,31.6
+2,Nissan,Aguascalientes A2,28,"TACHI-S ENGINEERING LATIN AMERICA, S.A. DE C.V.",株式会社タチエス,2013,23.4
+2,Nissan,Aguascalientes A2,29,"HOWA MEXICO, S.A. DE C.V.",株式会社HOWA,2013,6.6
+2,Nissan,Aguascalientes A2,30,"BEYONZ MEXICANA, S.A. DE C.V.",期待をこえるテクノロジーBeyonz,2013,29.0
+2,Nissan,Aguascalientes A2,31,"MOLITEC STEEL MEXICO, S.A. DE C.V.",モリテックスチール株式会社,2013,35.9
+2,Nissan,Aguascalientes A2,32,"TRIX INDUSTRIAL DE MEXICO, S.A. DE C.V.",トリックス株式会社,2013,23.4
+2,Nissan,Aguascalientes A2,33,"SUNCALL TECHNOLOGIES MEXICO, S.A. DE C.V.",サンコール株式会社,2013,31.6
+2,Nissan,Aguascalientes A2,34,"ASAHI SHO-KO-SHA MEXICO, S.A. DE C.V.",株式会社 旭商工社,2013,15.5
+2,Nissan,Aguascalientes A2,35,"DNT KANSAI MEXICANA, S.A. DE C.V.",大日本塗料株式会社,2013,32.4
+2,Nissan,Aguascalientes A2,37,"ATSUMITEC DE MEXICO, S.A. DE C.V.",株式会社アツミテック,2014,23.4
+2,Nissan,Aguascalientes A2,38,"GOHSYU MEXICANA, S.A. DE C.V.",株式会社 ゴーシュー,2014,31.6
+2,Nissan,Aguascalientes A2,39,"Riken México, S.A. DE. C.V.",株式会社 リケン,2014,6.6
+2,Nissan,Aguascalientes A2,40,"KUROTA MEXICO,S.A. DE C.V.",株式会社黒田精機製作所,2014,12.2
+2,Nissan,Aguascalientes A2,41,"MABUCHI MOTOR MEXICO, S.A. DE C.V.",マブチモーター株式会社,2014,29.0
+2,Nissan,Aguascalientes A2,42,"HS POWER SPRING MEXICO, S.A. DE C.V.",速水発条株式会社,2014,30.2
+2,Nissan,Aguascalientes A2,44,"NETUREN MEXICO, S.A. DE C.V.",高周波熱錬株式会社,2015,12.2
+2,Nissan,Aguascalientes A2,45,"SAN EN MEXICO, S.A. DE C.V.",三遠機材株式会社,2015,12.2
+2,Nissan,Aguascalientes A2,46,"ISEWAN DE MEXICO, S.A. DE C.V.",伊勢湾海運株式会社,2015,29.0
+2,Nissan,Aguascalientes A2,47,"MSSC MFG MEXICANA, S.A. DE C.V.",三菱製鋼株式会社,2016,3.3
+2,Nissan,Aguascalientes A2,48,"KOTANI MEXICO, S.A. DE C.V.",株式会社 コタニ,2017,4.2
+2,Nissan,Aguascalientes A2,49,"OROTEX INDUSTRIAL DE AGUASCALIENTES, S. DE R.L. DE C.V.",イイダ産業株式会社,2017,4.2
+2,Nissan,Aguascalientes A2,50,"MARELLI MEXICANA, S.A. DE C.V.",日本ラジエーター製造株式会社,2019,31.6
+2,Nissan,Aguascalientes A2,51,"KURABE MEXICO INDUSTRIAL, S.A. DE C.V.",株式会社クラベ,2021,30.2
+2,Nissan,Aguascalientes A2,208,"SHONAN MEXICO, S.A. DE C.V.",湘南,2016,4.2
+2,Nissan,Aguascalientes A2,739,SISTEMAS ARNESES K&S Mexicana,住友電装株式会社,2014,32.4
+2,Nissan,Aguascalientes A2,948,"UMC ELECTRONICS MEXICO, S.A. DE C.V.",ユー・エム・シー・エレクトロニクス株式会社,2016,48.8
+3,Nissan,COMPAS (con Mercedes-Benz),2,"INDUSTRIA DE ASIENTO SUPERIOR, S.A. DE C.V.",株式会社タチエス,1991,25.6
+3,Nissan,COMPAS (con Mercedes-Benz),3,"SANOH INDUSTRIAL DE MEXICO, S.A. DE C.V.",三桜工業株式会社,1991,25.6
+3,Nissan,COMPAS (con Mercedes-Benz),4,"YOROZU MEXICANA, S.A. DE C.V.",株式会社ヨロズ,1993,34.4
+3,Nissan,COMPAS (con Mercedes-Benz),5,"Sistemas de Arneses K&S Mexicana, S.A. de C.V.",住友電装株式会社,1996,34.4
+3,Nissan,COMPAS (con Mercedes-Benz),6,"SAN-S MEXICANA, S.A. DE C.V.",サンエス工業株式会社,1997,32.5
+3,Nissan,COMPAS (con Mercedes-Benz),7,"CALSONICKANSEI MEXICANA, S. DE R.L. DE C.V.",マレリホールディングス株式会社,1997,25.6
+3,Nissan,COMPAS (con Mercedes-Benz),8,"ADVANCED COMPOSITES MEXICANA, S.A. DE C.V.",三井化学株式会社,1994,31.1
+3,Nissan,COMPAS (con Mercedes-Benz),9,"JATCO MEXICO, S.A. DE C.V.",ジヤトコ株式会社,2003,3.7
+3,Nissan,COMPAS (con Mercedes-Benz),10,"DAI NIPPON TORYO MEXICANA, S.A. DE C.V.",大日本塗料株式会社,2003,34.4
+3,Nissan,COMPAS (con Mercedes-Benz),11,"UNIPRES MEXICANA, S.A. DE C.V.",ユニプレス株式会社,2004,31.1
+3,Nissan,COMPAS (con Mercedes-Benz),12,"SEWS MEXICO, S.A. DE C.V.",住友電装株式会社,2004,34.4
+3,Nissan,COMPAS (con Mercedes-Benz),13,Nissan trading Corporation Americas Mexico Branch,日産トレーディング株式会社,2005,18.7
+3,Nissan,COMPAS (con Mercedes-Benz),14,"NIFAST MEXICANA, S.A. DE C.V.",株式会社メタルワン,2006,24.9
+3,Nissan,COMPAS (con Mercedes-Benz),15,"Productos Doblados de México, S.A. DE C.V. (PRODOMEX)",,2006,28.0
+3,Nissan,COMPAS (con Mercedes-Benz),16,"SAKAIYA DE MEXICO, S.A. DE C.V.",株式会社サカイヤ,2007,32.5
+3,Nissan,COMPAS (con Mercedes-Benz),17,"E&H PRECISION DE MEXICO, S.A. DE C.V.",平岡産業株式会社,2010,29.5
+3,Nissan,COMPAS (con Mercedes-Benz),18,"EXEDY DYNAX MEXICO, S.A. DE C.V.",株式会社エクセディ,2010,3.7
+3,Nissan,COMPAS (con Mercedes-Benz),19,"SUMITOMO ELECTRIC HARDMETAL DE MEXICO, S.A. DE C.V.",住友電工ハードメタル株式会社,2010,24.9
+3,Nissan,COMPAS (con Mercedes-Benz),21,"KITAGAWA MEXICO, S.A. DE C.V.",株式会社北川鉄工所,2012,14.4
+3,Nissan,COMPAS (con Mercedes-Benz),22,"TOHKEN THERMO MEXICANA, S.A. DE C.V.",株式会社東研サーモテック,2012,3.7
+3,Nissan,COMPAS (con Mercedes-Benz),23,"KYOEI TECHSEED MEXICO, S.A. DE C.V.",株式会社共栄テクシード,2012,3.7
+3,Nissan,COMPAS (con Mercedes-Benz),24,"TK MINTH MEXICO, S.A. de C.V.",東海興業株式会社,2012,14.4
+3,Nissan,COMPAS (con Mercedes-Benz),25,"SHOSHIBA MEXICANA, S.A. DE C.V.",株式会社 昭芝製作所,2012,14.4
+3,Nissan,COMPAS (con Mercedes-Benz),26,"MI METAL PROCESSING MEXICANA, S.A. DE C.V.",伊藤忠丸紅鉄鋼株式会社,2012,34.1
+3,Nissan,COMPAS (con Mercedes-Benz),27,"TF-METAL MEXICO, S.A. DE C.V.",株式会社TF-METAL,2012,34.1
+3,Nissan,COMPAS (con Mercedes-Benz),28,"TACHI-S ENGINEERING LATIN AMERICA, S.A. DE C.V.",株式会社タチエス,2013,25.6
+3,Nissan,COMPAS (con Mercedes-Benz),29,"HOWA MEXICO, S.A. DE C.V.",株式会社HOWA,2013,3.7
+3,Nissan,COMPAS (con Mercedes-Benz),30,"BEYONZ MEXICANA, S.A. DE C.V.",期待をこえるテクノロジーBeyonz,2013,31.1
+3,Nissan,COMPAS (con Mercedes-Benz),31,"MOLITEC STEEL MEXICO, S.A. DE C.V.",モリテックスチール株式会社,2013,32.6
+3,Nissan,COMPAS (con Mercedes-Benz),32,"TRIX INDUSTRIAL DE MEXICO, S.A. DE C.V.",トリックス株式会社,2013,25.6
+3,Nissan,COMPAS (con Mercedes-Benz),33,"SUNCALL TECHNOLOGIES MEXICO, S.A. DE C.V.",サンコール株式会社,2013,34.1
+3,Nissan,COMPAS (con Mercedes-Benz),34,"ASAHI SHO-KO-SHA MEXICO, S.A. DE C.V.",株式会社 旭商工社,2013,17.8
+3,Nissan,COMPAS (con Mercedes-Benz),35,"DNT KANSAI MEXICANA, S.A. DE C.V.",大日本塗料株式会社,2013,34.4
+3,Nissan,COMPAS (con Mercedes-Benz),37,"ATSUMITEC DE MEXICO, S.A. DE C.V.",株式会社アツミテック,2014,24.9
+3,Nissan,COMPAS (con Mercedes-Benz),38,"GOHSYU MEXICANA, S.A. DE C.V.",株式会社 ゴーシュー,2014,34.1
+3,Nissan,COMPAS (con Mercedes-Benz),39,"Riken México, S.A. DE. C.V.",株式会社 リケン,2014,3.7
+3,Nissan,COMPAS (con Mercedes-Benz),40,"KUROTA MEXICO,S.A. DE C.V.",株式会社黒田精機製作所,2014,14.4
+3,Nissan,COMPAS (con Mercedes-Benz),41,"MABUCHI MOTOR MEXICO, S.A. DE C.V.",マブチモーター株式会社,2014,31.1
+3,Nissan,COMPAS (con Mercedes-Benz),42,"HS POWER SPRING MEXICO, S.A. DE C.V.",速水発条株式会社,2014,32.5
+3,Nissan,COMPAS (con Mercedes-Benz),44,"NETUREN MEXICO, S.A. DE C.V.",高周波熱錬株式会社,2015,14.4
+3,Nissan,COMPAS (con Mercedes-Benz),45,"SAN EN MEXICO, S.A. DE C.V.",三遠機材株式会社,2015,14.4
+3,Nissan,COMPAS (con Mercedes-Benz),46,"ISEWAN DE MEXICO, S.A. DE C.V.",伊勢湾海運株式会社,2015,31.1
+3,Nissan,COMPAS (con Mercedes-Benz),47,"MSSC MFG MEXICANA, S.A. DE C.V.",三菱製鋼株式会社,2016,2.5
+3,Nissan,COMPAS (con Mercedes-Benz),48,"KOTANI MEXICO, S.A. DE C.V.",株式会社 コタニ,2017,6.0
+3,Nissan,COMPAS (con Mercedes-Benz),49,"OROTEX INDUSTRIAL DE AGUASCALIENTES, S. DE R.L. DE C.V.",イイダ産業株式会社,2017,6.0
+3,Nissan,COMPAS (con Mercedes-Benz),50,"MARELLI MEXICANA, S.A. DE C.V.",日本ラジエーター製造株式会社,2019,34.1
+3,Nissan,COMPAS (con Mercedes-Benz),51,"KURABE MEXICO INDUSTRIAL, S.A. DE C.V.",株式会社クラベ,2021,32.5
+3,Nissan,COMPAS (con Mercedes-Benz),208,"SHONAN MEXICO, S.A. DE C.V.",湘南,2016,6.0
+3,Nissan,COMPAS (con Mercedes-Benz),739,SISTEMAS ARNESES K&S Mexicana,住友電装株式会社,2014,34.4
+3,Nissan,COMPAS (con Mercedes-Benz),948,"UMC ELECTRONICS MEXICO, S.A. DE C.V.",ユー・エム・シー・エレクトロニクス株式会社,2016,49.5
+4,Nissan,CIVAC,1053,Nissan CIVAC,日産自動車,1966,9.0
+4,Nissan,CIVAC,1054,"SEKISUI S-LEC MEXICO, S.A. DE C.V.",積水化学工業株式会社,1971,11.8
+5,Toyota,TMMBC,100,"TCL MOKA MANUFACTURING, S.A. DE C.V.",,1998,29.1
+5,Toyota,TMMBC,101,"TOYOTA MOTOR MANUFACTURING DE BAJA CALIFORNIA, S. DE R.L. DE C.V.",トヨタ自動車株式会社,2003,49.4
+5,Toyota,TMMBC,102,KAMIMEX S.A. DE C.V.,上板塑性(株),1994,29.1
+5,Toyota,TMMBC,103,"JFE STEEL DE MEXICO, S.A. DE C.V.",JFEスチール株式会社,2020,47.4
+5,Toyota,TMMBC,104,"SANTOMI, S.A. DE C.V.",富田電機株式会社,1999,31.3
+5,Toyota,TMMBC,105,"HITACHI SISTEMA DE TRANSPORTE MEXICO, S.A. DE C.V.",株式会社日立製作所,1938,40.1
+5,Toyota,TMMBC,106,"MATSUSHITA BATTERY INDUSTRIAL DE BAJA CALIFORNIA, S.A. DE C.V.",トヨタ自動車株式会社公式,1996,22.7
+5,Toyota,TMMBC,107,"Tensho Mexico Corporation, S.A. DE C.V.",天昇電気工業株式会社,2007,47.3
+5,Toyota,TMMBC,108,"CACTUS AUTOMOTIVE SERVICE DE MEXICO, S. DE R.L. DE C.V.",トヨタ自動車株式会社,2010,30.7
+5,Toyota,TMMBC,109,"CAMEX LL, S. DE R.L. DE C.V.",豊田通商株式会社公式,2004,20.0
+5,Toyota,TMMBC,110,"KYOMEX, S.A. DE C.V.",共和工業株式会社,2006,35.1
+5,Toyota,TMMBC,114,"KYOWA KOGYO MEXICO, S. DE R.L. DE C.V.",京和工業株式会社,2012,29.1
+5,Toyota,TMMBC,115,"GMAC MEXICO, S.A. DE C.V.",,2000,40.1
+5,Toyota,TMMBC,116,"TECHNO ASSOCIE DE MEXICO, S.A. DE C.V.",株式会社テクノアソシェ,1999,31.3
+5,Toyota,TMMBC,117,"MPI ENVIRONMENTAL DE MEXICO, S.A. DE C.V.",,1995,44.1
+5,Toyota,TMMBC,118,NH INABATA S. DE R.L DE C.V.,稲畑産業株式会社,2009,20.5
+5,Toyota,TMMBC,119,"OSHITANI INDUSTRIAL MEXICANA, S. DE R.L. DE C.V.",押谷産業株式会社,2014,27.4
+5,Toyota,TMMBC,120,"SUGAMAR ENTERPRISES, S.A. DE C.V.",,2018,35.1
+5,Toyota,TMMBC,121,"TAMURA POWER TECHNOLOGIES DE MEXICO, S.A. DE C.V.",タムラ製作所,2024,29.1
+5,Toyota,TMMBC,122,"TMMBC SERVICIOS, S.A. DE C.V.",トヨタ自動車株式会社,2003,49.4
+6,Toyota,TMMGT,580,HIRSCHMANN AUTOMOTIVE MEXICO S. DE R.L DE C.V.,,1974,46.6
+6,Toyota,TMMGT,581,GKN DRIVELINE CELAYA S.A. DE C.V.,,1979,17.9
+6,Toyota,TMMGT,585,Honda de Mexico S.A. de C.V.,本田技研工業(株),1985,13.5
+6,Toyota,TMMGT,590,"SETEX Automotive Mexico, S.A. de C.V.",(株)タチエス,1991,8.1
+6,Toyota,TMMGT,598,BHTC MEXICOSA DE CV,,1999,43.9
+6,Toyota,TMMGT,600,PINTURA ESTAMPADO Y MONTAJE S.A. DE C.V.,,2002,7.8
+6,Toyota,TMMGT,603,Toyota Motor Sales de Mexico,トヨタ (マツダへの生産委託),2004,5.0
+6,Toyota,TMMGT,612,"G-ONE AUTO PARTS DE MEXICO, S.A. DE C.V.",(株)ジーテクト (株)エイチワン,2011,8.1
+6,Toyota,TMMGT,627,"G-ONE AUTO PARTS DE MEXICO, S.A. DE C.V./ G-TEKT MEXICO CORP. S.A. DE C.V.",ジーテクト,2012,8.1
+6,Toyota,TMMGT,648,Yachiyo Mexico Manufacturing S.A. de C.V.,八千代工業株式会社,2012,3.8
+6,Toyota,TMMGT,650,"Yutaka Robot Systems México, S.A. de C.V.",株式会社ユタカ技研,2012,8.1
+6,Toyota,TMMGT,661,PTS PRECISION TOOLS SERVICE DE MEXICO S.A. DE C.V.,株式会社東陽,2013,8.1
+6,Toyota,TMMGT,684,YUTAKA TECHNOLOGIES DE MEXICO S.A. DE C.V.,株式会社豊電子工業,2014,8.1
+6,Toyota,TMMGT,693,VR MANUFACTURING MEXICO S.A. DE C.V.,ビューテック株式会社,2015,11.7
+6,Toyota,TMMGT,695,AISIN AUTOMATIVE GUANAJUATO SA DE CV,株式会社アイシン,2016,24.2
+6,Toyota,TMMGT,696,AISIN SEIKI,株式会社アイシン,2016,22.2
+6,Toyota,TMMGT,702,"KYOHO TOYOTSU MEXICO, S.A. DE C.V.",株式会社協豊製作所,2016,5.0
+6,Toyota,TMMGT,709,"TOYOTETSU SERVICIOS, S.A. DE C.V.",豊田鉄工株式会社,2016,11.7
+6,Toyota,TMMGT,718,"FTS AUTOMOTIVE MEXICO, S.A. DE C.V.",株式会社fts,2019,13.5
+6,Toyota,TMMGT,719,TOYOTA MOTOR MANUFACTURING DE GUANAJUATO S.A. DE C.V.,トヨタ自動車株式会社,2019,5.0
+6,Toyota,TMMGT,720,"Yorozu Automotive Guanajuato de Mexico, S.A. de C.V. (YAGM)",(株)ヨロズ,2019,8.1
+6,Toyota,TMMGT,733,"TTH AUTOMOTIVE GUANAJUATO, S. DE R.L. DE C.V.",豊田通商株式会社,2013,11.7
+6,Toyota,TMMGT,1147,"ISHIMITSU INDUSTRY MEXICO, S.A. de C.V.",石光工業株式会社,2017,32.0
+6,Toyota,TMMGT,1149,"MC MACHINERY SYSTEMS DE MEXICO, S.A. DE C.V.",三菱商事テクノス,2015,41.5
+6,Toyota,TMMGT,1151,"DAIFUKU DE MEXICO, S.A. DE C.V.",株式会社ダイフク,2013,34.1
+6,Toyota,TMMGT,1152,"AMADA ORII DE MEXICO, S.A. DE C.V.",株式会社アマダプレスシステム,2013,27.5
+6,Toyota,TMMGT,1153,"NISSAN FORKLIFT CORPORATION MEXICO, S.A. DE C.V.",日産自動車株式会社,2012,34.7
+6,Toyota,TMMGT,1158,"S-RIKO DE QUERETARO, S.A. P.I DE C.V.",住友理工株式会社,2021,41.5
+6,Toyota,TMMGT,1162,"KURASHIKI KAKO MEXICANA, S.A. DE C.V.",倉敷化工株式会社,2013,30.5
+6,Toyota,TMMGT,1163,TOYOTA INDUSTRIES COMMERCIAL LEASE S.A.P.I. DE C.V.,株式会社豊田自動織機,2013,31.4
+6,Toyota,TMMGT,1172,"KATAYAMA MEXICO, S.A. DE C.V.",片山工業株式会社,2014,44.6
+6,Toyota,TMMGT,1173,"ALL WORLD MACHINERY SUPPLY, INC",ダイキン工業株式会社,1993,27.3
+6,Toyota,TMMGT,1174,"ENT PRECISION MEXICO, S.A. DE C.V.",エントラスト株式会社,2018,30.5
+6,Toyota,TMMGT,1175,"HAYAKAWA ELECTRONICS DE MEXICO, S.A. DE C.V.",ハヤカワ電線工業株式会社,2019,31.4
+6,Toyota,TMMGT,1179,"FUJI SYSTEMS MEXICO, S.A. DE C.V.",株式会社 不 二,2013,34.1
+6,Toyota,TMMGT,1183,"FURUHASHI DE MEXICO, S.A. DE C.V.",株式会社古橋,2015,33.6
+6,Toyota,TMMGT,1184,"AUTOMANUFACTURAS DE QUERETARO, S.A.P.I. DE C.V.",株式会社共進,2006,41.5
+6,Toyota,TMMGT,1185,"SATO MEXICANA METAL, S. DE R.L. DE C.V.",佐藤金属株式会社,2017,29.4
+6,Toyota,TMMGT,1186,"HI-LEX MEXICANA, S.A. DE C.V.",株式会社ハイレックスコーポレーション,1993,41.5
+6,Toyota,TMMGT,1187,"HI-LEX CONTROLS DE MEXICO, S. DE R.L. DE C.V.",株式会社ハイレックスコーポレーション,1993,31.6
+6,Toyota,TMMGT,1191,"HITACHI AUTOMOTIVE SYSTEMS QUERETARO, S.A. DE C.V.",日立Astemo株式会社,2014,32.0
+6,Toyota,TMMGT,1193,"HC-QUERETARO, S.A. DE C.V.",日立製作所,1994,41.5
+6,Toyota,TMMGT,1200,"F.E.G. DE QUERETARO, S.A. DE C.V.",株式会社エフテック,2012,32.0
+6,Toyota,TMMGT,1209,"NAKAMURA SHINWA ELECTRONICA MEXICANA, S.A. DE C.V.",中村電機工業株式会社,2018,26.2
+6,Toyota,TMMGT,1210,NEATON AUTO MEXICANAM S.A. DE C.V.,日本プラスト株式会社,2010,44.6
+6,Toyota,TMMGT,1216,"SAKUMATOKUSHUKO, S. DE R.L. DE C.V.",佐久間特殊鋼株式会社,2020,33.6
+6,Toyota,TMMGT,1219,"SANSHO MEXICANA, S.A. DE C.V.",三晶株式会社,2012,32.0
+6,Toyota,TMMGT,1220,"SANWA ELECTRONICS MEXICO, S.A. DE C.V.",サンワサプライ株式会社,2015,31.4
+6,Toyota,TMMGT,1225,"S-MEX, S.A. DE C.V.",清水工業株式会社,1998,41.5
+6,Toyota,TMMGT,1228,"STARLITEMEXICO, S.A. DE C.V.",スターライト工業株式会社,2014,33.6
+6,Toyota,TMMGT,1230,"TAIKISHA DE MEXICO, S.A. DE C.V.",株式会社 大気社,1990,34.1
+6,Toyota,TMMGT,1234,"TOKYO ZAIRYO MEXICO, S.A. DE C.V.",東京材料株式会社,2014,34.1
+6,Toyota,TMMGT,1237,"TOYO AUTOMOTIVE PARTS DE MEXICO, S.A. DE C.V.",TOYO TIRE株式会社,2013,41.5
+6,Toyota,TMMGT,1240,"YOKOHAMA TIRE MEXICO, S. DE R.L. DE C.V.",横浜ゴム株式会社,2013,34.1
+7,Honda,Celaya,581,GKN DRIVELINE CELAYA S.A. DE C.V.,,1979,4.7
+7,Honda,Celaya,585,Honda de Mexico S.A. de C.V.,本田技研工業(株),1985,7.7
+7,Honda,Celaya,590,"SETEX Automotive Mexico, S.A. de C.V.",(株)タチエス,1991,26.5
+7,Honda,Celaya,600,PINTURA ESTAMPADO Y MONTAJE S.A. DE C.V.,,2002,12.3
+7,Honda,Celaya,603,Toyota Motor Sales de Mexico,トヨタ (マツダへの生産委託),2004,25.1
+7,Honda,Celaya,612,"G-ONE AUTO PARTS DE MEXICO, S.A. DE C.V.",(株)ジーテクト (株)エイチワン,2011,26.5
+7,Honda,Celaya,613,Mazda de Mexico Vehicle Operation,マツダ(株) 住友商事(株),2011,36.6
+7,Honda,Celaya,617,"Y-Tec Keylex Mexico, S.A. de C.V.",(株)ワイテック 51% (株)キーレックス 29% 住友商事(株)20%,2012,36.6
+7,Honda,Celaya,620,"AKI Seat Manufacturing, S.A. de C.V.",(株)東洋シート デルタ工業(株) マツダ,2012,36.6
+7,Honda,Celaya,622,AKI SEAT MANUFATURING S.A. DE C.V.,デルタ工業株式会社,2012,36.6
+7,Honda,Celaya,625,"DaikyoNishikawa Mexicana, S.A. de C.V.",(株)ダイキョーニシカワ,2012,36.6
+7,Honda,Celaya,627,"G-ONE AUTO PARTS DE MEXICO, S.A. DE C.V./ G-TEKT MEXICO CORP. S.A. DE C.V.",ジーテクト,2012,26.5
+7,Honda,Celaya,640,RIKEN SPRING MEXICANA S.A. DE C.V.,株式会社 リケン,2012,45.1
+7,Honda,Celaya,648,Yachiyo Mexico Manufacturing S.A. de C.V.,八千代工業株式会社,2012,20.8
+7,Honda,Celaya,650,"Yutaka Robot Systems México, S.A. de C.V.",株式会社ユタカ技研,2012,26.5
+7,Honda,Celaya,655,"J Clima Sistemas Mexico,SA. de C.V.",(株)日本クライメイトシステムズ,2013,36.6
+7,Honda,Celaya,661,PTS PRECISION TOOLS SERVICE DE MEXICO S.A. DE C.V.,株式会社東陽,2013,26.5
+7,Honda,Celaya,680,"NISSEN CHEMITEC MEXICANA, S.A. DE C.V",日泉化学株式会社,2014,38.1
+7,Honda,Celaya,684,YUTAKA TECHNOLOGIES DE MEXICO S.A. DE C.V.,株式会社豊電子工業,2014,26.5
+7,Honda,Celaya,693,VR MANUFACTURING MEXICO S.A. DE C.V.,ビューテック株式会社,2015,31.9
+7,Honda,Celaya,694,"ABIC AIR CONDITIONING PARTS MEXICANA, S.A. DE C.V.",株式会社エィビック,2016,36.6
+7,Honda,Celaya,695,AISIN AUTOMATIVE GUANAJUATO SA DE CV,株式会社アイシン,2016,27.7
+7,Honda,Celaya,696,AISIN SEIKI,株式会社アイシン,2016,25.1
+7,Honda,Celaya,702,"KYOHO TOYOTSU MEXICO, S.A. DE C.V.",株式会社協豊製作所,2016,25.1
+7,Honda,Celaya,705,"PENSTONE MEXICANA, S.A. DE C.V.",株式会社ペンストン,2016,36.6
+7,Honda,Celaya,709,"TOYOTETSU SERVICIOS, S.A. DE C.V.",豊田鉄工株式会社,2016,31.9
+7,Honda,Celaya,712,"YMT INTERNATIONAL MEXICANA, S.A. DE C.V.",ヤマト株式会社,2017,45.1
+7,Honda,Celaya,718,"FTS AUTOMOTIVE MEXICO, S.A. DE C.V.",株式会社fts,2019,33.5
+7,Honda,Celaya,719,TOYOTA MOTOR MANUFACTURING DE GUANAJUATO S.A. DE C.V.,トヨタ自動車株式会社,2019,25.1
+7,Honda,Celaya,720,"Yorozu Automotive Guanajuato de Mexico, S.A. de C.V. (YAGM)",(株)ヨロズ,2019,26.5
+7,Honda,Celaya,733,"TTH AUTOMOTIVE GUANAJUATO, S. DE R.L. DE C.V.",豊田通商株式会社,2013,31.9
+7,Honda,Celaya,1152,"AMADA ORII DE MEXICO, S.A. DE C.V.",株式会社アマダプレスシステム,2013,47.3
+7,Honda,Celaya,1173,"ALL WORLD MACHINERY SUPPLY, INC",ダイキン工業株式会社,1993,47.4
+7,Honda,Celaya,1185,"SATO MEXICANA METAL, S. DE R.L. DE C.V.",佐藤金属株式会社,2017,49.5
+7,Honda,Celaya,1187,"HI-LEX CONTROLS DE MEXICO, S. DE R.L. DE C.V.",株式会社ハイレックスコーポレーション,1993,50.0
+7,Honda,Celaya,1209,"NAKAMURA SHINWA ELECTRONICA MEXICANA, S.A. DE C.V.",中村電機工業株式会社,2018,46.1
+8,Honda,El Salto,928,"HONDA DE MEXICO, S.A. DE C.V.",本田技研工業株式会社,1985,3.7
+8,Honda,El Salto,929,Murata Electronics Trading Mexico S.A. de C.V.,株式会社村田製作所,2006,43.0
+8,Honda,El Salto,930,"Alpha Industry Jalisco, S.A. DE C.V.",(株)アルファ,2011,43.6
+8,Honda,El Salto,933,"CCI MANUFACTURING MEXICO, S.A. DE C.V.",,2010,24.5
+8,Honda,El Salto,935,"AP Technoglass de Mexico, S.A. de C.V..",旭硝子(株),1998,7.9
+8,Honda,El Salto,938,"SUMIDA COMPONENTS DE MEXICO, S.A. DE C.V..",スミダ,2013,41.4
+8,Honda,El Salto,942,"RADIAL LLANTAS, S.A.P.I. DE C.V.",丸紅株式会社,1971,29.3
+8,Honda,El Salto,947,"TOYO INK MEXICO, S.A. DE C.V.",artience株式会社,2015,21.6
+9,Mazda,Salamanca (MMVO),43,"FUJIKIKO DE MEXICO, S.A. DE C.V.",株式会社富士機工,2014,28.7
+9,Mazda,Salamanca (MMVO),574,MARQUADT MEXICO S. DE R.L. DE C.V.,,2014,29.4
+9,Mazda,Salamanca (MMVO),575,"Sun Phoenix Mexico, S.A DE C.V.",三洋貿易株式会社,2016,21.8
+9,Mazda,Salamanca (MMVO),577,"PARKER NETSUSHORI MEXICANA, S.A. DE C.V.",パーカー熱処理工業株式会社,2007,23.5
+9,Mazda,Salamanca (MMVO),578,"DIPSOL MEXICO, S.A. DE C.V.",ディップソール(株)市原工場,1953,49.1
+9,Mazda,Salamanca (MMVO),581,GKN DRIVELINE CELAYA S.A. DE C.V.,,1979,35.3
+9,Mazda,Salamanca (MMVO),585,Honda de Mexico S.A. de C.V.,本田技研工業(株),1985,41.3
+9,Mazda,Salamanca (MMVO),588,"ANAGLB Trading, S. de R.L de C.V.",西芝電機株式会社,1988,28.7
+9,Mazda,Salamanca (MMVO),589,"SMC CORPORATION MEXICO, S.A. DE C.V.",SMC株式会社,1989,49.1
+9,Mazda,Salamanca (MMVO),595,Hirotec Mexico S.A. de C.V. / Hirotec Tooling de Mexico S. de R.L. de C.V.,ヒロテック,1998,44.9
+9,Mazda,Salamanca (MMVO),597,"Ikegami Mold de Mexico, S.A. de C.V",池上金型工業株式会社,1998,25.9
+9,Mazda,Salamanca (MMVO),600,PINTURA ESTAMPADO Y MONTAJE S.A. DE C.V.,,2002,45.6
+9,Mazda,Salamanca (MMVO),602,"Mazda Motor Manufacturing de Mexico, S.A. de C.V.",マツダ(株),2014,49.1
+9,Mazda,Salamanca (MMVO),609,Kinugawa México S. A de C. V.,鬼怒川ゴム,2010,22.8
+9,Mazda,Salamanca (MMVO),610,"Kinugawa Rubber Industrial co., Ltd.",鬼怒川ゴム工業株式会社,2010,22.8
+9,Mazda,Salamanca (MMVO),613,Mazda de Mexico Vehicle Operation,マツダ(株) 住友商事(株),2011,5.5
+9,Mazda,Salamanca (MMVO),614,MAZDA MOTOR DE MEXICO S. DE .R.L. DE C.V.,,2011,23.5
+9,Mazda,Salamanca (MMVO),617,"Y-Tec Keylex Mexico, S.A. de C.V.",(株)ワイテック 51% (株)キーレックス 29% 住友商事(株)20%,2012,5.5
+9,Mazda,Salamanca (MMVO),618,"SAGA TEKKOHSHO MEXICANA,S.A.DE C.V.",(株)佐賀鉄工所,2012,29.4
+9,Mazda,Salamanca (MMVO),620,"AKI Seat Manufacturing, S.A. de C.V.",(株)東洋シート デルタ工業(株) マツダ,2012,5.5
+9,Mazda,Salamanca (MMVO),621,"AKI Seat Manufacturing, S.A. de C.V./ TRITECH AUTOPARTS MEXICANA,S.A. DE C.V.",デルタ工業(株),2012,49.1
+9,Mazda,Salamanca (MMVO),622,AKI SEAT MANUFATURING S.A. DE C.V.,デルタ工業株式会社,2012,5.5
+9,Mazda,Salamanca (MMVO),624,"Ashimori Industria de Mexico, S.A. DE C.V.",芦森工業株式会社,2012,49.1
+9,Mazda,Salamanca (MMVO),625,"DaikyoNishikawa Mexicana, S.A. de C.V.",(株)ダイキョーニシカワ,2012,5.5
+9,Mazda,Salamanca (MMVO),626,F & P MFG DE MEXICO S.A DE C.V.,株式会社エフテック,2012,17.0
+9,Mazda,Salamanca (MMVO),628,HIRUTA MEXICO S.A.DE.C.V.,ヒルタ工業,2012,49.1
+9,Mazda,Salamanca (MMVO),629,"Hitachi Astemo Irapuato S.A. de C.V. (NISSIN BRAKE DE MEXICO,S.A. DE C.V. )",日信工業,2012,25.9
+9,Mazda,Salamanca (MMVO),630,IM-TECH,(株)今仙電機製作所,2012,49.1
+9,Mazda,Salamanca (MMVO),635,Nifco Central Mexico S.de R.L.de C.V.,(株)ニフコ,2012,22.8
+9,Mazda,Salamanca (MMVO),636,"NIPPON STEEL PIPE MEXICO, S.A. DE C.V.",日鉄住金鋼管55% SPT&SCインベストメント25%(日鉄住金鋼管75%、住友商事25%出資) メタルワン20%,2012,49.1
+9,Mazda,Salamanca (MMVO),638,"OHASHI TECHNICA MEXICO, S.A. DE C.V.",(株)オーハシテクニカ,2012,49.1
+9,Mazda,Salamanca (MMVO),640,RIKEN SPRING MEXICANA S.A. DE C.V.,株式会社 リケン,2012,12.8
+9,Mazda,Salamanca (MMVO),641,SANGO AUTO PARTS MEXICO S.A. DE C.V.,株式会社 三五,2012,21.7
+9,Mazda,Salamanca (MMVO),642,SK TEC MEXICANA S.A.DE C.V,三共鋼業,2012,22.8
+9,Mazda,Salamanca (MMVO),645,"TRITECH AUTOPARTS MEXICANA, S.A. DE C.V.",デルタ工業株式会社,2012,49.1
+9,Mazda,Salamanca (MMVO),647,"U-SHIN AUTOPARTS MEXICO, S.A. DE C.V.",ユーシン,2012,25.9
+9,Mazda,Salamanca (MMVO),652,"Fujikoki de México, S.A. de C.V.",(株)不二工機,2013,22.8
+9,Mazda,Salamanca (MMVO),653,G-TEKT MEXICO CORP. S.A. DE C.V.,ジーテクト,2013,28.7
+9,Mazda,Salamanca (MMVO),655,"J Clima Sistemas Mexico,SA. de C.V.",(株)日本クライメイトシステムズ,2013,5.5
+9,Mazda,Salamanca (MMVO),658,NHK SPRING MEXICO S.A. de C.V. (NSM),日本発条,2013,28.7
+9,Mazda,Salamanca (MMVO),664,SUMINOE GROUP Mexico,住江織物,2013,28.7
+9,Mazda,Salamanca (MMVO),665,"Suminoe Textile de Mexico, S.A. de C.V.",住江織物,2013,28.7
+9,Mazda,Salamanca (MMVO),667,TOPURA FASTENER DE MEXICO S.A. DE C.V.,(株)トープラ,2013,29.4
+9,Mazda,Salamanca (MMVO),668,TOPY MW MANUFACTURING MEXICO S.A. DE C.V.,トピー工業(株)75% MW 25%,2013,49.1
+9,Mazda,Salamanca (MMVO),669,"TST MANUFACTURING DE MEXICO, S. DE R.L. DE C.V.",テイ・エステック,2013,29.4
+9,Mazda,Salamanca (MMVO),674,"FUKOKU MEXICANA, S.A DE C.V.",フコク,2014,43.5
+9,Mazda,Salamanca (MMVO),677,"HITACHI INDUSTRIAL EQUIPMENT MEXICO, S.A. DE C.V.",株式会社日立製作所,2014,49.1
+9,Mazda,Salamanca (MMVO),680,"NISSEN CHEMITEC MEXICANA, S.A. DE C.V",日泉化学株式会社,2014,17.2
+9,Mazda,Salamanca (MMVO),681,"Nukabe MEXICANA, S.A DE C.V.",株式会社ヌカベ,2014,28.7
+9,Mazda,Salamanca (MMVO),682,"SHOEI MEXICANA,S.A.DE C.V.",正栄工業株式会社,2014,35.7
+9,Mazda,Salamanca (MMVO),683,"Toyoda Gosei Automotive Sealing Mexico, S.A. de C.V.",豊田合成,2014,22.8
+9,Mazda,Salamanca (MMVO),685,"Toyoda Gosei Irapuato México, S.A. DE C.V.",豊田合成イラプアトメキシコ(株),2014,22.8
+9,Mazda,Salamanca (MMVO),686,"ASMO MANUFACTURING DE MEXICO, S.A. DE C.V.",,2015,29.4
+9,Mazda,Salamanca (MMVO),690,SANOH INDUSTRIAL DE MEXICO S.A. DE C.V.,三桜工業株式会社,2015,29.4
+9,Mazda,Salamanca (MMVO),691,"Sanyo Special Steel Manufacturing de México, S.A. de C.V.",山陽特殊製鋼,2015,35.7
+9,Mazda,Salamanca (MMVO),692,"TAKAMATSU PLATING MEXICANA, S.A. DE C.V.",株式会社高松メッキ,2015,29.4
+9,Mazda,Salamanca (MMVO),694,"ABIC AIR CONDITIONING PARTS MEXICANA, S.A. DE C.V.",株式会社エィビック,2016,5.5
+9,Mazda,Salamanca (MMVO),695,AISIN AUTOMATIVE GUANAJUATO SA DE CV,株式会社アイシン,2016,48.2
+9,Mazda,Salamanca (MMVO),696,AISIN SEIKI,株式会社アイシン,2016,46.5
+9,Mazda,Salamanca (MMVO),697,"AISIN TAKAOKA MEXICO, S.A. DE C.V.",アイシン高丘株式会社,2016,28.7
+9,Mazda,Salamanca (MMVO),698,"DENSO MÉXICO, S.A. de C.V. Planta Irapuato(ASMO Manufacturing de Mexico, SA de CV)",アスモ,2016,25.0
+9,Mazda,Salamanca (MMVO),699,"DOWA METALTECH MEXICO, S.A.de C.V.",DOWAメタルテック,2016,28.7
+9,Mazda,Salamanca (MMVO),701,KINUGAWA MEXICO S.A. DE C.V.,株式会社キヌガワ,2016,49.1
+9,Mazda,Salamanca (MMVO),705,"PENSTONE MEXICANA, S.A. DE C.V.",株式会社ペンストン,2016,5.5
+9,Mazda,Salamanca (MMVO),708,"TDS LEON MEXICO, S.A. DE C.V.",ティディエス株式会社,2016,49.1
+9,Mazda,Salamanca (MMVO),710,"TT Assembly Mexico, S.A. DE C.V.",豊田通商株式会社,2016,21.8
+9,Mazda,Salamanca (MMVO),711,Imasen Mexico Technology S.A. de C.V.(IM-TECH),今仙製作所,2017,49.1
+9,Mazda,Salamanca (MMVO),712,"YMT INTERNATIONAL MEXICANA, S.A. DE C.V.",ヤマト株式会社,2017,12.8
+9,Mazda,Salamanca (MMVO),713,Uchiyama Marketing & Development America LLC,内山工業株式会社,2017,49.1
+9,Mazda,Salamanca (MMVO),714,"AISIN AUTOMOTIVE GUANAJUATO, S.A. DE C.V.",株式会社アイシン,2018,49.1
+9,Mazda,Salamanca (MMVO),721,"SANWA PACKING INDUSTRY MEXICO, S.A. DE C.V.",三和パッキング工業株式会社,2019,28.7
+9,Mazda,Salamanca (MMVO),723,OKT DE MEXICO S.A. DE C.V.,株式会社 置田鉄工所,2022,37.9
+9,Mazda,Salamanca (MMVO),724,OKT OKITA de Mexico S.A. de C.V.,株式会社 置田鉄工所,2022,37.9
+9,Mazda,Salamanca (MMVO),730,"Omega Mexico automative engineering, S.A. DE C.V.",オメガエンジニアリング,,49.1
+9,Mazda,Salamanca (MMVO),734,GENOMEX S. DE.R.L .DE C.V.,,2014,28.7
+9,Mazda,Salamanca (MMVO),737,"ASPINA, S.A. de C.V.",シナノケンシ,2015,22.8
+9,Mazda,Salamanca (MMVO),738,KATOLEC DE GUANAJUATO SA DE CV,カトーレック株式会社,2014,43.5
+9,Mazda,Salamanca (MMVO),742,Seiren Viscotec Mexico S.A. de C.V.,セーレン株式会社,2014,43.5
+9,Mazda,Salamanca (MMVO),743,VISCOTEC MEXICO S.A. DE C.V.,セーレン株式会社,2014,36.2
+9,Mazda,Salamanca (MMVO),920,"ASAHI SHO-KO-SHA MEXICO, S.A. DE C.V.",株式会社 旭商工社,2013,49.1
+9,Mazda,Salamanca (MMVO),1194,F&P MFG DE MEXICO S.A. DE C.V.,エフテック,2001,25.9
+9,Mazda,Salamanca (MMVO),1377,ATECS Insert Molding México,,,49.1

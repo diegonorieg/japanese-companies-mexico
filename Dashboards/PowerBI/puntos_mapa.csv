@@ -1,0 +1,1245 @@
+﻿punto_id,tipo,nombre,matriz,sector,estado,anio,lat,lon,tamano
+E1,Empresa japonesa,HERMES HONEY S.A. DE C.V.,,Agroalimentos,Aguascalientes,2008,21.853925,-102.120325,1
+E2,Empresa japonesa,"INDUSTRIA DE ASIENTO SUPERIOR, S.A. DE C.V.",株式会社タチエス,Automotriz,Aguascalientes,1991,21.96618571428572,-102.26721428571427,1
+E3,Empresa japonesa,"SANOH INDUSTRIAL DE MEXICO, S.A. DE C.V.",三桜工業株式会社,Automotriz,Aguascalientes,1991,21.96618571428572,-102.26721428571427,1
+E4,Empresa japonesa,"YOROZU MEXICANA, S.A. DE C.V.",株式会社ヨロズ,Automotriz,Aguascalientes,1993,22.046566666666667,-102.2828,1
+E5,Empresa japonesa,"Sistemas de Arneses K&S Mexicana, S.A. de C.V.",住友電装株式会社,Automotriz,Aguascalientes,1996,22.046566666666667,-102.2828,1
+E6,Empresa japonesa,"SAN-S MEXICANA, S.A. DE C.V.",サンエス工業株式会社,Automotriz,Aguascalientes,1997,22.02761547619048,-102.25429761904763,1
+E7,Empresa japonesa,"CALSONICKANSEI MEXICANA, S. DE R.L. DE C.V.",マレリホールディングス株式会社,Automotriz,Aguascalientes,1997,21.96618571428572,-102.26721428571427,1
+E8,Empresa japonesa,"ADVANCED COMPOSITES MEXICANA, S.A. DE C.V.",三井化学株式会社,Automotriz,Aguascalientes,1994,22.016571428571428,-102.27544285714283,1
+E9,Empresa japonesa,"JATCO MEXICO, S.A. DE C.V.",ジヤトコ株式会社,Automotriz,Aguascalientes,2003,21.74364,-102.3248,1
+E10,Empresa japonesa,"DAI NIPPON TORYO MEXICANA, S.A. DE C.V.",大日本塗料株式会社,Automotriz,Aguascalientes,2003,22.046566666666667,-102.2828,1
+E11,Empresa japonesa,"UNIPRES MEXICANA, S.A. DE C.V.",ユニプレス株式会社,Automotriz,Aguascalientes,2004,22.016571428571428,-102.27544285714283,1
+E12,Empresa japonesa,"SEWS MEXICO, S.A. DE C.V.",住友電装株式会社,Automotriz,Aguascalientes,2004,22.046566666666667,-102.2828,1
+E13,Empresa japonesa,Nissan trading Corporation Americas Mexico Branch,日産トレーディング株式会社,Automotriz,Aguascalientes,2005,21.8767,-102.1885,1
+E14,Empresa japonesa,"NIFAST MEXICANA, S.A. DE C.V.",株式会社メタルワン,Automotriz,Aguascalientes,2006,21.9583875,-102.3230125,1
+E15,Empresa japonesa,"Productos Doblados de México, S.A. DE C.V. (PRODOMEX)",,Automotriz,Aguascalientes,2006,21.98758,-102.26188,1
+E16,Empresa japonesa,"SAKAIYA DE MEXICO, S.A. DE C.V.",株式会社サカイヤ,Automotriz,Aguascalientes,2007,22.02761547619048,-102.25429761904763,1
+E17,Empresa japonesa,"E&H PRECISION DE MEXICO, S.A. DE C.V.",平岡産業株式会社,Automotriz,Aguascalientes,2010,21.996025,-102.3498,1
+E18,Empresa japonesa,"EXEDY DYNAX MEXICO, S.A. DE C.V.",株式会社エクセディ,Automotriz,Aguascalientes,2010,21.74364,-102.3248,1
+E19,Empresa japonesa,"SUMITOMO ELECTRIC HARDMETAL DE MEXICO, S.A. DE C.V.",住友電工ハードメタル株式会社,Automotriz,Aguascalientes,2010,21.9578,-102.2473,1
+E20,Empresa japonesa,"MITSUI KINZOKU ACT MEXICANA, S.A. DE C.V.",三井金属アクト株式会社,Automotriz,Aguascalientes,2012,21.01481111111111,-101.38546666666667,1
+E21,Empresa japonesa,"KITAGAWA MEXICO, S.A. DE C.V.",株式会社北川鉄工所,Automotriz,Aguascalientes,2012,21.86566567425569,-102.27090647985987,1
+E22,Empresa japonesa,"TOHKEN THERMO MEXICANA, S.A. DE C.V.",株式会社東研サーモテック,Automotriz,Aguascalientes,2012,21.74364,-102.3248,1
+E23,Empresa japonesa,"KYOEI TECHSEED MEXICO, S.A. DE C.V.",株式会社共栄テクシード,Automotriz,Aguascalientes,2012,21.74364,-102.3248,1
+E24,Empresa japonesa,"TK MINTH MEXICO, S.A. de C.V.",東海興業株式会社,Automotriz,Aguascalientes,2012,21.86566567425569,-102.27090647985987,1
+E25,Empresa japonesa,"SHOSHIBA MEXICANA, S.A. DE C.V.",株式会社 昭芝製作所,Automotriz,Aguascalientes,2012,21.86566567425569,-102.27090647985987,1
+E26,Empresa japonesa,"MI METAL PROCESSING MEXICANA, S.A. DE C.V.",伊藤忠丸紅鉄鋼株式会社,Automotriz,Aguascalientes,2012,22.039025,-102.23445833333334,1
+E27,Empresa japonesa,"TF-METAL MEXICO, S.A. DE C.V.",株式会社TF-METAL,Automotriz,Aguascalientes,2012,22.039025,-102.23445833333334,1
+E28,Empresa japonesa,"TACHI-S ENGINEERING LATIN AMERICA, S.A. DE C.V.",株式会社タチエス,Automotriz,Aguascalientes,2013,21.96618571428572,-102.26721428571427,1
+E29,Empresa japonesa,"HOWA MEXICO, S.A. DE C.V.",株式会社HOWA,Automotriz,Aguascalientes,2013,21.74364,-102.3248,1
+E30,Empresa japonesa,"BEYONZ MEXICANA, S.A. DE C.V.",期待をこえるテクノロジーBeyonz,Automotriz,Aguascalientes,2013,22.016571428571428,-102.27544285714283,1
+E31,Empresa japonesa,"MOLITEC STEEL MEXICO, S.A. DE C.V.",モリテックスチール株式会社,Automotriz,Aguascalientes,2013,21.677842857142856,-102.59877142857144,1
+E32,Empresa japonesa,"TRIX INDUSTRIAL DE MEXICO, S.A. DE C.V.",トリックス株式会社,Automotriz,Aguascalientes,2013,21.96618571428572,-102.26721428571427,1
+E33,Empresa japonesa,"SUNCALL TECHNOLOGIES MEXICO, S.A. DE C.V.",サンコール株式会社,Automotriz,Aguascalientes,2013,22.039025,-102.23445833333334,1
+E34,Empresa japonesa,"ASAHI SHO-KO-SHA MEXICO, S.A. DE C.V.",株式会社 旭商工社,Automotriz,Aguascalientes,2013,21.8956,-102.2705,1
+E35,Empresa japonesa,"DNT KANSAI MEXICANA, S.A. DE C.V.",大日本塗料株式会社,Automotriz,Aguascalientes,2013,22.046566666666667,-102.2828,1
+E36,Empresa japonesa,"TOKYO BOEKI TECHNO-SYSTEM DE MEXICO., S.A. DE C.V.",東京貿易テクノシステム株式会社,Manufactura,Aguascalientes,2013,22.0161,-102.1909,1
+E37,Empresa japonesa,"ATSUMITEC DE MEXICO, S.A. DE C.V.",株式会社アツミテック,Automotriz,Aguascalientes,2014,21.9583875,-102.3230125,1
+E38,Empresa japonesa,"GOHSYU MEXICANA, S.A. DE C.V.",株式会社 ゴーシュー,Automotriz,Aguascalientes,2014,22.039025,-102.23445833333334,1
+E39,Empresa japonesa,"Riken México, S.A. DE. C.V.",株式会社 リケン,Automotriz,Aguascalientes,2014,21.74364,-102.3248,1
+E40,Empresa japonesa,"KUROTA MEXICO,S.A. DE C.V.",株式会社黒田精機製作所,Automotriz,Aguascalientes,2014,21.86566567425569,-102.27090647985987,1
+E41,Empresa japonesa,"MABUCHI MOTOR MEXICO, S.A. DE C.V.",マブチモーター株式会社,Automotriz,Aguascalientes,2014,22.016571428571428,-102.27544285714283,1
+E42,Empresa japonesa,"HS POWER SPRING MEXICO, S.A. DE C.V.",速水発条株式会社,Automotriz,Aguascalientes,2014,22.02761547619048,-102.25429761904763,1
+E43,Empresa japonesa,"FUJIKIKO DE MEXICO, S.A. DE C.V.",株式会社富士機工,Automotriz,Aguascalientes,2014,20.79726666666667,-101.3312,1
+E44,Empresa japonesa,"NETUREN MEXICO, S.A. DE C.V.",高周波熱錬株式会社,Automotriz,Aguascalientes,2015,21.86566567425569,-102.27090647985987,1
+E45,Empresa japonesa,"SAN EN MEXICO, S.A. DE C.V.",三遠機材株式会社,Automotriz,Aguascalientes,2015,21.86566567425569,-102.27090647985987,1
+E46,Empresa japonesa,"ISEWAN DE MEXICO, S.A. DE C.V.",伊勢湾海運株式会社,Automotriz,Aguascalientes,2015,22.016571428571428,-102.27544285714283,1
+E47,Empresa japonesa,"MSSC MFG MEXICANA, S.A. DE C.V.",三菱製鋼株式会社,Automotriz,Aguascalientes,2016,21.7268,-102.2687,1
+E48,Empresa japonesa,"KOTANI MEXICO, S.A. DE C.V.",株式会社 コタニ,Automotriz,Aguascalientes,2017,21.7897,-102.2797,1
+E49,Empresa japonesa,"OROTEX INDUSTRIAL DE AGUASCALIENTES, S. DE R.L. DE C.V.",イイダ産業株式会社,Automotriz,Aguascalientes,2017,21.7897,-102.2797,1
+E50,Empresa japonesa,"MARELLI MEXICANA, S.A. DE C.V.",日本ラジエーター製造株式会社,Automotriz,Aguascalientes,2019,22.039025,-102.23445833333334,1
+E51,Empresa japonesa,"KURABE MEXICO INDUSTRIAL, S.A. DE C.V.",株式会社クラベ,Automotriz,Aguascalientes,2021,22.02761547619048,-102.25429761904763,1
+E53,Empresa japonesa,Maeda Corporation Mexico Office,前田建設工業株式会社,Construcción e inmobiliario,Aguascalientes,2013,21.8767,-102.1885,1
+E54,Empresa japonesa,"CHUGAI RO DE MEXICO, S.A. DE C.V.",中外プラント株式会社,Construcción e inmobiliario,Aguascalientes,2016,22.0161,-102.1909,1
+E55,Empresa japonesa,"MEXICO MURATA SPRING CORPORATION, S.A. DE C.V.",村田発條株式会社,Electrónica,Aguascalientes,2012,21.96081818181818,-102.30846363636364,1
+E56,Empresa japonesa,"Tokyou Sangyo Machinery, S.A. DE C.V.",東京産業株式会社,Energía,Aguascalientes,2014,21.8115,-102.2957,1
+E57,Empresa japonesa,Tsuchiya & Asociados .SC.,武士道TSUCHIYA,Servicios profesionales,Aguascalientes,2004,22.016100000000005,-102.1909,1
+E58,Empresa japonesa,"ASIA ALLIANCE PARTNER MEXICO, S. DE R.L. DE C.V.",アジア・アライアンス・パートナー・ジャパン株式会社,Servicios profesionales,Aguascalientes,2015,22.0161,-102.1909,1
+E59,Empresa japonesa,"LIGHT YEAR MEXICO, S.A. DE C.V.",株式会社Light Year Japan ​株式会社ライトイヤージャパン,Servicios profesionales,Aguascalientes,2014,21.99213125,-102.206046875,1
+E60,Empresa japonesa,"Quick Global México, S.A. de C.V",株式会社 クイック,Logística y transporte,Aguascalientes,2015,21.880675,-102.358525,1
+E61,Empresa japonesa,Yaskawa Mexico S.A. DE C.V.,株式会社安川電機,Manufactura,Aguascalientes,1994,21.96618571428572,-102.26721428571427,1
+E62,Empresa japonesa,"SUMITOMO ELECTRIC SINTERED COMPONENTS MEXICO, S.A. DE C.V.",住友電気工業株式会社,Manufactura,Aguascalientes,2003,22.016571428571428,-102.27544285714283,1
+E63,Empresa japonesa,"TUNGALOY DE MEXICO, S.A.",株式会社 タンガロイ,Manufactura,Aguascalientes,2008,21.7897,-102.2797,1
+E64,Empresa japonesa,"PARKER TRUTEC MEXICANA, S.A. DE C.V.",日本パ-カライジング株式会社,Manufactura,Aguascalientes,2008,21.7897,-102.2797,1
+E65,Empresa japonesa,"MARUICHIMEX, S.A. DE C.V.",丸一鋼管株式会社,Manufactura,Aguascalientes,2012,22.016571428571428,-102.27544285714283,1
+E66,Empresa japonesa,"MARUKA MEXICO, S.A. DE C.V.",株式会社マルカ,Manufactura,Aguascalientes,2012,22.0161,-102.1909,1
+E67,Empresa japonesa,"MARUKA MAQUINARIA, S.A. DE C.V.",株式会社マルカ,Manufactura,Aguascalientes,2012,22.0161,-102.1909,1
+E68,Empresa japonesa,AGUASCALIENTES STEEL COIL CENTER S.A DE C.V.,日鉄物産株式会社,Manufactura,Aguascalientes,2012,21.74364,-102.3248,1
+E69,Empresa japonesa,"ACCUROMM MEXICO, S.A. DE C.V.",富士精工株式会社,Manufactura,Aguascalientes,2012,21.98591,-102.30461,1
+E70,Empresa japonesa,"PARKER CORPORATION MEXICANA, S.A. DE C.V.",(株)パーカーコーポレーション,Manufactura,Aguascalientes,2012,21.996025,-102.3498,1
+E71,Empresa japonesa,"MACHINE-TECHNOS MEXICO, S.A. DE C.V.",伊藤忠マシンテクノス株式会社,Manufactura,Aguascalientes,2013,21.8767,-102.1885,1
+E72,Empresa japonesa,T.S.T. Nikkei Metales S. de R.L. de C.V.,日軽メタル株式会社,Manufactura,Aguascalientes,2013,21.756,-102.3022,1
+E73,Empresa japonesa,"NTN MANUFACTURING DE MEXICO, S.A. DE C.V.",NTN株式会社,Manufactura,Aguascalientes,2013,21.74364,-102.3248,1
+E74,Empresa japonesa,"DAITOU MEXICO, S.A. DE C.V.",株式会社 大東,Manufactura,Aguascalientes,2014,21.8636,-102.3244,1
+E75,Empresa japonesa,"ALPHAMETAL MEXICO, S.A. DE C.V.",株式会社アルファメタル,Manufactura,Aguascalientes,2014,21.96618571428572,-102.26721428571427,1
+E76,Empresa japonesa,"NOSAKA DE MEXICO, S.A. DE C.V.",株式会社 野坂電機,Manufactura,Aguascalientes,2014,21.996025,-102.3498,1
+E77,Empresa japonesa,"CLEANVY MEXICO, S.A. DE C.V.",株式会社クリンビー,Manufactura,Aguascalientes,2015,21.8542,-102.2175,1
+E78,Empresa japonesa,"MEIWA MOLD MEXICO, S.A. DE C.V.",株式会社明和製作所,Manufactura,Aguascalientes,2016,21.7268,-102.2687,1
+E79,Empresa japonesa,"VIAM Manufacturing Mexico, S.A. DE C.V.",日本バイリーン株式会社,Manufactura,Aguascalientes,2016,21.91916666666667,-101.98813333333334,1
+E80,Empresa japonesa,"KATO SCREW MEXICANA, S.A. DE C.V.",株式会社加藤螺子製作所,Manufactura,Aguascalientes,2016,21.996025,-102.3498,1
+E81,Empresa japonesa,"LAMUM AUTOMOTIVE SYSTEMS, S.A. DE C.V.",パナソニック オートモーティブシステムズ株式会社,Manufactura,Aguascalientes,2017,21.7897,-102.2797,1
+E82,Empresa japonesa,"MITSUI GIJUTSU KOGYO MEXICO, S.A. DE C.V.",三井物産株式会社,Manufactura,Aguascalientes,2017,21.8767,-102.1885,1
+E83,Empresa japonesa,"JUJO CHEMICAL MEXICO, S.A. DE C.V.",十条ケミカル株式会社,Química,Aguascalientes,2017,21.86566567425569,-102.27090647985987,1
+E84,Empresa japonesa,"SHOHO IRONWORKS MEXICO, S.A. DE C.V.",正保鉄工株式会社,Manufactura,Aguascalientes,2019,21.8151,-102.16816666666666,1
+E85,Empresa japonesa,"HIRANO STEEL DE MEXICO, S.A. DE C.V.",平野鋼線株式会社,Manufactura,Aguascalientes,2019,22.0161,-102.1909,1
+E86,Empresa japonesa,"ASAHI YUKIZAI MEXICO, S.A. DE C.V.",旭有機材株式会社,Química,Aguascalientes,2019,21.7268,-102.2687,1
+E87,Empresa japonesa,"MICROFLOW SOFTWARE, S.A. DE C.V.",,Servicios,Aguascalientes,2002,21.94387777777778,-102.17842222222222,1
+E88,Empresa japonesa,"IACE TRAVEL MEXICO, S.A. DE C.V.",株式会社IACEトラベル,Servicios,Aguascalientes,2013,21.7806,-102.3478,1
+E89,Empresa japonesa,"VANTEC LOGISTICS MEXICO, S.A. DE C.V.",株式会社バンテック,Logística y transporte,Aguascalientes,2003,21.8956,-102.2705,1
+E90,Empresa japonesa,"TRANCY LOGISTICS MEXICO, S.A. DE C.V.",日本トランスシティ株式会社,Logística y transporte,Aguascalientes,2004,21.86566567425569,-102.27090647985987,1
+E92,Empresa japonesa,"MANSHO DE MEXICO, S.A. DE C.V.",萬商株式会社,Logística y transporte,Aguascalientes,2014,21.90625714285714,-102.37228571428572,1
+E93,Empresa japonesa,"NIPPON EXPRESS DE MEXICO, S.A. DE C.V. Aguascalientes Sales Branch",日本通運,Logística y transporte,Aguascalientes,2015,21.74364,-102.3248,1
+E94,Empresa japonesa,"ACUACULTURA DE ALETA AZUL, S.A. DE C.V.",,Agroalimentos,Baja California,1994,31.930025,-116.707675,1
+E95,Empresa japonesa,"PRODUCTOS MARINOS ABC, S.A. DE C.V.",,Agroalimentos,Baja California,2009,31.930025,-116.707675,1
+E97,Empresa japonesa,"COMERCIALIZADORA DE PRODUCTOS MARINOS DE LA BAJA CALIFORNIA K PORT, S. DE R.L. DE C.V.",,Agroalimentos,Baja California,2015,31.8156,-116.5761,1
+E98,Empresa japonesa,"SERVICIOS TERRA ATUN, S.A. DE C.V.",,Agroalimentos,Baja California,2014,31.930025,-116.707675,1
+E99,Empresa japonesa,"NISSIN ELECTRO PARTES MEXICO, S. DE R.L. DE C.V.",日神工業株式会社,Automotriz,Baja California,2018,32.441105,-115.318655,1
+E100,Empresa japonesa,"TCL MOKA MANUFACTURING, S.A. DE C.V.",,Automotriz,Baja California,1998,32.42540942111237,-116.85717922814985,1
+E101,Empresa japonesa,"TOYOTA MOTOR MANUFACTURING DE BAJA CALIFORNIA, S. DE R.L. DE C.V.",トヨタ自動車株式会社,Automotriz,Baja California,2003,32.4619,-117.101,1
+E102,Empresa japonesa,KAMIMEX S.A. DE C.V.,上板塑性(株),Automotriz,Baja California,1994,32.46521,-116.87767,1
+E103,Empresa japonesa,"JFE STEEL DE MEXICO, S.A. DE C.V.",JFEスチール株式会社,Automotriz,Baja California,2020,32.4222,-117.0664,1
+E104,Empresa japonesa,"SANTOMI, S.A. DE C.V.",富田電機株式会社,Automotriz,Baja California,1999,32.5254,-116.9178,1
+E105,Empresa japonesa,"HITACHI SISTEMA DE TRANSPORTE MEXICO, S.A. DE C.V.",株式会社日立製作所,Automotriz,Baja California,1938,32.4538,-116.9963,1
+E106,Empresa japonesa,"MATSUSHITA BATTERY INDUSTRIAL DE BAJA CALIFORNIA, S.A. DE C.V.",トヨタ自動車株式会社公式,Automotriz,Baja California,1996,32.47440785714286,-116.80977293650793,1
+E107,Empresa japonesa,"Tensho Mexico Corporation, S.A. DE C.V.",天昇電気工業株式会社,Automotriz,Baja California,2007,32.31966,-117.00734,1
+E108,Empresa japonesa,"CACTUS AUTOMOTIVE SERVICE DE MEXICO, S. DE R.L. DE C.V.",トヨタ自動車株式会社,Automotriz,Baja California,2010,32.4179,-116.87213333333334,1
+E109,Empresa japonesa,"CAMEX LL, S. DE R.L. DE C.V.",豊田通商株式会社公式,Automotriz,Baja California,2004,32.5075,-116.79189999999998,1
+E110,Empresa japonesa,"KYOMEX, S.A. DE C.V.",共和工業株式会社,Automotriz,Baja California,2006,32.42600373263889,-116.92820412450398,1
+E111,Empresa japonesa,"K & N ADVENTURES, S. DE R.L. DE C.V.",住友電装株式会社,Automotriz,Baja California,2011,24.1244,-110.2964,1
+E112,Empresa japonesa,"ARRENDA UN AUTO, S.A. DE C.V.",,Automotriz,Baja California,2016,23.0713,-109.7324,1
+E113,Empresa japonesa,"ARMOR LIGHT LA PAZ, S.A. DE C.V.",,Automotriz,Baja California,2014,23.979688,-110.27074,1
+E114,Empresa japonesa,"KYOWA KOGYO MEXICO, S. DE R.L. DE C.V.",京和工業株式会社,Automotriz,Baja California,2012,32.42540942111237,-116.85717922814985,1
+E115,Empresa japonesa,"GMAC MEXICO, S.A. DE C.V.",,Automotriz,Baja California,2000,32.4538,-116.9963,1
+E116,Empresa japonesa,"TECHNO ASSOCIE DE MEXICO, S.A. DE C.V.",株式会社テクノアソシェ,Automotriz,Baja California,1999,32.5254,-116.9178,1
+E117,Empresa japonesa,"MPI ENVIRONMENTAL DE MEXICO, S.A. DE C.V.",,Automotriz,Baja California,1995,32.419415384615384,-117.02846153846154,1
+E118,Empresa japonesa,NH INABATA S. DE R.L DE C.V.,稲畑産業株式会社,Automotriz,Baja California,2009,32.496766666666666,-116.79406666666668,1
+E119,Empresa japonesa,"OSHITANI INDUSTRIAL MEXICANA, S. DE R.L. DE C.V.",押谷産業株式会社,Automotriz,Baja California,2014,32.4041,-116.8198,1
+E120,Empresa japonesa,"SUGAMAR ENTERPRISES, S.A. DE C.V.",,Automotriz,Baja California,2018,32.26767777777778,-116.75029166666668,1
+E121,Empresa japonesa,"TAMURA POWER TECHNOLOGIES DE MEXICO, S.A. DE C.V.",タムラ製作所,Automotriz,Baja California,2024,32.42540942111237,-116.85717922814985,1
+E122,Empresa japonesa,"TMMBC SERVICIOS, S.A. DE C.V.",トヨタ自動車株式会社,Automotriz,Baja California,2003,32.4619,-117.101,1
+E123,Empresa japonesa,"GDI MEX SERVICES, S.A. DE C.V.",,Construcción e inmobiliario,Baja California,2002,32.4179,-116.87213333333334,1
+E124,Empresa japonesa,SMK Electronica S.A. de C.V,SMK(株),Electrónica,Baja California,1988,32.419415384615384,-117.02846153846154,1
+E125,Empresa japonesa,"KYOCERA MEXICANA, S.A. DE C.V.",,Electrónica,Baja California,1987,32.42540942111237,-116.85717922814985,1
+E127,Empresa japonesa,"KYUSHU MATSUSHITA ELECTRIC DE BAJA CALIFORNIA, S.A. DE C.V.",松下工業株式会社,Electrónica,Baja California,2008,32.419415384615384,-117.02846153846154,1
+E128,Empresa japonesa,"PIONEER SPEAKERS, S.A. DE C.V.",パイオニア株式会社,Electrónica,Baja California,1988,32.468,-116.8041,1
+E129,Empresa japonesa,"PANASONIC ECOLOGY SYSTEMS DE MEXICO, S.A. DE C.V.",パナソニック エコシステムズ株式会社,Electrónica,Baja California,2016,32.4538,-116.9963,1
+E130,Empresa japonesa,"PANASONIC INDUSTRIAL DEVICES MEXICANA, S.A. DE C.V.",パナソニック一チングテクノロジーズ株式会社,Electrónica,Baja California,2012,32.1985,-115.1827,1
+E131,Empresa japonesa,"SIA ELECTRONICA DE BAJA CALIFORNIA, S.A. DE C.V.",三洋電機,Electrónica,Baja California,2017,32.4538,-116.9963,1
+E132,Empresa japonesa,"Sumitronics Manufacturing de Mexico, S. de R.L. de C.V.",株式会社スミトロニクス,Electrónica,Baja California,2007,32.5254,-116.9178,1
+E133,Empresa japonesa,Eolica Coromuel,ユーラスエナジーホールディングス,Energía,Baja California,2022,24.1488,-110.5668,1
+E134,Empresa japonesa,"AZALE DEL MAR DE CORTÉS, S.A. DE C.V.",,Energía,Baja California,2000,23.0902,-109.7055,1
+E135,Empresa japonesa,"JAPAN ENVIRONMENTAL PROTECTION, S.A. DE C.V.",環境省,Logística y transporte,Baja California,2014,32.4538,-116.9963,1
+E136,Empresa japonesa,"CMD MEXICO, S.A. DE C.V.",ニデック株式会社,Salud y farmacéutica,Baja California,1994,31.4225,-114.9991,1
+E137,Empresa japonesa,"EXIFARMA, S.A. DE C.V.",,Salud y farmacéutica,Baja California,2014,32.4179,-116.87213333333334,1
+E138,Empresa japonesa,"STC INTERNACIONAL, S.A. DE C.V.",,Salud y farmacéutica,Baja California,2010,32.42765,-116.89255,1
+E139,Empresa japonesa,"KYOCERA MEXICO SERVICES, S.A. DE C.V.",京セラ株式会社,Logística y transporte,Baja California,2001,32.42540942111237,-116.85717922814985,1
+E140,Empresa japonesa,"CENTRO BAJA CALIFORNIAS CAMARAS SUB-MARINAS, S.A. DE C.V.",,Logística y transporte,Baja California,2012,23.0713,-109.7324,1
+E141,Empresa japonesa,"CELCOCIXEM HUMAN SOLUTIONS, S. DE R.L. DE C.V.",,Logística y transporte,Baja California,2012,32.5254,-116.9178,1
+E142,Empresa japonesa,"UACJ METAL COMPONENTS MEXICO, S.A. DE C.V.",株式会社UACJ金属加工,Manufactura,Baja California,1988,32.43449999999999,-116.9582888888889,1
+E143,Empresa japonesa,"F & M TRADING, S.A. DE C.V.",株式会社F.M.Trading,Manufactura,Baja California,2017,30.895336363636364,-116.08232727272728,1
+E144,Empresa japonesa,"KBRM, S.A. DE C.V.",KB Rail Mexico,Manufactura,Baja California,,32.5254,-116.9178,1
+E145,Empresa japonesa,"WORLDWIDE MANUFACTURING, S.A. DE C.V.",株式会社アウトソーシング,Manufactura,Baja California,1999,32.419415384615384,-117.02846153846154,1
+E146,Empresa japonesa,"ELEVADORES EV INTERNACIONAL, S.A. DE C.V.",,Manufactura,Baja California,2000,32.46521,-116.87767,1
+E147,Empresa japonesa,"KAFCO DE MEXICO, S.A. DE C.V.",KAFCO株式会社,Manufactura,Baja California,1998,32.5254,-116.9178,1
+E148,Empresa japonesa,"INDUSTRIAS NISHIBA, S.A. DE C.V.",西場工業株式会社,Manufactura,Baja California,2012,32.468,-116.8041,1
+E149,Empresa japonesa,"MUTSUTECH DE MEXICO, S.A. DE C.V.",陸奥テック株式会社,Manufactura,Baja California,1988,32.5254,-116.9178,1
+E150,Empresa japonesa,"MUTSUTECH, S.A. DE C.V.",陸奥テック株式会社,Manufactura,Baja California,1988,32.5254,-116.9178,1
+E151,Empresa japonesa,"YAMADA MEX, S.A. DE C.V.",山田電機工業株式会社,Manufactura,Baja California,2011,32.4179,-116.87213333333334,1
+E152,Empresa japonesa,"IWASAKI IMAGEN DE MEXICO, S.A. DE C.V.",いわさきグループ,Manufactura,Baja California,2017,31.533389473684213,-116.31887368421052,1
+E153,Empresa japonesa,"B.I. INTERNACIONAL, S. DE R.L. DE C.V.",,Manufactura,Baja California,2017,31.930025,-116.707675,1
+E154,Empresa japonesa,"WORLDWIDE OUTSOURCING, S.C.",株式会社アウトソーシング,Manufactura,Baja California,1999,32.36484074074074,-116.74276296296296,1
+E155,Empresa japonesa,"CASA YASUMIN, S.A. DE C.V.",,Manufactura,Baja California,2007,32.24451111111111,-116.9738,1
+E156,Empresa japonesa,"JFE SHOJI STEEL DE MEXICO, S.A. DE C.V.",,Manufactura,Baja California,1998,32.42540942111237,-116.85717922814985,1
+E157,Empresa japonesa,"MEIKI DE B.C., S.A. DE C.V.",株式会社明輝,Manufactura,Baja California,1996,32.47440785714286,-116.80977293650793,1
+E158,Empresa japonesa,"ARRK MEXICO, S.A. DE C.V.",株式会社アーク,Manufactura,Baja California,2010,32.4475875,-116.9742375,1
+E159,Empresa japonesa,"Aoi Techno, Inc",協栄プリント技研株式会社,Manufactura,Baja California,2006,32.419415384615384,-117.02846153846154,1
+E160,Empresa japonesa,"IKEGAMI MOLD DE MEXICO, S.A. DE C.V.",,Manufactura,Baja California,1998,32.4538,-116.9963,1
+E161,Empresa japonesa,"DATAPRODUCTS IMAGING SOLUTIONS, S.A. DE C.V.",,Manufactura,Baja California,1984,32.5602,-115.3837,1
+E162,Empresa japonesa,"TABUCHI ELECTRIC DE MEXICO, S.A. DE C.V.",株式会社タブチ,Manufactura,Baja California,1986,32.4538,-116.9963,1
+E163,Empresa japonesa,"JAPXICAN, S. DE R.L. DE C.V.",,Manufactura,Baja California,2012,32.505406666666666,-116.76182,1
+E164,Empresa japonesa,"HIKAM ELECTRONICA DE MEXICO, S.A. DE C.V.",ひかむ株式会社,Manufactura,Baja California,1988,32.38548122605364,-115.26736602809706,1
+E165,Empresa japonesa,"MUNEKATA MEXICANA, S.A. DE C.V.",ムネカタ株式会社(MCL),Manufactura,Baja California,2009,32.3557,-116.8121,1
+E166,Empresa japonesa,"POSITECH DE MEXICO, S.A. DE C.V.",,Manufactura,Baja California,,32.441105,-115.318655,1
+E167,Empresa japonesa,"SANKO ELECTRONICA SALES DE MEXICO, S. DE R.L. DE C.V.",三幸電機株式会社,Manufactura,Baja California,2000,32.42540942111237,-116.85717922814985,1
+E168,Empresa japonesa,"UNITECH FOAM, S.A. DE C.V.",ユニテック,Manufactura,Baja California,2008,32.419415384615384,-117.02846153846154,1
+E169,Empresa japonesa,"Exportadora de Sal, S.A. de C.V.",三菱商事,Minería y acero,Baja California,1954,27.689000000000004,-113.579175,1
+E170,Empresa japonesa,"JSA SALES DE MEXICO, S. DE R.L. DE C.V.",,Minería y acero,Baja California,1998,32.4222,-117.0664,1
+E171,Empresa japonesa,"PANASONIC APPLIANCES REFRIGERATION SYSTEMS DE MEXICO, S.A. DE C.V.",パナソニック株式会社 空質空調社,Comercio,Baja California,1978,32.5254,-116.9178,1
+E172,Empresa japonesa,"NISHINIHON TRADING MEXICO, S.A. DE C.V.",西日本商工株式会社,Comercio,Baja California,2014,32.419415384615384,-117.02846153846154,1
+E173,Empresa japonesa,"PIMS, S.A. de C.V",三菱電機(株),Comercio,Baja California,2013,21.067,-101.6321,1
+E174,Empresa japonesa,"SANYO VIDEO COMPONENTS, S.A. DE C.V.",三洋電機,Comercio,Baja California,,32.48452857142858,-116.96044285714288,1
+E175,Empresa japonesa,"SONY DE MEXICALI, S.A. DE C.V.",ソニー株式会社,Comercio,Baja California,2022,32.50598695652174,-115.29055217391304,1
+E177,Empresa japonesa,Sushi Sake Cabo,寿司酒カボ,Servicios,Baja California,2017,23.01432142857143,-109.93204285714286,1
+E181,Empresa japonesa,"JAPEXICO FOODS, S. DE R.L. DE C.V.",,Servicios,Baja California,,32.4179,-116.87213333333334,1
+E182,Empresa japonesa,"OPO AND NINA, S. DE R.L. DE C.V.",,Servicios,Baja California,2007,23.0713,-109.7324,1
+E183,Empresa japonesa,"NIPPON COMMUNICATION INCORPORATED, S.A. DE C.V.",公益財団法人ニッポンドットコム,Servicios,Baja California,,32.3362,-116.7472,1
+E184,Empresa japonesa,"OMNITECHNOS INTERNATIONAL, S.A. DE C.V.",伊藤忠マシンテクノス株式会社,Textil,Baja California,2013,24.1045,-110.33142,1
+E185,Empresa japonesa,"CABO SAN, S.A. DE C.V.",,Servicios,Baja California,1993,23.0713,-109.7324,1
+E187,Empresa japonesa,"B.C.S. FUN & ADVENTURE, S.A. DE C.V.",,Servicios,Baja California,2016,24.1708,-110.296375,1
+E188,Empresa japonesa,"OCEAN SCUBA LOS CABOS, S. DE R.L. DE C.V.",,Servicios,Baja California,2015,23.0713,-109.7324,1
+E189,Empresa japonesa,"ASK INDEX DE MEXICO, S.A. DE C.V.",,Logística y transporte,Baja California,1997,32.5254,-116.9178,1
+E191,Empresa japonesa,"GLOWBY LOGISTICS, S.A. DE C.V.",,Logística y transporte,Baja California,1998,21.7561,-102.305,1
+E192,Empresa japonesa,"PANASONIC LOGISTIC SOLUTIONS MEXICO, S.A. DE C.V.",パナソニックロジスティクスソリューション,Logística y transporte,Baja California,1997,32.42540942111237,-116.85717922814985,1
+E193,Empresa japonesa,"NX TRANSPORT DE MEXICO, S.A. DE C.V.",日本通運,Logística y transporte,Baja California,1990,32.496766666666666,-116.79406666666668,1
+E194,Empresa japonesa,"JIT TRUKING, S.A. DE C.V.",トヨタ自動車株式会社公式,Logística y transporte,Baja California,2016,32.4538,-116.9963,1
+E195,Empresa japonesa,"MEIKO TRANS DE MEXICO, S. DE R.L. DE C.V.",メイコ―業産,Logística y transporte,Baja California,2014,32.505406666666666,-116.76182,1
+E196,Empresa japonesa,"TK LOGISTICA DE MEXICO, S. DE R.L. DE C.V.",豊田通商株式会社,Logística y transporte,Baja California,2004,32.4179,-116.87213333333334,1
+E197,Empresa japonesa,"UNISOURCING DE MEXICO, S. DE R.L. DE C.V.",,Logística y transporte,Baja California,,32.4179,-116.87213333333334,1
+E201,Empresa japonesa,"Asociacion Mexico-Japonesa, A.C.",社団法人日墨協会,"Educación, asociaciones y gobierno",Ciudad de México,1956,19.3479,-99.2232,1
+E202,Empresa japonesa,"MEXICO & JAPON CORPORATION, S.A. DE C.V.",メキシコ日本商工会議所,"Educación, asociaciones y gobierno",Ciudad de México,1964,19.4451,-99.1461,1
+E203,Empresa japonesa,"WESTWOOD ENTERTAINMENT, S.A. DE C.V.",,"Educación, asociaciones y gobierno",Ciudad de México,1999,19.3556,-99.1918,1
+E204,Empresa japonesa,"ADMINISTRADORA AFASA, S.A. DE C.V.",双日株式会社,Automotriz,Ciudad de México,1977,19.3685,-99.179,1
+E205,Empresa japonesa,"MITSUBISHI MOTORS DE MEXICO, S.A. DE C.V.",三菱自動車工業株式会社,Automotriz,Ciudad de México,2003,19.4451,-99.1461,1
+E206,Empresa japonesa,"MAZDA MOTOR DE MEXICO, S. DE R.L. DE C.V.",マツダ株式会社,Automotriz,Ciudad de México,2014,19.3571,-99.2868,1
+E208,Empresa japonesa,"SHONAN MEXICO, S.A. DE C.V.",湘南,Automotriz,Ciudad de México,2016,21.7897,-102.2797,1
+E209,Empresa japonesa,"IDEMITSU LUBRICANTS MEXICO, S.A. DE C.V.",出光興産株式会社,Automotriz,Ciudad de México,2013,19.4407,-99.1964,1
+E210,Empresa japonesa,"SAGE AUTOMOTIVE INTERIORS, LERMA, S. DE R.L. DE C.V.",SAGE AUTOMOTIVE INTERIORS,Automotriz,Ciudad de México,1954,19.3148,-99.4912,1
+E211,Empresa japonesa,"SPV RIO BRAVO III, S. DE R.L. DE C.V.",,Automotriz,Ciudad de México,,19.4234,-99.2033,1
+E212,Empresa japonesa,"TOYOTA MOTOR SALES DE MEXICO, S. DE R.L. DE C.V.",トヨタ自動車,Automotriz,Ciudad de México,1997,19.3789,-99.2659,1
+E213,Empresa japonesa,"Centro de Distribución Nikko, S.A. de C.V.",,Automotriz,Ciudad de México,1972,19.37048,-99.04912,1
+E214,Empresa japonesa,"NIKKO AUTOPARTES, S.A. DE C.V.",ニッコー株式会社,Automotriz,Ciudad de México,1972,19.37048,-99.04912,1
+E215,Empresa japonesa,"KYB MEXICO, S.A. DE C.V.",カヤバ株式会社,Automotriz,Ciudad de México,2005,19.43634947368421,-99.19742421052632,1
+E216,Empresa japonesa,"NACIONAL DE REFACCIONES, S.A. DE C.V.",,Automotriz,Ciudad de México,2010,19.3956,-99.122,1
+E217,Empresa japonesa,"Baleros Internacionales, S.A. de C.V.",株式会社ジェイテクト,Automotriz,Ciudad de México,1990,19.4853,-99.1821,1
+E218,Empresa japonesa,"TEIJIN FRONTIER MEXICO, S.A. DE C.V.",帝人フロンティア株式会社,Automotriz,Ciudad de México,2016,19.4407,-99.1964,1
+E219,Empresa japonesa,"ISUZU MOTORS DE MEXICO, S. DE R.L.",いすゞ自動車株式会社,Automotriz,Ciudad de México,2005,19.4343,-99.1933,1
+E220,Empresa japonesa,"HINO MOTORS SALES MEXICO, S.A. DE C.V.",日野自動車株式会社,Automotriz,Ciudad de México,2008,19.4234,-99.2033,1
+E221,Empresa japonesa,"BAIMEX INGENIERIA Y SERVICIO, S.A. DE C.V.",,Automotriz,Ciudad de México,2004,19.432590277777777,-99.14936805555556,1
+E222,Empresa japonesa,"INDUSTRIA MEXICANA DE EQUIPO MARINO, S.A.",ヤマハ発動機株式会社,Automotriz,Ciudad de México,1973,19.3831,-99.1743,1
+E223,Empresa japonesa,"NISSAN MEXICANA, S.A. DE C.V.",日産自動車株式会社,Automotriz,Ciudad de México,1959,19.3399,-99.198,1
+E224,Empresa japonesa,"MARUBENI RUBBER INVESTMENT MEXICO, S.A. DE C.V.",伊藤忠丸紅鉄鋼株式会社,Automotriz,Ciudad de México,1954,19.4234,-99.2033,1
+E225,Empresa japonesa,"TOYOTA MOTOR DE MEXICO, S. DE R.L. DE C.V.",トヨタ自動車株式会社,Automotriz,Ciudad de México,1997,19.35695172413793,-99.29392068965518,1
+E226,Empresa japonesa,"NT México, S. de R.L de C.V.",TOYO TIRE株式会社,Automotriz,Ciudad de México,2017,19.3831,-99.1743,1
+E227,Empresa japonesa,"TOKYO ELECTRICA DE MEXICO, S.A. DE C.V.",マークラインズ七つの事業,Automotriz,Ciudad de México,1986,19.3831,-99.1743,1
+E229,Empresa japonesa,"PIONEER ELECTRONICS DE MEXICO, S.A. DE C.V.",パイオニア株式会社,Automotriz,Ciudad de México,2016,19.4234,-99.2033,1
+E230,Empresa japonesa,"BANDO BELTING DE MEXICO, S.A. DE C.V.",バンドー化学株式会社,Automotriz,Ciudad de México,2015,19.43386363636364,-99.19321818181815,1
+E231,Empresa japonesa,"MITSUBISHI DE MEXICO, S.A. DE C.V.",三菱重工業株式会社,Automotriz,Ciudad de México,1962,19.4451,-99.1461,1
+E232,Empresa japonesa,"MARUBENI MEXICO, S.A. DE C.V.",丸紅株式会社,Automotriz,Ciudad de México,1954,19.4234,-99.2033,1
+E233,Empresa japonesa,"BRIDGESTONE DE MEXICO, S.A. DE C.V.",株式会社ブリヂストン,Automotriz,Ciudad de México,2008,19.4343,-99.1933,1
+E236,Empresa japonesa,"SRNA MEXICO, S. DE R.L. DE C.V.",主なグループ,Química,Ciudad de México,,19.43634947368421,-99.19742421052632,1
+E237,Empresa japonesa,"KURARAY MEXICO, S. DE R.L. DE C.V.",株式会社クラレ,Química,Ciudad de México,2014,19.4233,-99.1893,1
+E238,Empresa japonesa,"TIGRE TOY, S.A. DE C.V.",,Química,Ciudad de México,,19.35695172413793,-99.29392068965518,1
+E239,Empresa japonesa,"SEKISUI SPECIALTY CHEMICALS MEXICO, S. DE R.L. DE C.V.",積水化学工業株式会社,Química,Ciudad de México,2009,19.3399,-99.198,1
+E240,Empresa japonesa,"CYVSA CALEFACCIÓN Y VENTILACIÓN DISEÑOS Y PROYECTOS, S.A. DE C.V.",Grupo CYVSA,Construcción e inmobiliario,Ciudad de México,1951,19.3631,-99.2065,1
+E241,Empresa japonesa,"MMTK CONTRUCCION, S.A. DE C.V.",三菱重工業株式会社,Construcción e inmobiliario,Ciudad de México,2010,19.4451,-99.1461,1
+E242,Empresa japonesa,"CONSTRUCTORA ELECTRICA DEL CARIBE, S.A. DE C.V.",,Construcción e inmobiliario,Ciudad de México,1991,19.3265,-99.2255,1
+E243,Empresa japonesa,"CONSORCIO OPERADOR DE ATOTONILCO, S.A. DE C.V.",,Construcción e inmobiliario,Ciudad de México,,19.4234,-99.2033,1
+E244,Empresa japonesa,"INGENIERIA Y CONSTRUCCION DE LINEAS Y CENTRALES, S. DE R.L. DE C.V.",ICEE Ingenieros S.A. de C.V.,Construcción e inmobiliario,Ciudad de México,1991,19.4364,-99.1553,1
+E245,Empresa japonesa,"HANWA MEXICANA, S.A. DE C.V.",阪和興業株式会社,Construcción e inmobiliario,Ciudad de México,1947,19.432590277777777,-99.14936805555556,1
+E246,Empresa japonesa,"KFMX, S.A. DE C.V.",株式会社 小松製作所,Construcción e inmobiliario,Ciudad de México,1991,19.3571,-99.2868,1
+E247,Empresa japonesa,"MIT PIPELINES, S. DE R.L. DE C.V.",三井物産株式会社,Construcción e inmobiliario,Ciudad de México,2019,19.4451,-99.1461,1
+E248,Empresa japonesa,"INMOBILIARIA URBRA, S.A.",,Construcción e inmobiliario,Ciudad de México,2003,19.3642,-99.1754,1
+E249,Empresa japonesa,"AGUAS TRATADAS DEL VALLE DE MEXICO, S.A. DE C.V.",,Construcción e inmobiliario,Ciudad de México,2010,19.4234,-99.2033,1
+E250,Empresa japonesa,"UV PIPELINE GDR, S. DE R.L. DE C.V.",,Construcción e inmobiliario,Ciudad de México,2016,19.4712,-99.2927,1
+E251,Empresa japonesa,"Liceo Mexicano Japones, A.C.",社団法人日本メキシコ学院,"Educación, asociaciones y gobierno",Ciudad de México,1974,19.3197,-99.2099,1
+E252,Empresa japonesa,"KUMON INSTITUTO DE EDUCACION, S.A. DE C.V.",KUMONグループ,"Educación, asociaciones y gobierno",Ciudad de México,1995,19.4407,-99.1964,1
+E253,Empresa japonesa,"Sociedad Intercultural, S.C.",ソシエダ・インテルクルトゥラル,"Educación, asociaciones y gobierno",Ciudad de México,1996,19.373,-99.1839,1
+E254,Empresa japonesa,"SONY COMERCIO DE MEXICO, S.A. DE C.V.",ソニーグループについて,Electrónica,Ciudad de México,2022,19.3741,-99.2563,1
+E255,Empresa japonesa,"SONY DE MEXICO, S.A. DE C.V.",ソニーグループについて,Electrónica,Ciudad de México,2022,19.3741,-99.2563,1
+E256,Empresa japonesa,"KOOWA, S.A. DE C.V.",光和合金株式会社,Electrónica,Ciudad de México,2012,19.381,-99.1929,1
+E257,Empresa japonesa,"INDUSTRIA MEXICANA TOSHIBA, S.A. DE C.V.",株式会社 東芝,Electrónica,Ciudad de México,1957,19.4318,-99.1449,1
+E258,Empresa japonesa,"Sharp Corporation México, S.A de C.V.",シャープ株式会社,Electrónica,Ciudad de México,2007,19.4343,-99.1933,1
+E259,Empresa japonesa,"PANASONIC DE MEXICO, S.A. DE C.V.",パナソニック ホールディングス株式会社,Electrónica,Ciudad de México,1979,19.3833,-99.1667,1
+E260,Empresa japonesa,"TOSHIBA DE MEXICO, S.A. DE C.V.",東芝エネルギーシステムズ株式会社,Electrónica,Ciudad de México,2006,19.4486,-99.211,1
+E261,Empresa japonesa,"SOLUCIONES AVANZADAS CANON, S.A. DE C.V.",キヤノンマーケティングジャパン株式会社,Electrónica,Ciudad de México,1978,19.4234,-99.2033,1
+E262,Empresa japonesa,"GRUPO CYVSA, S.A. DE C.V.",Grupo CYVSA,Electrónica,Ciudad de México,1951,19.38115,-99.1949,1
+E263,Empresa japonesa,"SONY MOBILE COMMUNICATIONS MEXICO, S.A. DE C.V.",ソニー株式会社,Electrónica,Ciudad de México,2010,19.36616693227092,-99.22391075697212,1
+E264,Empresa japonesa,"SONY SERVICIOS MOVILES, S.A. DE C.V.",ソニー株式会社,Electrónica,Ciudad de México,2010,19.36616693227092,-99.22391075697212,1
+E265,Empresa japonesa,"Fujifilm de Mexico, S.A. de C.V.",富士フイルム株式会社,Electrónica,Ciudad de México,1973,19.4407,-99.1964,1
+E266,Empresa japonesa,"SONY PICTURES TELEVISION DE MEXICO, S.A. DE C.V.",ソニー株式会社,Electrónica,Ciudad de México,2002,19.3741,-99.2563,1
+E267,Empresa japonesa,"NEC DE MEXICO, S.A. DE C.V.",日本電気株式会社,Electrónica,Ciudad de México,1968,19.4343,-99.1933,1
+E269,Empresa japonesa,"CENTRAL VALLE HERMOSO, S.A. DE C.V.",,Energía,Ciudad de México,2001,19.3654,-99.1446,1
+E270,Empresa japonesa,"MITSUI OCEAN DEVELOPMENT & ENGINEERING COMPANY MEXICO, S. DE R.L. DE C.V.",三井海洋開発株式会社,Energía,Ciudad de México,2001,19.4318,-99.1449,1
+E271,Empresa japonesa,"MITSUI & CO. POWER DEVELOPMENT AND MANAGEMENT AMERICAS, S. DE R.L. DE C.V.",三井物産株式会社,Energía,Ciudad de México,2009,19.4451,-99.1461,1
+E272,Empresa japonesa,"MIT RENEWABLES MEXICO, S.A.P.I. DE C.V.",三井物産,Energía,Ciudad de México,2012,19.4451,-99.1461,1
+E273,Empresa japonesa,"MITRE CALERA SOLAR, S.A.P.I. DE C.V.",MITinfra(ミットインフラ)社,Energía,Ciudad de México,,19.4451,-99.1461,1
+E275,Empresa japonesa,"CENTRAL SALTILLO, S.A. DE C.V.",三菱重工,Energía,Ciudad de México,1998,19.432590277777777,-99.14936805555556,1
+E276,Empresa japonesa,"ELECTRICA DE RIO ESCONDIDO, S.A. DE C.V.",三菱日立パワーシステムズ(MHPS),Energía,Ciudad de México,2017,19.4451,-99.1461,1
+E277,Empresa japonesa,"DIAMOND GENERATING CORPORATION MEXICO, S. DE R.L. DE C.V.",三菱商事,Energía,Ciudad de México,2001,19.4318,-99.1449,1
+E278,Empresa japonesa,"DIAMANTE AZUFRES, S.A. DE C.V.",マツダ株式会社,Energía,Ciudad de México,2014,19.4451,-99.1461,1
+E279,Empresa japonesa,"GRUPO IMPERIAL, S.A. DE C.V.",,Energía,Ciudad de México,1937,19.4787,-99.1147,1
+E280,Empresa japonesa,"GASODUCTO DEL RIO, S.A. DE C.V.",,Energía,Ciudad de México,2007,19.4451,-99.1461,1
+E281,Empresa japonesa,"GE-HITACHI NUCLEAR ENERGY MEXICO, S. DE R.L. DE C.V.",日立GEニュークリア・エナジー,Energía,Ciudad de México,2011,19.3741,-99.2563,1
+E282,Empresa japonesa,"MT FALCON HOLDINGS COMPANY, S.A.P.I. DE C.V.","Instrumentos y Equipos Falcón, S.A. de C.V.,",Energía,Ciudad de México,1979,19.3556,-99.1918,1
+E283,Empresa japonesa,"MITSUBISHI POWER DE MEXICO, S.A. DE .C.V.",三菱パワー株式会社,Energía,Ciudad de México,2010,19.4451,-99.1461,1
+E285,Empresa japonesa,Kiwapower S.A.P.I DE C.V.,伊藤忠丸紅鉄鋼株式会社,Energía,Ciudad de México,2020,19.4343,-99.1933,1
+E286,Empresa japonesa,"TOKYO CONSULTING FIRM, S.A. DE C.V.",メキシコ進出をワンストップサポート,Finanzas y seguros,Ciudad de México,1994,19.4343,-99.1933,1
+E287,Empresa japonesa,"AUTOFINANCIAMIENTO ASSET MANAGEMENT, S.A. DE C.V.",,Finanzas y seguros,Ciudad de México,2019,19.3685,-99.179,1
+E288,Empresa japonesa,"Banco Monex, S.A. Institución de Banca Múltiple, Monex Grupo Financiero",マネックスグループ株式会社,Finanzas y seguros,Ciudad de México,2005,19.4318,-99.1449,1
+E289,Empresa japonesa,Sumitomo Mitsui Banking Corporation Oficina de Representación en México,三井住友銀行,Finanzas y seguros,Ciudad de México,2009,19.4234,-99.2033,1
+E290,Empresa japonesa,"MIZUHO BANK MEXICO, S.A. INSTITUCION DE BANCA MULTIPLE",みずほ銀行,Finanzas y seguros,Ciudad de México,2002,19.4318,-99.1449,1
+E291,Empresa japonesa,"CSI Leasing Mexico, S. de R.L de C.V.",CSI Japanl株式会社,Finanzas y seguros,Ciudad de México,2002,19.3647,-99.1804,1
+E292,Empresa japonesa,"SOJITZ MEXICANA, S.A. DE C.V.",Sojitz Corporation of America,Finanzas y seguros,Ciudad de México,2015,19.4343,-99.1933,1
+E293,Empresa japonesa,"SUMITOMO CORPORATION DE MEXICO, S.A. DE C.V.",住友商事,Finanzas y seguros,Ciudad de México,2015,19.4318,-99.1449,1
+E294,Empresa japonesa,"INVERSIONES LATIN JAPON, S.A. DE C.V.",株式会社Encounter Japan,Finanzas y seguros,Ciudad de México,2014,19.381,-99.1929,1
+E296,Empresa japonesa,"TAICHI HOLDINGS, S.A. DE C.V.",,Finanzas y seguros,Ciudad de México,1973,19.37914126984127,-99.1584492063492,1
+E297,Empresa japonesa,Japan Bank for Interntional Cooperation,株式会社国際協力銀行,Finanzas y seguros,Ciudad de México,1999,19.4451,-99.1461,1
+E298,Empresa japonesa,"MUFG BANK MEXICO, S.A, INSTITUCION DE BANCA MULTIPLE FILIAL",株式会社三菱UFJ銀行,Finanzas y seguros,Ciudad de México,1958,19.4318,-99.1449,1
+E299,Empresa japonesa,"NR FINANCE MEXICO, S.A. DE C.V. SOFOM E.N.R.",,Finanzas y seguros,Ciudad de México,2006,19.3567,-99.17835,1
+E300,Empresa japonesa,"SMBC, S.A.P.I. DE C.V. SOFOM ENR.",三井住友フィナンシャルグループ,Finanzas y seguros,Ciudad de México,2015,19.4234,-99.2033,1
+E301,Empresa japonesa,"SOCAFI, S.A. DE C.V.",双日株式会社,Finanzas y seguros,Ciudad de México,2019,19.3685,-99.179,1
+E303,Empresa japonesa,"JETRO Mexico, Japan External Trade Organization",独立行政法人日本貿易振興機構,Finanzas y seguros,Ciudad de México,2005,19.4311,-99.1775,1
+E305,Empresa japonesa,"TOYOTA FINANCIAL SERVICES MEXICO, S.A. DE C.V.",トヨタファイナンシャルサービス株式会社,Finanzas y seguros,Ciudad de México,2002,19.3789,-99.2659,1
+E306,Empresa japonesa,"OPERADORA TORIK, S.A.P.I. DE C.V.",寿司、和食調理師,Agroalimentos,Ciudad de México,2003,19.43634947368421,-99.19742421052632,1
+E308,Empresa japonesa,"JFC DE MEXICO, S.A. DE C.V.",JFCジャパン株式会社,Agroalimentos,Ciudad de México,1997,19.3636,-99.1072,1
+E309,Empresa japonesa,"KASSUGA DE MEXICO, S.A. DE C.V.",,Agroalimentos,Ciudad de México,2021,19.4157,-99.1055,1
+E310,Empresa japonesa,"MATCHA KAORI MEXICO, S.A. DE C.V.",グローバルブランドMATCHA KAORI,Agroalimentos,Ciudad de México,2017,19.3741,-99.2563,1
+E311,Empresa japonesa,"BOULANGERIE, S. DE R.L. DE C.V.",,Agroalimentos,Ciudad de México,1995,20.6355,-103.3499,1
+E312,Empresa japonesa,"YUME KIKAKU, S.A. DE C.V.",有限会社ゆめ,Agroalimentos,Ciudad de México,2014,19.432590277777777,-99.14936805555556,1
+E315,Empresa japonesa,"ASCENCIA DIABETES CARE MEXICO, S. DE R.L. DE C.V.",PHCホールディングス株式会社,Salud y farmacéutica,Ciudad de México,2016,19.3928,-99.1729,1
+E316,Empresa japonesa,"NIHON KOHDEN MEXICO, S.A. DE C.V.",日本光電,Salud y farmacéutica,Ciudad de México,1951,19.3831,-99.1743,1
+E317,Empresa japonesa,Suministro para uso Medico y Hospitalario S.A. de C.V.,富士フイルム株式会社,Salud y farmacéutica,Ciudad de México,1973,19.3831,-99.1743,1
+E318,Empresa japonesa,"NIPRO MEDICAL DE MEXICO, S.A. DE C.V.",ニプロ株式会社,Salud y farmacéutica,Ciudad de México,1999,19.4234,-99.2033,1
+E319,Empresa japonesa,"PARAMOUNT BED MEXICO, S.A. DE C.V.",パラマウントベッド株式会社,Salud y farmacéutica,Ciudad de México,2013,19.3831,-99.1743,1
+E320,Empresa japonesa,"ARKRAY LAB MEXICO, S.A. DE C.V.",アークレイ株式会社,Salud y farmacéutica,Ciudad de México,2022,19.3831,-99.1743,1
+E321,Empresa japonesa,"TERUMO BCT MEXICO, S.A. DE C.V.",テルモBCT株式会社,Salud y farmacéutica,Ciudad de México,1993,19.373,-99.1839,1
+E322,Empresa japonesa,"TERUMO BCT SERVICES, S. DE R.L. DE C.V.",テルモBCT株式会社,Salud y farmacéutica,Ciudad de México,1993,19.373,-99.1839,1
+E323,Empresa japonesa,OMRON Healthcare México S.A de C.V.,オムロン,Salud y farmacéutica,Ciudad de México,1984,19.43386363636364,-99.19321818181815,1
+E324,Empresa japonesa,"SYSMEX DIAGNOSTICOS MEXICO, S.A. DE C.V.",シスメックス株式会社,Salud y farmacéutica,Ciudad de México,2014,19.4318,-99.1449,1
+E325,Empresa japonesa,WellBe México S.A. De C.V.,ウェルビー,Salud y farmacéutica,Ciudad de México,2016,19.4318,-99.1449,1
+E326,Empresa japonesa,"OMRON MEXICO, S.A. DE C.V.",オムロン,Salud y farmacéutica,Ciudad de México,1984,19.4407,-99.1964,1
+E328,Empresa japonesa,"JAML LEASING DE MEXICO, S. DE R.L. DE C.V.",JA三井リース株式会社,Finanzas y seguros,Ciudad de México,2010,19.3571,-99.2868,1
+E329,Empresa japonesa,"TOKIO MARINE HCC MEXICO COMPAÑIA AFIANZADORA, S.A. DE C.V.",東京海上日動火災保険株式会社,Finanzas y seguros,Ciudad de México,1974,20.4887,-100.3029,1
+E330,Empresa japonesa,"Kataoka y Asociados Agernye de Seguros y de Fianzas, S.A. DE C.V.",保険保証代理店,Finanzas y seguros,Ciudad de México,1977,19.3831,-99.1743,1
+E331,Empresa japonesa,"Willis Agente de Seguros y de Fianzas, S.A. de C.V.",,Finanzas y seguros,Ciudad de México,1983,19.4407,-99.1964,1
+E332,Empresa japonesa,"Marsh Mexico, Agente de Seguros y de Finanzas, SA. DE C.V.",マーシュ,Finanzas y seguros,Ciudad de México,1982,19.4451,-99.1461,1
+E333,Empresa japonesa,Mitsui Sumitomo Insurance (Mexican representative Office),三井純友海上,Finanzas y seguros,Ciudad de México,2002,19.3901,-99.1847,1
+E334,Empresa japonesa,"TOKIO MARINE COMPAÑIA DE SEGUROS, S.A. DE C.V.",東京海上日動火災保険株式会社,Finanzas y seguros,Ciudad de México,1994,19.4451,-99.1461,1
+E335,Empresa japonesa,"BOT FINANCE MEXICO, S.A. DE C.V. SOFOM, E.N.R.",東銀リース株式会社,Finanzas y seguros,Ciudad de México,2017,19.4318,-99.1449,1
+E336,Empresa japonesa,"BOT LEASE MEXICO, S.A. DE C.V.",東銀リース株式会社,Finanzas y seguros,Ciudad de México,2017,19.4318,-99.1449,1
+E337,Empresa japonesa,"SOMPO SEGUROS MEXICO, S.A. DE C.V.",SOMPOホールディングス株式会社,Finanzas y seguros,Ciudad de México,1988,19.373,-99.1888,1
+E338,Empresa japonesa,"Pride Outsourcing Solutions International, S.C.",株式会社POSI,Servicios profesionales,Ciudad de México,2016,19.4419,-99.21,1
+E339,Empresa japonesa,DELOITTE IMPUESTOS Y SERVICIOS LEGALES,( 日系企業サービスグループ),Servicios profesionales,Ciudad de México,1950,19.432590277777777,-99.14936805555556,1
+E340,Empresa japonesa,"HLS Funakubo Gutiérrez, S.C.",株式会社HLSグローバル,Servicios profesionales,Ciudad de México,2010,19.4419,-99.21,1
+E341,Empresa japonesa,"Von Wobeser y Sierra, S.C.",,Servicios profesionales,Ciudad de México,1986,19.3789,-99.2659,1
+E342,Empresa japonesa,"CC&N Abogados, S.C.",,Servicios profesionales,Ciudad de México,1993,19.4234,-99.2033,1
+E343,Empresa japonesa,"BASHAM, RINGE Y CORREA, S.C.",法律サービス,Servicios profesionales,Ciudad de México,1912,19.3789,-99.2659,1
+E344,Empresa japonesa,Cuesta Campos y Asociados,Cuesta Campos y Asociados,Servicios profesionales,Ciudad de México,1978,19.4407,-99.1964,1
+E345,Empresa japonesa,"Sallles, Sainz-Grant Thornton, S.C.",,Servicios profesionales,Ciudad de México,1979,19.3066,-99.1986,1
+E346,Empresa japonesa,"Takimoto, Cortina, Farell y Asociados, S.C.",タキモト・コルティーナ・ファレル&アソシエイツ法律事務所,Servicios profesionales,Ciudad de México,1976,19.4343,-99.1933,1
+E347,Empresa japonesa,SANCHEZ DEVANNY ESEVERRIM S.C.,アドバイジング・パ-トナー 日系企業サービス,Servicios profesionales,Ciudad de México,1996,19.4234,-99.2033,1
+E348,Empresa japonesa,"Jigyou Support Strategy, S.C.",事業サポートストラテジー社,Servicios profesionales,Ciudad de México,2016,19.4451,-99.1461,1
+E350,Empresa japonesa,"TNY Legal Mexico, S.A. DE C.V.",永田国際特許事務所,Servicios profesionales,Ciudad de México,2019,19.4343,-99.1933,1
+E351,Empresa japonesa,"MC DIAMOND PROJECT MX, S.A. DE C.V.",,Servicios profesionales,Ciudad de México,,19.4451,-99.1461,1
+E353,Empresa japonesa,"R&G consulting Services, S.C.",R&Gコンサルティングサービス,Logística y transporte,Ciudad de México,,19.3831,-99.1743,1
+E354,Empresa japonesa,"OCS DE MEXICO, S.A.",株式会社OCS,Logística y transporte,Ciudad de México,2017,19.4318,-99.1449,1
+E355,Empresa japonesa,"PRESTIGE INTERNACIONAL MEXICO LTDA, S. DE R.L. DE C.V.",株式会社プレステージ・インターナショナル,Logística y transporte,Ciudad de México,2018,19.4451,-99.1461,1
+E356,Empresa japonesa,"SERVICIOS DE NEGOCIO DE ELECTRICIDAD EN MEXICO, S. DE R.L. DE C.V.",,Servicios profesionales,Ciudad de México,2020,19.432590277777777,-99.14936805555556,1
+E357,Empresa japonesa,"SCS Professional Services México, S.A. de C.V.",SCS国際コンサルティング株式会社,Servicios profesionales,Ciudad de México,2023,19.4318,-99.1449,1
+E358,Empresa japonesa,"DSC Diversity solutions Consulting, S.C. (Kiwata Personnel)",キマタパーソネル&コンサルタンツ,Logística y transporte,Ciudad de México,2010,19.4318,-99.1449,1
+E359,Empresa japonesa,"TOP ENTERTAINMENT SERVICES, S. DE R.L. DE C.V.",Technicolor Home Entertainment,Logística y transporte,Ciudad de México,1984,19.4343,-99.1933,1
+E360,Empresa japonesa,"TFSM SERVICIOS DE MEXICO, S.A. DE C.V.",トヨタファイナンシャルサービス株式会社,Logística y transporte,Ciudad de México,2002,19.3789,-99.2659,1
+E361,Empresa japonesa,"DGC SERVICIOS MEXICO, S. DE R.L. DE C.V.",株式会社DGCテクノロジー,Logística y transporte,Ciudad de México,2020,19.432590277777777,-99.14936805555556,1
+E362,Empresa japonesa,"REPRESENTACIONES TÉCNICAS, S.A. DE C.V.",,Servicios profesionales,Ciudad de México,1959,19.4853,-99.1821,1
+E363,Empresa japonesa,"CC PLATAFORMA MEXICO, S.A. DE C.V.",クラウドクレジット株式会社,Logística y transporte,Ciudad de México,2013,19.432590277777777,-99.14936805555556,1
+E364,Empresa japonesa,"NTT DATA SERVICES MEXICO OPERATIONS, S. DE R.L. DE C.V.",株式会社NTTデータ,Logística y transporte,Ciudad de México,1988,19.4318,-99.1449,1
+E366,Empresa japonesa,"MITSUI DE MEXICO, S. DE R.L. DE C.V.",三井物産株式会社,Logística y transporte,Ciudad de México,1913,19.4451,-99.1461,1
+E367,Empresa japonesa,"NR FINANCE SERVICES, S.A. DE C.V.",,Logística y transporte,Ciudad de México,2003,19.432590277777777,-99.14936805555556,1
+E368,Empresa japonesa,Organizacion Nacional de Turismo de Japon,日本政府観光局,Servicios profesionales,Ciudad de México,2021,19.4407,-99.1964,1
+E369,Empresa japonesa,Keisen Consultores S.A. DE C.V.,経泉コンサルタント,Servicios profesionales,Ciudad de México,1990,19.468,-99.1801,1
+E370,Empresa japonesa,"GRUPO DE DESARROLLO SUSTENTABLE JALBAL, S.C.",JOHIN,Servicios profesionales,Ciudad de México,2011,19.3344,-99.1333,1
+E371,Empresa japonesa,"CYVSA LOMAS, S.A. DE C.V.",Grupo CYVSA,Manufactura,Ciudad de México,1951,19.4234,-99.2033,1
+E372,Empresa japonesa,"CYVSA NUEVO POLANCO, S.A. DE C.V.",Grupo CYVSA,Manufactura,Ciudad de México,1951,19.4234,-99.2033,1
+E373,Empresa japonesa,"CYVSA RESIDENCIAL, S.A. DE C.V.",Grupo CYVSA,Manufactura,Ciudad de México,1951,19.3631,-99.2065,1
+E374,Empresa japonesa,"CYVSA SANTA FE, S.A. DE C.V.",Grupo CYVSA,Manufactura,Ciudad de México,1951,19.380683333333334,-99.21761666666669,1
+E377,Empresa japonesa,"CYVSA MANTENIMIENTO, S.A. DE C.V.",Grupo CYVSA,Manufactura,Ciudad de México,2000,19.3631,-99.2065,1
+E378,Empresa japonesa,"DAIKIN AIRCONDITIONING MEXICO, S. DE R.L. DE C.V.",ダイキン工業株式会社,Manufactura,Ciudad de México,2024,19.3663,-99.1852,1
+E379,Empresa japonesa,"PRIMUS COATING, S.A. DE C.V.",オーエスジーコーティングサービス株式会社,Manufactura,Ciudad de México,2012,19.3624,-99.63113333333332,1
+E380,Empresa japonesa,"POLTIERE INTERNACIONAL, S.A. DE C.V.",,Manufactura,Ciudad de México,1995,20.723425,-103.534325,1
+E381,Empresa japonesa,"KYB LATINOAMERICA, S.A. DE C.V.",カヤバ株式会社,Manufactura,Ciudad de México,2005,19.4234,-99.2033,1
+E382,Empresa japonesa,"FUMAKILLA AMERICA, S.A. DE C.V.",フマキラー株式会社,Manufactura,Ciudad de México,2007,19.5161,-99.1419,1
+E383,Empresa japonesa,"KOMATSU MAQUINARIAS MEXICO RECURSOS, S.A. DE C.V.",株式会社 小松製作所,Manufactura,Ciudad de México,1991,19.3571,-99.2868,1
+E384,Empresa japonesa,"KOMATSU MAQUINARIAS MEXICO, S.A. DE C.V.",株式会社 小松製作所,Manufactura,Ciudad de México,1991,19.31000588235294,-99.50464705882354,1
+E386,Empresa japonesa,"BALLENAM, S.A. DE C.V.",,Manufactura,Ciudad de México,2014,19.41765,-99.1773,1
+E387,Empresa japonesa,"MELOS, S.A. DE C.V.",,Manufactura,Ciudad de México,2007,19.4812416,-99.1800792,1
+E388,Empresa japonesa,"MARUCHAN DE MEXICO, S.A. DE C.V.",東洋水産株式会社,Manufactura,Ciudad de México,1953,19.3654,-99.1446,1
+E389,Empresa japonesa,"Yakult, S.A. de C.V.",ヤクルト本社,Manufactura,Ciudad de México,1981,19.3428,-98.7789,1
+E391,Empresa japonesa,"MITSUBISHI HEAVY INDUSTRIES MEXICANA, S.A. DE C.V.",三菱重工業株式会社,Manufactura,Ciudad de México,2003,19.4451,-99.1461,1
+E392,Empresa japonesa,P&F Mexicana S.A. De C.V,P&f Group,Manufactura,Ciudad de México,2017,19.4343,-99.1933,1
+E393,Empresa japonesa,ThreeBond Manufacturing Mexicana S.A de C.V.,スリーボンドグループ,Manufactura,Ciudad de México,1999,19.4451,-99.1461,1
+E394,Empresa japonesa,"HITACHI MEXICO, S.A. DE C.V.",株式会社日立製作所,Manufactura,Ciudad de México,2023,19.5128,-99.2634,1
+E395,Empresa japonesa,"Mayekawa de México, S.A. DE C.V.",前川製作所,Manufactura,Ciudad de México,1964,19.4121,-99.1795,1
+E396,Empresa japonesa,"NISSEI MEXICO, S.A. DE C.V.",日精樹脂工業株式会社,Manufactura,Ciudad de México,1993,19.454,-99.1799,1
+E399,Empresa japonesa,"SODICK TECNOLOGIA MEXICO, S.A. DE C.V.",株式会社ソディック,Manufactura,Ciudad de México,2022,19.4419,-99.21,1
+E400,Empresa japonesa,"MEXICO JAPON TECH, S.A. DE C.V.",株式会社ワイテック,Manufactura,Ciudad de México,,20.619053333333333,-101.21385333333332,1
+E402,Empresa japonesa,"KEYENCE MEXICO, S.A. DE C.V.",株式会社キーエンス,Manufactura,Ciudad de México,1984,19.4451,-99.1461,1
+E403,Empresa japonesa,"Nippon Steel North America, Inc. Mexico Office",日本製鉄株式会社,Manufactura,Ciudad de México,2013,19.4233,-99.1893,1
+E404,Empresa japonesa,"JFE Steel de Mexico, S.A. DE C,V,",JFEスチール株式会社,Manufactura,Ciudad de México,2021,19.4233,-99.1893,1
+E407,Empresa japonesa,"Makita Mexico, S.A. de C.V.",株式会社マキタ,Manufactura,Ciudad de México,1994,19.4853,-99.1821,1
+E408,Empresa japonesa,"MARUBENI-ITOCHU STEEL MEXICO, S.A. DE C.V.",伊藤忠丸紅鉄鋼株式会社,Manufactura,Ciudad de México,2001,19.4234,-99.2033,1
+E409,Empresa japonesa,"OSG-ROYCO, S.A. DE C.V.",オーエスジー株式会社,Manufactura,Ciudad de México,1994,19.5103,-99.1508,1
+E410,Empresa japonesa,"YAMAHA DE MEXICO, S.A. DE C.V.",ヤマハ株式会社,Manufactura,Ciudad de México,1958,19.3663,-99.1852,1
+E411,Empresa japonesa,"KYOCERA MITA MEXICO, S.A. DE C.V.",京セラ株式会社,Manufactura,Ciudad de México,1987,19.4343,-99.1933,1
+E412,Empresa japonesa,"NISSEI ASB CENTRO AMERICA, S.A. DE C.V.",日精エー・エス・ビー機械株式会社,Manufactura,Ciudad de México,1995,19.4121,-99.1795,1
+E413,Empresa japonesa,"DUCTOS Y FORMAS, S.A. DE C.V.",,Manufactura,Ciudad de México,2003,19.3631,-99.2065,1
+E414,Empresa japonesa,"ARTES GRAFICAS PANORAMA, S.A. DE C.V.",,Manufactura,Ciudad de México,1968,19.4024,-99.0971,1
+E415,Empresa japonesa,"COLOR TECHNOLOGY INTERNACIONAL, S.A. DE C.V.",東京インキ株式会社,Manufactura,Ciudad de México,1989,19.4024,-99.0971,1
+E416,Empresa japonesa,"Jeol de Mexico, S.A. DE C.V.",日本電子株式会社,Manufactura,Ciudad de México,1991,19.3928,-99.1729,1
+E417,Empresa japonesa,JANOME MEXICO S. DE R.L. DE C.V.,株式会社ジャノメ,Manufactura,Ciudad de México,1995,19.3567,-99.17835,1
+E418,Empresa japonesa,"CONTROLADORA CERREY, S.A. DE C.V.",,Manufactura,Ciudad de México,,25.75443333333333,-100.35603333333331,1
+E419,Empresa japonesa,"Aoki Mexico, S.A. DE C.V.",株式会社 青木固研究所,Manufactura,Ciudad de México,1990,19.4153,-99.0829,1
+E420,Empresa japonesa,"SGM AUTOMOTRIZ DE MEXICO, S.A. DE C.V.",株式会社SUBARU,Manufactura,Ciudad de México,,19.4451,-99.1461,1
+E422,Empresa japonesa,"FUJI KINZOKU MEXICANA, S.A. DE C.V.",富士金属株式会社,Manufactura,Ciudad de México,1968,21.01481111111111,-101.38546666666667,1
+E423,Empresa japonesa,"CALIFORNIA M.P.J., S.A. DE C.V.",株式会社モード・プランニング・ジャパン,Manufactura,Ciudad de México,2018,18.9135,-99.2356,1
+E424,Empresa japonesa,CITIZEN DE MEXICO S. DE R.L. DE C.V.,シチズン,Manufactura,Ciudad de México,1968,19.3654,-99.1446,1
+E425,Empresa japonesa,"ENCOUNTER JAPON COMMUNICATION, S.A. DE C.V.",株式会社Encounter Japan,Servicios,Ciudad de México,2016,19.381,-99.1929,1
+E426,Empresa japonesa,"Anime Renow Latam, S. de R.L. de C.V",REMOW株式会社,Servicios,Ciudad de México,2021,19.4181,-99.1634,1
+E429,Empresa japonesa,"SONY PICTURES RELEASING DE MEXICO, S.A. DE C.V.",ソニー株式会社,Servicios,Ciudad de México,1985,19.3741,-99.2563,1
+E430,Empresa japonesa,"COMUNICACION Y AUDIO JAPONES, S.A. DE C.V.",,Servicios,Ciudad de México,,19.3831,-99.1743,1
+E431,Empresa japonesa,"COLUMBIA PICTURES PRODUCCIONES MEXICO, S.A. DE MEXICO",ソニーグループについて,Servicios,Ciudad de México,2022,19.3741,-99.2563,1
+E432,Empresa japonesa,"SONY MUSIC ENTERTAINMENT MEXICO, S.A. DE C.V.",株式会社ソニー・ミュージックエンタテインメント,Servicios,Ciudad de México,1969,19.4343,-99.1933,1
+E433,Empresa japonesa,"PRODUCTORA MAGNIFICA, S.A. DE C.V.",USA,Servicios,Ciudad de México,,19.36616693227092,-99.22391075697212,1
+E434,Empresa japonesa,Nikkei Inc.,日本経済新聞社,Servicios,Ciudad de México,2016,19.4318,-99.1449,1
+E435,Empresa japonesa,"BICORDE BUSINESS EXPANSION, S.A. DE C.V.",Bicorde コンサルティング,Servicios,Ciudad de México,1968,19.3686,-99.1622,1
+E436,Empresa japonesa,NTT DATA MEXICO S. DE R.L. DE C.V.,株式会社NTTデータ,Servicios,Ciudad de México,1974,19.4318,-99.1449,1
+E437,Empresa japonesa,"Dowa Metals & Mining Co., Ltd.",DOWAメタルマイン株式会社,Minería y acero,Ciudad de México,1994,19.4343,-99.1933,1
+E438,Empresa japonesa,"ENEOS MEXICO, S.A. DE C.V.",ENEOS株式会社,Minería y acero,Ciudad de México,2015,19.4451,-99.1461,1
+E439,Empresa japonesa,"INPEX EP MEXICO PB-03, S.A. DE C.V.",国際石油開発帝石株式会社,Minería y acero,Ciudad de México,2018,19.3619,-99.1904,1
+E440,Empresa japonesa,"INPEX EP MEXICO, S.A. DE C.V.",国際石油開発帝石株式会社,Minería y acero,Ciudad de México,2018,19.3619,-99.1904,1
+E441,Empresa japonesa,Embajada del Japón en México,在メキシコ日本国大使館,"Educación, asociaciones y gobierno",Ciudad de México,1974,19.4451,-99.1461,1
+E442,Empresa japonesa,"Eisai Laboratorios, S. DE R.L. DE C.V.",エーザイ株式会社,Salud y farmacéutica,Ciudad de México,2013,19.43634947368421,-99.19742421052632,1
+E444,Empresa japonesa,COMPAÑIA INTERNACIONAL DE COMERCIO,株式会社KSK,Salud y farmacéutica,Ciudad de México,1938,19.35667,-99.09561,1
+E445,Empresa japonesa,"SHIRE PHARMACEUTICALS MEXICO, S.A. DE C.V.",武田薬品工業株式会社,Salud y farmacéutica,Ciudad de México,2019,19.4451,-99.1461,1
+E446,Empresa japonesa,Astellas Farma Mexico S DE R.L. DE C.V.,アステラス製薬株式会社,Salud y farmacéutica,Ciudad de México,2020,19.35695,-99.2866375,1
+E447,Empresa japonesa,"Cámara Japonesa de Comercio e Industria de Mexico, A.C.",メキシコ日本商工会議所,Servicios,Ciudad de México,1950,19.3479,-99.2232,1
+E448,Empresa japonesa,"PROMOTORA NACIONAL DE INMUEBLES, S.A. DE C.V.",,Construcción e inmobiliario,Ciudad de México,,19.4364,-99.1553,1
+E450,Empresa japonesa,"INMUEBLES SCMX, S.A. DE C.V.",,Construcción e inmobiliario,Ciudad de México,1968,19.4343,-99.1933,1
+E452,Empresa japonesa,"BROTHER INTERNATIONAL DE MEXICO, S.A. DE C.V.",ブラザー工業株式会社,Comercio,Ciudad de México,1992,19.3571,-99.2868,1
+E454,Empresa japonesa,"N.M. MEXICO SERVICE, S.A. DE C.V.",,Comercio,Ciudad de México,,19.432590277777777,-99.14936805555556,1
+E455,Empresa japonesa,"ASICS SPORTS MEXICO, S.A. DE C.V.",株式会社アシックス,Comercio,Ciudad de México,2013,19.3571,-99.2868,1
+E456,Empresa japonesa,"TOMAY TRADE COMPANY, S.A. DE C.V.",TOMAY JAPAN合同会社,Comercio,Ciudad de México,2021,19.4348,-99.0886,1
+E457,Empresa japonesa,"NIKON MEXICO, S.A. DE C.V.",株式会社ニコン,Comercio,Ciudad de México,2009,19.4318,-99.1449,1
+E458,Empresa japonesa,"PETROWASH, S.A. DE C.V.",,Comercio,Ciudad de México,1996,19.3502,-99.0223,1
+E459,Empresa japonesa,"CBC PRIMERO MEXICO, S.A. DE C.V.",CBC株式会社,Comercio,Ciudad de México,2017,19.4343,-99.1933,1
+E461,Empresa japonesa,"CASIO MEXICO MARKETING, S. DE R.L. DE C.V.",カシオ計算機株式会社,Comercio,Ciudad de México,2008,19.373,-99.1839,1
+E462,Empresa japonesa,"TEC ELECTRONICA, S.A. DE C.V.",東芝テック(株),Comercio,Ciudad de México,1979,19.4165,-99.1493,1
+E463,Empresa japonesa,"Olympus America de Mexico, S.A. de C.V",オリンパス株式会社,Comercio,Ciudad de México,2010,19.3928,-99.1729,1
+E464,Empresa japonesa,"J'S ISLAND, S. DE R.L. DE C.V.",,Comercio,Ciudad de México,,19.3831,-99.1743,1
+E465,Empresa japonesa,"IKUE TRADING, S.A. DE C.V",ikue イクエ,Comercio,Ciudad de México,,19.269908387096773,-99.10216064516128,1
+E466,Empresa japonesa,"GAMELA MEXICO, S.A. DE C.V.",,Comercio,Ciudad de México,,19.4318,-99.1449,1
+E467,Empresa japonesa,"MURATA MACHINERY MEXICO, S. DE R.L. DE C.V.",村田機械株式会社,Comercio,Ciudad de México,2013,19.4181,-99.1634,1
+E468,Empresa japonesa,"CHORI COMERCIAL DE MEXICO, S.A. DE C.V.",蝶理株式会社,Comercio,Ciudad de México,2017,19.4407,-99.1964,1
+E469,Empresa japonesa,"NAKANISHI CONVEYOR DE MEXICO, S. DE R.L. DE C.V.",中西金属工業株式会社,Comercio,Ciudad de México,1999,19.4318,-99.1449,1
+E470,Empresa japonesa,"Nippon Steel Trading México, s.A. de C.V.",日哲物産株式会社,Comercio,Ciudad de México,2013,19.373,-99.1839,1
+E471,Empresa japonesa,"METAL ONE DE MEXICO, S.A. DE C.V.",株式会社メタルワン,Comercio,Ciudad de México,2011,19.4451,-99.1461,1
+E472,Empresa japonesa,METAL ONE STEEL SERVICE DE MEXICO SA DE CV,株式会社メタルワン,Comercio,Ciudad de México,2020,19.432590277777777,-99.14936805555556,1
+E473,Empresa japonesa,"ROLAND INSTRUMENTOS MUSICALES MEXICO, S. DE R.L. DE C.V.",ローランド株式会社,Comercio,Ciudad de México,1996,19.4343,-99.1933,1
+E474,Empresa japonesa,"CANON MEXICANA, S. DE R.L. DE C.V.",キヤノンマーケティングジャパン株式会社,Comercio,Ciudad de México,1978,19.4234,-99.2033,1
+E475,Empresa japonesa,"NORITSU MEXICO, S.A. DE C.V.",株式会社ノーリツ,Comercio,Ciudad de México,1998,19.362,-99.1668,1
+E477,Empresa japonesa,"PENTEL DE MEXICO, S.A. DE C.V.",ぺんてる株式会社,Comercio,Ciudad de México,1997,19.4583,-99.2105,1
+E478,Empresa japonesa,"Zebra México, S.A. de C.V.",ゼブラ株式会社,Comercio,Ciudad de México,1997,19.4674,-99.1204,1
+E479,Empresa japonesa,"Excelente Oficina Y Servicio, S.A. De C.V.",,Comercio,Ciudad de México,2010,19.3975,-99.1422,1
+E480,Empresa japonesa,"UBE México, S. de R.L. de C.V.",UBE株式会社,Comercio,Ciudad de México,2014,19.3928,-99.1729,1
+E482,Empresa japonesa,"Japan Tobacco International Distribution México, S. de R.L. de C.V.",日本たばこ産業株式会社,Comercio,Ciudad de México,2022,19.4311,-99.1775,1
+E483,Empresa japonesa,Fundación Japón en México,国際交流基金,"Educación, asociaciones y gobierno",Ciudad de México,1987,19.4343,-99.1933,1
+E484,Empresa japonesa,"OSSA IT, SAPI de C.V.",Kuantik Key Metrics,Servicios,Ciudad de México,2022,19.4343,-99.1933,1
+E486,Empresa japonesa,"HIMEX SERVICIOS, S.A. DE C.V.",日野自動車株式会社,Servicios,Ciudad de México,2008,19.4234,-99.2033,1
+E487,Empresa japonesa,"MALTI SUPER TRANS, S.A. DE C.V.",,Servicios,Ciudad de México,,19.4181,-99.1634,1
+E488,Empresa japonesa,"EL ACENTO GRAPHIC, S.A. DE C.V.",,Servicios,Ciudad de México,1998,19.3831,-99.1743,1
+E489,Empresa japonesa,"TOP en Español, S. de R.L. de C.V.","TOP en Español, S. de R.L. de C.V.",Servicios,Ciudad de México,2013,19.4451,-99.1461,1
+E490,Empresa japonesa,"ALJ SERVICIOS, S.A. DE C.V.",株式会社エーエルジェイ,Servicios,Ciudad de México,,19.4364,-99.1553,1
+E492,Empresa japonesa,"PACIFICO TRADING, S.A. DE C.V.",Pacific Trade,Servicios,Ciudad de México,2017,19.3928,-99.1729,1
+E493,Empresa japonesa,"SCMX SERVICIOS, S.A. DE C.V.",,Servicios,Ciudad de México,1992,19.4451,-99.1461,1
+E494,Empresa japonesa,"SERVICENTRO TMLA, S.A. DE C.V.",,Servicios,Ciudad de México,1988,19.48,-99.1913,1
+E495,Empresa japonesa,"CORPORACION VERMEX, S.A. DE C.V.",,Servicios,Ciudad de México,1968,19.4,-99.0667,1
+E497,Empresa japonesa,"RESTAURANTE SUNTORY DE SANTA FE, S.A. DE C.V.",燦鳥,Servicios,Ciudad de México,1970,19.4234,-99.2033,1
+E498,Empresa japonesa,"RESTAURANTES SUNTORY, S.A.",燦鳥,Servicios,Ciudad de México,1970,19.3654,-99.1446,1
+E499,Empresa japonesa,"ZENSHO FOOD DE MEXICO, S.A. DE C.V.",株式会社 ゼンショーホールディングス,Servicios,Ciudad de México,2011,19.3928,-99.1729,1
+E500,Empresa japonesa,"Corporacion K & M Internacional, S.A. de C.V.",株式会社ケー・アンド・エムインターナショナル,Servicios,Ciudad de México,,19.432590277777777,-99.14936805555556,1
+E501,Empresa japonesa,"DELY ORIENTAL FOOD, S.A. DE C.V.","Dely Oriental Food, S.A. de C.V.",Servicios,Ciudad de México,,19.432590277777777,-99.14936805555556,1
+E503,Empresa japonesa,"Rosvel Comunicaciones, S.A. DE C.V.",,Servicios,Ciudad de México,2014,19.387454385964915,-99.10668421052632,1
+E505,Empresa japonesa,"OPERADORA NIKKO MEXICO, S.A. DE C.V.",ニッコー株式会社,Servicios,Ciudad de México,1972,19.37048,-99.04912,1
+E507,Empresa japonesa,"HITACHI HIGH-TECHNOLOGIES MEXICO, S.A. DE C.V.",株式会社日立製作所,Tecnología,Ciudad de México,1998,19.4451,-99.1461,1
+E508,Empresa japonesa,"HITACHI VANTARA, S.A. DE C.V.",株式会社日立製作所,Tecnología,Ciudad de México,2023,19.3867,-99.241,1
+E509,Empresa japonesa,"AIFORENSE JAPON DATA RECOVERY INSTITUTE, S.A. DE C.V.","Aiforense Japan Data Recovery, inc.",Tecnología,Ciudad de México,1998,19.269,-99.2684,1
+E510,Empresa japonesa,"TECHNO CONFIANZA, S.A. DE C.V.",株式会社テクノステート,Tecnología,Ciudad de México,2013,22.118,-100.9241,1
+E511,Empresa japonesa,"KOSHIDA MEXICO, S.A. DE C.V.",株式会社コシダテック,Tecnología,Ciudad de México,,19.3928,-99.1729,1
+E512,Empresa japonesa,"NIPPON KOEI LATIN AMERICA-CARIBBEAN MEXICO, S. DE R.L. DE C.V.",日本工営株式会社,Tecnología,Ciudad de México,2003,19.3831,-99.1743,1
+E513,Empresa japonesa,"NTT DATA SERVICES MEXICO, S. DE R.L. DE C.V.",株式会社NTTデータ,Tecnología,Ciudad de México,2001,19.4318,-99.1449,1
+E514,Empresa japonesa,"FUJITSU MEXICO, S.A. DE C.V.",富士通株式会社,Tecnología,Ciudad de México,2000,19.4451,-99.1461,1
+E515,Empresa japonesa,"AUTEC MEXICO, S.A. DE C.V.",株式会社オーディオテクニカ,Tecnología,Ciudad de México,1994,19.4043,-99.1928,1
+E516,Empresa japonesa,"MEXICO KANKO, S.A. DE C.V.",メキシコ観光 Mexico Kanko SA de CV,Servicios,Ciudad de México,1968,19.4451,-99.1461,1
+E517,Empresa japonesa,"Viajes toyo Mexicano, S.A. de C.V.",東洋旅行,Servicios,Ciudad de México,1986,19.4121,-99.1795,1
+E518,Empresa japonesa,Mikado travel,"MIKADO TRAVEL S.A. de C,V. ( 株式会社 ミカド トラベル)",Servicios,Ciudad de México,1992,19.432590277777777,-99.14936805555556,1
+E519,Empresa japonesa,"CREATIVE TOURISM & LEISURE, S.A. DE C.V.","Creative Tourism & Leisure, S.A. de C.V.",Servicios,Ciudad de México,2002,19.4121,-99.1795,1
+E522,Empresa japonesa,"COSMOS TOURS, S.A. DE C.V.",Globus (Italy),Servicios,Ciudad de México,,19.4451,-99.1461,1
+E524,Empresa japonesa,"NISSAN EXPORTS DE MEXICO, S. DE R.L. DE C.V.",日産自動車株式会社,Logística y transporte,Ciudad de México,1959,19.3567,-99.17835,1
+E525,Empresa japonesa,All Nippon Airways Co. Ltd Mexico Office,全日本空輸,Logística y transporte,Ciudad de México,1952,32.26725714285714,-114.98855714285716,1
+E526,Empresa japonesa,"ITOCHU MEXICO, S.A. DE C.V.",伊藤忠商事株式会社,Logística y transporte,Ciudad de México,1950,19.4451,-99.1461,1
+E527,Empresa japonesa,"WATAHAN DE MEXICO,S.A.DE C.V.",綿半ホールディングス株式会社,Logística y transporte,Ciudad de México,1982,19.4451,-99.1461,1
+E528,Empresa japonesa,"NIPPON EXPRESS DE MEXICO, S.A. DE C.V.",日本通運株式会社,Logística y transporte,Ciudad de México,1990,19.3765,-99.1802,1
+E529,Empresa japonesa,"KINTETSU WORLD EXPRESS MEXICO, S.A. DE C.V.",株式会社近鉄エクスプレス,Logística y transporte,Ciudad de México,2013,19.3831,-99.1743,1
+E530,Empresa japonesa,"K LINE LOGISTIC SERVICE MEXICO, S.A. DE C.V.",川崎汽船株式会社,Logística y transporte,Ciudad de México,2023,19.4348,-99.0886,1
+E531,Empresa japonesa,"NM POWER MEXICO, S.A. DE C.V.",,Logística y transporte,Ciudad de México,,19.4581,-99.1562,1
+E532,Empresa japonesa,"MEXTRANS INC., S.A. DE C.V.",MAGNADATA GROUP,Logística y transporte,Ciudad de México,1978,19.4615,-99.1489,1
+E533,Empresa japonesa,MITSUI OSK LINE,商船三井,Logística y transporte,Ciudad de México,2007,19.4364,-99.1553,1
+E534,Empresa japonesa,"KAWASAKI KISEN DE MEXICO, S.A. DE C.V.",川崎汽船株式会社,Logística y transporte,Ciudad de México,1977,19.3928,-99.1729,1
+E535,Empresa japonesa,"Hankyu Hanshin Express Mexico, S.A. DE C.V.",株式会社阪急阪神エクスプレス,Logística y transporte,Ciudad de México,2013,19.432590277777777,-99.14936805555556,1
+E536,Empresa japonesa,"NNR GLOBAL LOGISTICS MEXICO, S.A. DE C.V.",西日本鉄道株式会社,Logística y transporte,Ciudad de México,2014,19.4343,-99.1933,1
+E537,Empresa japonesa,"OPTEC EXPRESS DE MEXCO, S.A. DE C.V.",オプテックエクスプレス,Logística y transporte,Ciudad de México,2016,19.3705,-99.1563,1
+E538,Empresa japonesa,"ONE Ocean Network Express Shipping México, S.A. de C.V.",オーシャン ネットワーク エクスプレス ホールディングス株式会社,Logística y transporte,Ciudad de México,2017,19.4318,-99.1449,1
+E539,Empresa japonesa,"NYK DE MEXICO, S.A. DE C.V.",日本郵船株式会社,Logística y transporte,Ciudad de México,2003,19.4318,-99.1449,1
+E540,Empresa japonesa,"GRUPO YAZAKI, S.A. DE C.V.",矢崎グループ情報,Automotriz,Chihuahua,1982,28.74237,-106.21135,1
+E541,Empresa japonesa,"YAZAKI COMPONENTES DE MEXICO, S. DE R.L. DE C.V.",矢崎グループ情報,Electrónica,Chihuahua,1982,28.81615616766467,-106.2404622754491,1
+E542,Empresa japonesa,"CONDUCTORES TECNOLOGICOS DE JUAREZ, S.A. DE C.V.",住友電装株式会社,Automotriz,Chihuahua,1986,31.6829,-106.371,1
+E543,Empresa japonesa,"TDK DE MEXICO, S.A. DE C.V.",TDK株式会社,Electrónica,Chihuahua,1990,31.708725,-106.404425,1
+E544,Empresa japonesa,"NICHIRIN COUPLER TEC MEXICO, S.A. DE C.V.",株式会社ニチリン,Automotriz,Chihuahua,1998,31.6622,-106.40746666666666,1
+E545,Empresa japonesa,"MARELLI AUTOMOTIVE LIGHTING JUAREZ MEXICO, S.A. DE C.V.",マレリグループ会社,Automotriz,Chihuahua,1999,31.675040000000003,-106.47698,1
+E546,Empresa japonesa,"CENA ELECTROMEX, S.A. DE C.V.",,Electrónica,Chihuahua,2017,31.6641,-106.353,1
+E547,Empresa japonesa,"NIDEC AUTOMOTIVE MOTOR MEXICANA, S. DE R.L. DE C.V.",ニデック株式会社,Automotriz,Chihuahua,2019,31.675040000000003,-106.47698,1
+E548,Empresa japonesa,"S-RIKO AUTOMOTIVE HOSE DE CHIHUAHUA, S.A.P.I. DE C.V.",住友理工株式会社,Automotriz,Chihuahua,2021,28.7827,-106.1538,1
+E549,Empresa japonesa,"POLY-GLU DE MEXICO, S.A. DE C.V.",POLY-GLU SOCIAL BUSINESS 株式会社,Manufactura,Chihuahua,2024,31.615350000000003,-106.38106341463414,1
+E550,Empresa japonesa,RUIPAMURA S. DE. R.L. DE C.V.,類パ村,Servicios,Chihuahua,,31.68134615384616,-106.45516153846152,1
+E551,Empresa japonesa,"S-Riko Automotive Hose Sales Chihuahua, S. de R.L. de C.V.",住友理工株式会社,Comercio,Chihuahua,2021,28.7827,-106.1538,1
+E552,Empresa japonesa,"PLANTA SALTILLO SPV, S. DE R.L. DE C.V.",Draxton,Automotriz,Coahuila,1971,25.277933333333333,-101.14348333333334,1
+E553,Empresa japonesa,"Denso Air Systems de Mexic, S.A. DE C.V.",株式会社デンソーエアシステムズ,Automotriz,Coahuila,1994,26.9723,-101.4735,1
+E554,Empresa japonesa,"TB Sewtech de Mexico, S. de R.L. de C.V",トヨタ紡織株式会社,Automotriz,Coahuila,2011,22.4113,-101.11,1
+E555,Empresa japonesa,"COILPLUS MEXICANA, S.A. DE C.V.",株式会社メタルワン,Manufactura,Coahuila,2011,25.56052,-101.02425,1
+E556,Empresa japonesa,Higuchi Manufacturing Mexico S. DE R.L. DE C.V.,株式会社樋口製作所,Automotriz,Coahuila,2013,29.418333333333333,-101.71976666666669,1
+E557,Empresa japonesa,TEIJIN Teijin Automotive Technologies,帝人株式会社,Automotriz,Coahuila,2017,25.1725003021148,-101.08591601208458,1
+E558,Empresa japonesa,INSTITUTO ESTATAL DE CAPACITACION (IECA),,Servicios profesionales,Guanajuato,,20.9666,-101.24963333333334,1
+E559,Empresa japonesa,PRODUCE LOVERS MEXICO S.A. DE C.V.,,Agroalimentos,Guanajuato,1994,21.1676,-101.7383,1
+E560,Empresa japonesa,OZBLU SUN FARMS S.A. DE C.V.,South Africa,Agroalimentos,Guanajuato,2013,20.665654545454547,-101.57650909090908,1
+E561,Empresa japonesa,XTRA CONGELADOS NATURALES S.A. DE C.V.,,Agroalimentos,Guanajuato,2010,20.945675,-101.747275,1
+E562,Empresa japonesa,AVOIR HYLIFE MEXICO SA DE CV,,Agroalimentos,Guanajuato,2015,20.20328888888889,-100.89232962962964,1
+E563,Empresa japonesa,INTEGRADORA HORTICOLA DEL BAJIO S. DE R.L. DE C.V.,,Agroalimentos,Guanajuato,2019,20.561244444444444,-100.85856666666668,1
+E564,Empresa japonesa,DIPASA INTERNACIONAL DE MEXICO S.A. DE C.V.,,Agroalimentos,Guanajuato,1974,20.479067647058827,-100.99083529411764,1
+E565,Empresa japonesa,GRANJERO FELIZ S. DE R.L. DE C.V.,,Agroalimentos,Guanajuato,1983,20.333665217391307,-101.80482173913045,1
+E566,Empresa japonesa,MAR BRAN S.A. DE C.V.,,Agroalimentos,Guanajuato,1962,20.662725,-101.37205,1
+E567,Empresa japonesa,SCHENEIDER TANNING S.A. DE. C.V.,,Agroalimentos,Guanajuato,2011,21.0644,-101.6957,1
+E568,Empresa japonesa,TEQUILERA CORRALEJO S.A. DE C.V.,,Agroalimentos,Guanajuato,1995,20.4771646965812,-101.7339701965812,1
+E569,Empresa japonesa,AGROFRESCO S.A. DE CV,,Agroalimentos,Guanajuato,2008,21.1417,-100.9419,1
+E570,Empresa japonesa,EXPOR SAN ANTONIO S.A DE C.V.,,Agroalimentos,Guanajuato,1989,20.527417142857143,-100.98438857142858,1
+E571,Empresa japonesa,SUELAS ESMAR S.A. DE C.V.,,Agroalimentos,Guanajuato,1989,21.1005,-101.6662,1
+E572,Empresa japonesa,GOOD FOOD SMA SAPI. DE C.V.,,Agroalimentos,Guanajuato,2010,20.9137,-100.7448,1
+E573,Empresa japonesa,"IDAKA PRECISION TOOLS MEXICO, S.A. DE C.V.",株式会社井高,Automotriz,Guanajuato,2014,21.10682071984436,-101.63936021400778,1
+E574,Empresa japonesa,MARQUADT MEXICO S. DE R.L. DE C.V.,Germany,Automotriz,Guanajuato,2014,20.77435833333333,-101.3784,1
+E575,Empresa japonesa,"Sun Phoenix Mexico, S.A DE C.V.",三洋貿易株式会社,Automotriz,Guanajuato,2016,20.669948007246376,-101.37807173913043,1
+E576,Empresa japonesa,"HAL ALUMINUM MEXICO, S.A. DE C.V.",広島アルミニウム工業株式会社,Automotriz,Guanajuato,1997,20.985475,-101.44512083333332,1
+E577,Empresa japonesa,"PARKER NETSUSHORI MEXICANA, S.A. DE C.V.",パーカー熱処理工業株式会社,Automotriz,Guanajuato,2007,20.669375,-101.397925,1
+E578,Empresa japonesa,"DIPSOL MEXICO, S.A. DE C.V.",ディップソール(株)市原工場,Automotriz,Guanajuato,1953,21.008870361445787,-101.26424120481929,1
+E580,Empresa japonesa,HIRSCHMANN AUTOMOTIVE MEXICO S. DE R.L DE C.V.,,Automotriz,Guanajuato,1974,20.967438461538464,-100.62011153846152,1
+E581,Empresa japonesa,GKN DRIVELINE CELAYA S.A. DE C.V.,,Automotriz,Guanajuato,1979,20.561244444444444,-100.85856666666668,1
+E582,Empresa japonesa,"MEXICO MS MOLD, S.A. DE C.V.",先代迫田満志が創業。(頭文字からエムエスと名付ける,Automotriz,Guanajuato,1980,20.985475,-101.44512083333332,1
+E583,Empresa japonesa,Grupo Yazaki S.A. de C.V.,矢崎総業,Automotriz,Guanajuato,1982,21.092966666666666,-101.72763333333334,1
+E584,Empresa japonesa,YAZAKI Group,矢崎グループ,Automotriz,Guanajuato,1982,20.985475,-101.44512083333332,1
+E585,Empresa japonesa,Honda de Mexico S.A. de C.V.,本田技研工業(株),Automotriz,Guanajuato,1985,20.50602967032967,-100.8064574175824,1
+E587,Empresa japonesa,Mitsuba de Mexico Corporation S.A. de C.V.,(株)ミツバ,Automotriz,Guanajuato,1986,25.78332,-100.18488,1
+E588,Empresa japonesa,"ANAGLB Trading, S. de R.L de C.V.",西芝電機株式会社,Automotriz,Guanajuato,1988,20.79726666666667,-101.3312,1
+E589,Empresa japonesa,"SMC CORPORATION MEXICO, S.A. DE C.V.",SMC株式会社,Automotriz,Guanajuato,1989,21.008870361445787,-101.26424120481929,1
+E590,Empresa japonesa,"SETEX Automotive Mexico, S.A. de C.V.",(株)タチエス,Automotriz,Guanajuato,1991,20.5097,-100.6239,1
+E591,Empresa japonesa,DENSO México S.A. De C.V.,(株)デンソー,Automotriz,Guanajuato,1994,25.7771,-100.21028333333334,1
+E592,Empresa japonesa,KASAI MEXICANA S.A. DE C. V. (Headquarters & Leon Plant) (Silao Plant),河西工業,Automotriz,Guanajuato,1997,21.09205,-101.65931666666668,1
+E593,Empresa japonesa,KASAI MEXICANA S.A. DE. C.V.,河西工業株式会社,Automotriz,Guanajuato,1997,21.09205,-101.65931666666668,1
+E595,Empresa japonesa,Hirotec Mexico S.A. de C.V. / Hirotec Tooling de Mexico S. de R.L. de C.V.,ヒロテック,Automotriz,Guanajuato,1998,20.91936666666667,-101.41790277777778,1
+E596,Empresa japonesa,PEC Pacific Engineering Corporation,太平洋精工株式会社(英文社名 Pacific Engineering Corporation),Automotriz,Guanajuato,1998,20.985475,-101.44512083333332,1
+E597,Empresa japonesa,"Ikegami Mold de Mexico, S.A. de C.V",池上金型工業株式会社,Automotriz,Guanajuato,1998,20.60197,-101.44354,1
+E598,Empresa japonesa,BHTC MEXICOSA DE CV,,Automotriz,Guanajuato,1999,20.948125,-100.69525416666666,1
+E599,Empresa japonesa,"Techno Associe de México, S.A. DE C.V.",株式会社テクノアソシエ,Automotriz,Guanajuato,1999,20.9794,-101.4164,1
+E600,Empresa japonesa,PINTURA ESTAMPADO Y MONTAJE S.A. DE C.V.,,Automotriz,Guanajuato,2002,20.53945555555556,-100.76086666666669,1
+E601,Empresa japonesa,KYB Mexico S.A. de C.V.,カヤバ工業,Automotriz,Guanajuato,2004,20.985475,-101.44512083333332,1
+E602,Empresa japonesa,"Mazda Motor Manufacturing de Mexico, S.A. de C.V.",マツダ(株),Automotriz,Guanajuato,2014,21.008870361445787,-101.26424120481929,1
+E603,Empresa japonesa,Toyota Motor Sales de Mexico,トヨタ (マツダへの生産委託),Automotriz,Guanajuato,2004,20.551884653465347,-100.63916485148516,1
+E604,Empresa japonesa,"JOHNAN DE MEXICO, S. A. DE C. V.",城南製作所,Automotriz,Guanajuato,2008,20.979,-101.4354,1
+E605,Empresa japonesa,"G.S.W. DE GUANAJUATO,S. DE R.L. DE C.V.",(株)ジーエスエレテック,Automotriz,Guanajuato,2014,21.1417,-100.9419,1
+E606,Empresa japonesa,"HINO MOTORS MANUFACTURING MEXICO, S.A. DE C.V.",日野自動車株式会社,Automotriz,Guanajuato,2007,20.985475,-101.44512083333332,1
+E607,Empresa japonesa,FAURECIA SUSTEMAS AUTOMOTRICES DE MEXICO S.A. DE C.V.,,Automotriz,Guanajuato,1997,22.118,-100.9241,1
+E608,Empresa japonesa,HAL Aluminum México S.A. de C.V.,広島アルミニウム,Automotriz,Guanajuato,1997,20.985475,-101.44512083333332,1
+E609,Empresa japonesa,Kinugawa México S. A de C. V.,鬼怒川ゴム,Automotriz,Guanajuato,2010,20.657083333333333,-101.39638333333332,1
+E610,Empresa japonesa,"Kinugawa Rubber Industrial co., Ltd.",鬼怒川ゴム工業株式会社,Automotriz,Guanajuato,2010,20.657083333333333,-101.39638333333332,1
+E611,Empresa japonesa,"TQ1 de Mexico,S.A. de C.V.","(株)東洋クオリティワン 40% UREBLOCK, S.A. de C.V. 35% 長瀬産業(株) 25%",Automotriz,Guanajuato,2012,21.0926,-101.7587,1
+E612,Empresa japonesa,"G-ONE AUTO PARTS DE MEXICO, S.A. DE C.V.",(株)ジーテクト (株)エイチワン,Automotriz,Guanajuato,2011,20.5097,-100.6239,1
+E613,Empresa japonesa,Mazda de Mexico Vehicle Operation,マツダ(株) 住友商事(株),Automotriz,Guanajuato,2011,20.619053333333333,-101.21385333333332,1
+E614,Empresa japonesa,MAZDA MOTOR DE MEXICO S. DE .R.L. DE C.V.,,Automotriz,Guanajuato,2011,20.669375,-101.397925,1
+E615,Empresa japonesa,NISHIKAWA COOPER,西川ゴム工業株式会社,Automotriz,Guanajuato,2011,20.985475,-101.44512083333332,1
+E616,Empresa japonesa,"ATSUMI MEXICO, S.A. DE C.V.",渥美工業株式会社,Automotriz,Guanajuato,2011,21.0273,-101.56652222222222,1
+E617,Empresa japonesa,"Y-Tec Keylex Mexico, S.A. de C.V.",(株)ワイテック 51% (株)キーレックス 29% 住友商事(株)20%,Automotriz,Guanajuato,2012,20.619053333333333,-101.21385333333332,1
+E618,Empresa japonesa,"SAGA TEKKOHSHO MEXICANA,S.A.DE C.V.",(株)佐賀鉄工所,Automotriz,Guanajuato,2012,20.77435833333333,-101.3784,1
+E619,Empresa japonesa,Akebono Brake Mexico S.A. de C.V.,曙ブレーキ工業(株),Automotriz,Guanajuato,2012,20.985475,-101.44512083333332,1
+E620,Empresa japonesa,"AKI Seat Manufacturing, S.A. de C.V.",(株)東洋シート デルタ工業(株) マツダ,Automotriz,Guanajuato,2012,20.619053333333333,-101.21385333333332,1
+E621,Empresa japonesa,"AKI Seat Manufacturing, S.A. de C.V./ TRITECH AUTOPARTS MEXICANA,S.A. DE C.V.",デルタ工業(株),Automotriz,Guanajuato,2012,21.008870361445787,-101.26424120481929,1
+E622,Empresa japonesa,AKI SEAT MANUFATURING S.A. DE C.V.,デルタ工業株式会社,Automotriz,Guanajuato,2012,20.619053333333333,-101.21385333333332,1
+E624,Empresa japonesa,"Ashimori Industria de Mexico, S.A. DE C.V.",芦森工業株式会社,Automotriz,Guanajuato,2012,21.008870361445787,-101.26424120481929,1
+E625,Empresa japonesa,"DaikyoNishikawa Mexicana, S.A. de C.V.",(株)ダイキョーニシカワ,Automotriz,Guanajuato,2012,20.619053333333333,-101.21385333333332,1
+E626,Empresa japonesa,F & P MFG DE MEXICO S.A DE C.V.,株式会社エフテック,Automotriz,Guanajuato,2012,20.641585714285718,-101.34204285714284,1
+E627,Empresa japonesa,"G-ONE AUTO PARTS DE MEXICO, S.A. DE C.V./ G-TEKT MEXICO CORP. S.A. DE C.V.",ジーテクト,Automotriz,Guanajuato,2012,20.5097,-100.6239,1
+E628,Empresa japonesa,HIRUTA MEXICO S.A.DE.C.V.,ヒルタ工業,Automotriz,Guanajuato,2012,21.008870361445787,-101.26424120481929,1
+E629,Empresa japonesa,"Hitachi Astemo Irapuato S.A. de C.V. (NISSIN BRAKE DE MEXICO,S.A. DE C.V. )",日信工業,Automotriz,Guanajuato,2012,20.60197,-101.44354,1
+E630,Empresa japonesa,IM-TECH,(株)今仙電機製作所,Automotriz,Guanajuato,2012,21.008870361445787,-101.26424120481929,1
+E631,Empresa japonesa,KASAI MEXICANA S.A. DE C. V. Silao Plant,河西工業(株),Automotriz,Guanajuato,2012,20.985475,-101.44512083333332,1
+E632,Empresa japonesa,"MATSUJU MEXICANA, S.A. de C.V.",松本重工業(株),Automotriz,Guanajuato,2012,20.985475,-101.44512083333332,1
+E633,Empresa japonesa,"MITSUI KINZOKU ACT MEXICANA, S.A. de C.V.",三井金属鉱業(株),Automotriz,Guanajuato,2012,20.9794,-101.4164,1
+E635,Empresa japonesa,Nifco Central Mexico S.de R.L.de C.V.,(株)ニフコ,Automotriz,Guanajuato,2012,20.657083333333333,-101.39638333333332,1
+E636,Empresa japonesa,"NIPPON STEEL PIPE MEXICO, S.A. DE C.V.",日鉄住金鋼管55% SPT&SCインベストメント25%(日鉄住金鋼管75%、住友商事25%出資) メタルワン20%,Automotriz,Guanajuato,2012,21.008870361445787,-101.26424120481929,1
+E638,Empresa japonesa,"OHASHI TECHNICA MEXICO, S.A. DE C.V.",(株)オーハシテクニカ,Automotriz,Guanajuato,2012,21.008870361445787,-101.26424120481929,1
+E640,Empresa japonesa,RIKEN SPRING MEXICANA S.A. DE C.V.,株式会社 リケン,Automotriz,Guanajuato,2012,20.6472,-101.2903,1
+E641,Empresa japonesa,SANGO AUTO PARTS MEXICO S.A. DE C.V.,株式会社 三五,Automotriz,Guanajuato,2012,20.46888,-101.37391333333332,1
+E642,Empresa japonesa,SK TEC MEXICANA S.A.DE C.V,三共鋼業,Automotriz,Guanajuato,2012,20.657083333333333,-101.39638333333332,1
+E643,Empresa japonesa,THK RHYTHM MEXICANA S.A.DE.C.V.,セイコーグループ,Automotriz,Guanajuato,2012,20.985475,-101.44512083333332,1
+E645,Empresa japonesa,"TRITECH AUTOPARTS MEXICANA, S.A. DE C.V.",デルタ工業株式会社,Automotriz,Guanajuato,2012,21.008870361445787,-101.26424120481929,1
+E646,Empresa japonesa,UGN DE MEXICO S. DE R.L. DE C.V.,日本特殊塗料株式会社,Automotriz,Guanajuato,2012,20.985475,-101.44512083333332,1
+E647,Empresa japonesa,"U-SHIN AUTOPARTS MEXICO, S.A. DE C.V.",ユーシン,Automotriz,Guanajuato,2012,20.60197,-101.44354,1
+E648,Empresa japonesa,Yachiyo Mexico Manufacturing S.A. de C.V.,八千代工業株式会社,Automotriz,Guanajuato,2012,20.51961566118003,-100.6782841596037,1
+E650,Empresa japonesa,"Yutaka Robot Systems México, S.A. de C.V.",株式会社ユタカ技研,Automotriz,Guanajuato,2012,20.5097,-100.6239,1
+E651,Empresa japonesa,Bridgestone Automotive Products de Mexico S.A. de C.V.,(株)ブリヂストン,Automotriz,Guanajuato,2013,28.5701,-106.9077,1
+E652,Empresa japonesa,"Fujikoki de México, S.A. de C.V.",(株)不二工機,Automotriz,Guanajuato,2013,20.657083333333333,-101.39638333333332,1
+E653,Empresa japonesa,G-TEKT MEXICO CORP. S.A. DE C.V.,ジーテクト,Automotriz,Guanajuato,2013,20.79726666666667,-101.3312,1
+E654,Empresa japonesa,"Hitachi Astemo Silao S.A de C.V 旧SHOWA AUTOPARTS MEXICO, S.A. de C.V.",(株)ショーワ,Automotriz,Guanajuato,2013,20.985475,-101.44512083333332,1
+E655,Empresa japonesa,"J Clima Sistemas Mexico,SA. de C.V.",(株)日本クライメイトシステムズ,Automotriz,Guanajuato,2013,20.619053333333333,-101.21385333333332,1
+E656,Empresa japonesa,KAWADA MX S.A. de C.V.,カワダ(株),Automotriz,Guanajuato,2013,20.985475,-101.44512083333332,1
+E658,Empresa japonesa,NHK SPRING MEXICO S.A. de C.V. (NSM),日本発条,Automotriz,Guanajuato,2013,20.79726666666667,-101.3312,1
+E659,Empresa japonesa,NSK Bearings Manufacturing Mexico S.A. de C.V./ NSK Warner México S. A. De C. V.,日本精工,Automotriz,Guanajuato,2013,20.985475,-101.44512083333332,1
+E660,Empresa japonesa,"NSK Bearings Manufacturing, Mexico S.A. de C.V.",日本精工(株),Automotriz,Guanajuato,2013,20.985475,-101.44512083333332,1
+E661,Empresa japonesa,PTS PRECISION TOOLS SERVICE DE MEXICO S.A. DE C.V.,株式会社東陽,Automotriz,Guanajuato,2013,20.5097,-100.6239,1
+E662,Empresa japonesa,Roki Mexico S.A DE C.V.,株式会社東京露機,Automotriz,Guanajuato,2013,20.985475,-101.44512083333332,1
+E664,Empresa japonesa,SUMINOE GROUP Mexico,住江織物,Automotriz,Guanajuato,2013,20.79726666666667,-101.3312,1
+E665,Empresa japonesa,"Suminoe Textile de Mexico, S.A. de C.V.",住江織物,Automotriz,Guanajuato,2013,20.79726666666667,-101.3312,1
+E666,Empresa japonesa,"TOKYO ROKI DE MEXICO, S.A. DE C.V.",東京濾器株式会社,Automotriz,Guanajuato,2013,20.985475,-101.44512083333332,1
+E667,Empresa japonesa,TOPURA FASTENER DE MEXICO S.A. DE C.V.,(株)トープラ,Automotriz,Guanajuato,2013,20.77435833333333,-101.3784,1
+E668,Empresa japonesa,TOPY MW MANUFACTURING MEXICO S.A. DE C.V.,トピー工業(株)75% MW 25%,Automotriz,Guanajuato,2013,21.008870361445787,-101.26424120481929,1
+E669,Empresa japonesa,"TST MANUFACTURING DE MEXICO, S. DE R.L. DE C.V.",テイ・エステック,Automotriz,Guanajuato,2013,20.77435833333333,-101.3784,1
+E670,Empresa japonesa,Tsubakimoto Automotive Mexico S.A. de C.V.,(株)つばきチエイン,Automotriz,Guanajuato,2013,20.985475,-101.44512083333332,1
+E671,Empresa japonesa,コルポラシオン・ミツバ・デ・メヒコ S.A. de C.V.,ミツバ,Automotriz,Guanajuato,2013,20.985475,-101.44512083333332,1
+E672,Empresa japonesa,"CHIYODA INTEGRE DE MEXICO, S.A. DE C.V.",千代田インテグレ株式会社,Automotriz,Guanajuato,2014,21.1129,-101.7852,1
+E673,Empresa japonesa,"FUJI OOZX MEXICO, S.A. DE C.V.",フジオーゼックス株式会社,Automotriz,Guanajuato,2014,20.985475,-101.44512083333332,1
+E674,Empresa japonesa,"FUKOKU MEXICANA, S.A DE C.V.",フコク,Automotriz,Guanajuato,2014,20.41349807692308,-101.57895384615384,1
+E675,Empresa japonesa,Furukawa Automotive Systems Mexico S.A. de C.V. (FAAM/FASM),古河電工,Automotriz,Guanajuato,2014,20.0465,-100.7196,1
+E676,Empresa japonesa,"HAMABO MEXICO, S.A. DE C.V.",エンジニアリング総合商社,Automotriz,Guanajuato,2014,21.0425,-101.8308,1
+E677,Empresa japonesa,"HITACHI INDUSTRIAL EQUIPMENT MEXICO, S.A. DE C.V.",株式会社日立製作所,Automotriz,Guanajuato,2014,21.008870361445787,-101.26424120481929,1
+E678,Empresa japonesa,"HITATI INDUSTRIAL EQUIPMENT MEXICO, S.A. DE C.V.",日立,Automotriz,Guanajuato,2014,20.985475,-101.44512083333332,1
+E680,Empresa japonesa,"NISSEN CHEMITEC MEXICANA, S.A. DE C.V",日泉化学株式会社,Automotriz,Guanajuato,2014,20.41933076923077,-101.22611538461538,1
+E681,Empresa japonesa,"Nukabe MEXICANA, S.A DE C.V.",株式会社ヌカベ,Automotriz,Guanajuato,2014,20.79726666666667,-101.3312,1
+E682,Empresa japonesa,"SHOEI MEXICANA,S.A.DE C.V.",正栄工業株式会社,Automotriz,Guanajuato,2014,20.4534,-101.5156,1
+E683,Empresa japonesa,"Toyoda Gosei Automotive Sealing Mexico, S.A. de C.V.",豊田合成,Automotriz,Guanajuato,2014,20.657083333333333,-101.39638333333332,1
+E684,Empresa japonesa,YUTAKA TECHNOLOGIES DE MEXICO S.A. DE C.V.,株式会社豊電子工業,Automotriz,Guanajuato,2014,20.5097,-100.6239,1
+E685,Empresa japonesa,"Toyoda Gosei Irapuato México, S.A. DE C.V.",豊田合成イラプアトメキシコ(株),Automotriz,Guanajuato,2014,20.657083333333333,-101.39638333333332,1
+E686,Empresa japonesa,"ASMO MANUFACTURING DE MEXICO, S.A. DE C.V.",,Automotriz,Guanajuato,2015,20.77435833333333,-101.3784,1
+E687,Empresa japonesa,"DAIHEN MEXICO, S.A. DE C.V.",株式会社ダイヘン,Automotriz,Guanajuato,2015,21.10682071984436,-101.63936021400778,1
+E688,Empresa japonesa,"KYOKUTO BOEKI KAISHA MEXICO, S.A. DE C.V.",極東貿易株式会社,Automotriz,Guanajuato,2015,20.985475,-101.44512083333332,1
+E689,Empresa japonesa,Minebea AccessSolutions Mexico S.A. de C.V,(株)ミネベア アクセスソリューションズ,Automotriz,Guanajuato,2015,20.985475,-101.44512083333332,1
+E690,Empresa japonesa,SANOH INDUSTRIAL DE MEXICO S.A. DE C.V.,三桜工業株式会社,Automotriz,Guanajuato,2015,20.77435833333333,-101.3784,1
+E691,Empresa japonesa,"Sanyo Special Steel Manufacturing de México, S.A. de C.V.",山陽特殊製鋼,Automotriz,Guanajuato,2015,20.4534,-101.5156,1
+E692,Empresa japonesa,"TAKAMATSU PLATING MEXICANA, S.A. DE C.V.",株式会社高松メッキ,Automotriz,Guanajuato,2015,20.77435833333333,-101.3784,1
+E693,Empresa japonesa,VR MANUFACTURING MEXICO S.A. DE C.V.,ビューテック株式会社,Automotriz,Guanajuato,2015,20.5646,-100.57504,1
+E694,Empresa japonesa,"ABIC AIR CONDITIONING PARTS MEXICANA, S.A. DE C.V.",株式会社エィビック,Automotriz,Guanajuato,2016,20.619053333333333,-101.21385333333332,1
+E695,Empresa japonesa,AISIN AUTOMATIVE GUANAJUATO SA DE CV,株式会社アイシン,Automotriz,Guanajuato,2016,20.7535,-100.7764,1
+E696,Empresa japonesa,AISIN SEIKI,株式会社アイシン,Automotriz,Guanajuato,2016,20.730747826086954,-100.78313641304348,1
+E697,Empresa japonesa,"AISIN TAKAOKA MEXICO, S.A. DE C.V.",アイシン高丘株式会社,Automotriz,Guanajuato,2016,20.79726666666667,-101.3312,1
+E698,Empresa japonesa,"DENSO MÉXICO, S.A. de C.V. Planta Irapuato(ASMO Manufacturing de Mexico, SA de CV)",アスモ,Automotriz,Guanajuato,2016,20.765975,-101.318075,1
+E699,Empresa japonesa,"DOWA METALTECH MEXICO, S.A.de C.V.",DOWAメタルテック,Automotriz,Guanajuato,2016,20.79726666666667,-101.3312,1
+E700,Empresa japonesa,KASAI MEXICANA S.A. DE C. V. Headquarters & Leon Plant,河西工業(株),Automotriz,Guanajuato,2016,21.09205,-101.65931666666668,1
+E701,Empresa japonesa,KINUGAWA MEXICO S.A. DE C.V.,株式会社キヌガワ,Automotriz,Guanajuato,2016,21.008870361445787,-101.26424120481929,1
+E702,Empresa japonesa,"KYOHO TOYOTSU MEXICO, S.A. DE C.V.",株式会社協豊製作所,Automotriz,Guanajuato,2016,20.551884653465347,-100.63916485148516,1
+E704,Empresa japonesa,"NSK-WARNER MEXICO, S.A. DE C.V.",日本精工株式会社,Automotriz,Guanajuato,2016,20.985475,-101.44512083333332,1
+E705,Empresa japonesa,"PENSTONE MEXICANA, S.A. DE C.V.",株式会社ペンストン,Automotriz,Guanajuato,2016,20.619053333333333,-101.21385333333332,1
+E706,Empresa japonesa,"SAMTECH AUTOMOTIVE MEXICO, S.A. DE C.V.",サムテック株式会社,Automotriz,Guanajuato,2016,21.0273,-101.56652222222222,1
+E707,Empresa japonesa,SHOWA AUTOPARTS MEXICO S.A. DE C.V.,日立Astemo株式会社,Automotriz,Guanajuato,2016,20.985475,-101.44512083333332,1
+E708,Empresa japonesa,"TDS LEON MEXICO, S.A. DE C.V.",ティディエス株式会社,Automotriz,Guanajuato,2016,21.008870361445787,-101.26424120481929,1
+E709,Empresa japonesa,"TOYOTETSU SERVICIOS, S.A. DE C.V.",豊田鉄工株式会社,Automotriz,Guanajuato,2016,20.5646,-100.57504,1
+E710,Empresa japonesa,"TT Assembly Mexico, S.A. DE C.V.",豊田通商株式会社,Automotriz,Guanajuato,2016,20.669948007246376,-101.37807173913043,1
+E711,Empresa japonesa,Imasen Mexico Technology S.A. de C.V.(IM-TECH),今仙製作所,Automotriz,Guanajuato,2017,21.008870361445787,-101.26424120481929,1
+E712,Empresa japonesa,"YMT INTERNATIONAL MEXICANA, S.A. DE C.V.",ヤマト株式会社,Automotriz,Guanajuato,2017,20.6472,-101.2903,1
+E713,Empresa japonesa,Uchiyama Marketing & Development America LLC,内山工業株式会社,Automotriz,Guanajuato,2017,21.008870361445787,-101.26424120481929,1
+E714,Empresa japonesa,"AISIN AUTOMOTIVE GUANAJUATO, S.A. DE C.V.",株式会社アイシン,Automotriz,Guanajuato,2018,21.008870361445787,-101.26424120481929,1
+E716,Empresa japonesa,"MINAMIDA MEXICANA, S.A. DE C.V.",株式会社ミナミダ,Automotriz,Guanajuato,2018,21.10682071984436,-101.63936021400778,1
+E718,Empresa japonesa,"FTS AUTOMOTIVE MEXICO, S.A. DE C.V.",株式会社fts,Automotriz,Guanajuato,2019,20.59958,-100.567,1
+E719,Empresa japonesa,TOYOTA MOTOR MANUFACTURING DE GUANAJUATO S.A. DE C.V.,トヨタ自動車株式会社,Automotriz,Guanajuato,2019,20.551884653465347,-100.63916485148516,1
+E720,Empresa japonesa,"Yorozu Automotive Guanajuato de Mexico, S.A. de C.V. (YAGM)",(株)ヨロズ,Automotriz,Guanajuato,2019,20.5097,-100.6239,1
+E721,Empresa japonesa,"SANWA PACKING INDUSTRY MEXICO, S.A. DE C.V.",三和パッキング工業株式会社,Automotriz,Guanajuato,2019,20.79726666666667,-101.3312,1
+E722,Empresa japonesa,TAIGENE MEXICO S.A. DE C.V.,Taiwan,Automotriz,Guanajuato,2020,21.1129,-101.7852,1
+E723,Empresa japonesa,OKT DE MEXICO S.A. DE C.V.,株式会社 置田鉄工所,Automotriz,Guanajuato,2022,20.488077108433732,-101.54985421686747,1
+E724,Empresa japonesa,OKT OKITA de Mexico S.A. de C.V.,株式会社 置田鉄工所,Automotriz,Guanajuato,2022,20.488077108433732,-101.54985421686747,1
+E725,Empresa japonesa,PIRELLI NEUMATICOS S.A. DE C.V.,Italia,Automotriz,Guanajuato,2022,20.985475,-101.44512083333332,1
+E729,Empresa japonesa,CONTINENTAL AUTOMATIVE MEXICANA,,Automotriz,Guanajuato,,20.9545,-101.4565,1
+E730,Empresa japonesa,"Omega Mexico automative engineering, S.A. DE C.V.",オメガエンジニアリング,Automotriz,Guanajuato,,21.008870361445787,-101.26424120481929,1
+E731,Empresa japonesa,SCHERDEL DE MEXICO S. DE R.L. DE C.V.,Germany,Automotriz,Guanajuato,,20.985475,-101.44512083333332,1
+E733,Empresa japonesa,"TTH AUTOMOTIVE GUANAJUATO, S. DE R.L. DE C.V.",豊田通商株式会社,Automotriz,Guanajuato,2013,20.5646,-100.57504,1
+E734,Empresa japonesa,GENOMEX S. DE.R.L .DE C.V.,,Automotriz,Guanajuato,2014,20.79726666666667,-101.3312,1
+E735,Empresa japonesa,GSW DE GUANAJUATO SRL. DE C.V.,株式会社ジーエスレテック,Automotriz,Guanajuato,2014,21.1417,-100.9419,1
+E736,Empresa japonesa,"OIF MEXICANA, S.A. DE C.V.",株式会社オチアイ,Automotriz,Guanajuato,2016,20.985475,-101.44512083333332,1
+E737,Empresa japonesa,"ASPINA, S.A. de C.V.",シナノケンシ,Automotriz,Guanajuato,2015,20.657083333333333,-101.39638333333332,1
+E738,Empresa japonesa,KATOLEC DE GUANAJUATO SA DE CV,カトーレック株式会社,Automotriz,Guanajuato,2014,20.41349807692308,-101.57895384615384,1
+E739,Empresa japonesa,SISTEMAS ARNESES K&S Mexicana,住友電装株式会社,Automotriz,Guanajuato,2014,22.046566666666667,-102.2828,1
+E740,Empresa japonesa,Nippon Paint Automotive Coatings México S. A de C.V,日本ペイント(株) ※子会社:日本ビー・ケミカル,Automotriz,Guanajuato,2013,20.985475,-101.44512083333332,1
+E741,Empresa japonesa,"MARKLINES MEXICANA, S.A. DE C.V.",マークラインズ株式会社,Automotriz,Guanajuato,2022,21.09326,-101.63472,1
+E742,Empresa japonesa,Seiren Viscotec Mexico S.A. de C.V.,セーレン株式会社,Automotriz,Guanajuato,2014,20.41349807692308,-101.57895384615384,1
+E743,Empresa japonesa,VISCOTEC MEXICO S.A. DE C.V.,セーレン株式会社,Automotriz,Guanajuato,2014,20.50755621301775,-101.5378446745562,1
+E744,Empresa japonesa,"YUKEN MEXICANA, S.A. DE C.V.",油研工業株式会社,Química,Guanajuato,2014,20.79726666666667,-101.3312,1
+E745,Empresa japonesa,"NAKAGAWA CHEMICAL EQUIPMENT MEXICO, S.A. DE C.V.",中川化学装置(株),Química,Guanajuato,2015,21.0539,-101.624,1
+E746,Empresa japonesa,POLIURETANOS S.W. LEON S.A. DE C.V.,,Química,Guanajuato,1989,21.0906,-101.7978,1
+E747,Empresa japonesa,Hazama Ando Corporation Sucursal Mexico,株式会社 安藤・間,Construcción e inmobiliario,Guanajuato,2013,20.681683333333336,-101.39979999999998,1
+E748,Empresa japonesa,Tokura Corporation (Sucursal en México),徳倉建設株式会社,Construcción e inmobiliario,Guanajuato,2014,20.985475,-101.44512083333332,1
+E749,Empresa japonesa,"Instituto Educativo Japonés de Guanajuato, A.C.",グアナファト日本人学校,"Educación, asociaciones y gobierno",Guanajuato,2019,21.008870361445787,-101.26424120481929,1
+E750,Empresa japonesa,"TOYO TANSO MEXICO, S.A. DE C.V.",東洋炭素株式会社,Electrónica,Guanajuato,2017,20.985475,-101.44512083333332,1
+E751,Empresa japonesa,ELECTRONICS DE MEXICO,オムロン,Electrónica,Guanajuato,2014,21.0247,-101.477,1
+E752,Empresa japonesa,"INOUE MEXICO, S.A. DE C.V.",井上電気株式会社,Electrónica,Guanajuato,,21.0247,-101.477,1
+E754,Empresa japonesa,"DISTRIBUIDORA DE PRODUCTOS ALIMENTICIOS DE OESTE, S.A. DE C.V.",,Agroalimentos,Guanajuato,1974,20.485,-100.9658,1
+E755,Empresa japonesa,FRUVEMEX MEXICALI S.A. DE .C.V.,,Agroalimentos,Guanajuato,1986,20.590725,-101.407075,1
+E756,Empresa japonesa,AGRO MEXPERT SAPI DE CV,,Agroalimentos,Guanajuato,2002,21.1894,-101.7475,1
+E757,Empresa japonesa,CERVECERIA ALLENDE SA PI DE CV,,Agroalimentos,Guanajuato,2014,20.9861,-100.6611,1
+E758,Empresa japonesa,"COSMOS CLINIC MANAGEMENT, S.A. DE C.V.",,Salud y farmacéutica,Guanajuato,2019,21.008870361445787,-101.26424120481929,1
+E759,Empresa japonesa,"BASHAM, RINGE Y CORREA, S.C.",法律サービス,Servicios profesionales,Guanajuato,1912,20.985475,-101.44512083333332,1
+E760,Empresa japonesa,"HLS Funakubo Gutiérrez, S.C.",株式会社HLSグローバル,Servicios profesionales,Guanajuato,2010,20.68262,-101.38534,1
+E761,Empresa japonesa,"FAIR CONSULTING MEXICO, S.C.",株式会社フェアコンサルティング,Servicios profesionales,Guanajuato,2015,21.008870361445787,-101.26424120481929,1
+E762,Empresa japonesa,OKAYA MEXICO S.A. DE C.V.,岡谷鋼機株式会社,Logística y transporte,Guanajuato,2007,21.118125,-101.6512,1
+E763,Empresa japonesa,"TOP en Español, S. de R.L. de C.V.","TOP en Español, S. de R.L. de C.V.",Logística y transporte,Guanajuato,2015,21.1894,-101.7475,1
+E764,Empresa japonesa,"MINEZAWA MEXICO, S.A. DE C.V.",株式会社ミネザワ,Manufactura,Guanajuato,2016,20.669948007246376,-101.37807173913043,1
+E765,Empresa japonesa,NAPS GUANAJUATO S. DE R.L. DE C.V.,,Manufactura,Guanajuato,2000,20.985475,-101.44512083333332,1
+E766,Empresa japonesa,"DJK GLOBAL MEXICO, S.A. DE C.V.",第一実業株式会社,Manufactura,Guanajuato,2018,20.985475,-101.44512083333332,1
+E767,Empresa japonesa,"NUCOR-JFE MEXICO, S. DE R.L. DE C.V.",JFEスチール(株),Manufactura,Guanajuato,2019,20.91936666666667,-101.41790277777778,1
+E768,Empresa japonesa,"NUCOR-JFE STEEL MEXICO, S. DE R.L. DE C.V.",JFEスチール株式会社,Manufactura,Guanajuato,2020,21.008870361445787,-101.26424120481929,1
+E769,Empresa japonesa,SANNOHASHI MANUFACTURING MEXICO,(株)サンノハシ,Manufactura,Guanajuato,2014,20.985475,-101.44512083333332,1
+E771,Empresa japonesa,YUSHIRO MEXICO S.A.DE C.V.,(株)ユシロ化学工業,Manufactura,Guanajuato,2010,20.985475,-101.44512083333332,1
+E772,Empresa japonesa,"ASAHI DIAMOND DE MEXICO, S.A. DE C.V.",旭ダイヤモンドメキシコ(メキシコ),Manufactura,Guanajuato,2015,21.10682071984436,-101.63936021400778,1
+E773,Empresa japonesa,Servicios de Frontera DEHP S. de R.L de C.V,株式会社コスモ計器,Manufactura,Guanajuato,2019,20.964747222222226,-101.48889166666667,1
+E774,Empresa japonesa,"Kyocera SGS Precision tools Mexico, S.A. de C.V",京セラ株式会社,Manufactura,Guanajuato,2015,20.985475,-101.44512083333332,1
+E775,Empresa japonesa,"YUKEN SURFACE TECHNOLOGY, S.A. DE C.V.",ユケン工業株式会社,Manufactura,Guanajuato,2019,20.669948007246376,-101.37807173913043,1
+E776,Empresa japonesa,"SEIKI HOT RUNNERS MEXICO, S.A. DE C.V.",世記株式会社,Manufactura,Guanajuato,2019,21.008870361445787,-101.26424120481929,1
+E778,Empresa japonesa,"KEYLEX KAYA TAMAYAMEXICO, S.A DE C.V.",株式会社キーレックス,Manufactura,Guanajuato,2012,20.619053333333333,-101.21385333333332,1
+E779,Empresa japonesa,CORPORATIVO INTEGRAL K&M DE BAJIO S.A DE C.V.,,Manufactura,Guanajuato,,21.1946,-100.8182,1
+E780,Empresa japonesa,"TOYOTA TSUSHO GUANAJUATO PROCESSING, S.A. DE C.V.",豊田通商株式会社,Manufactura,Guanajuato,2021,21.008870361445787,-101.26424120481929,1
+E781,Empresa japonesa,DEACERO S.A. DE. C.V.,,Manufactura,Guanajuato,1950,20.50602967032967,-100.8064574175824,1
+E782,Empresa japonesa,ALCOSA BIOTEC SA DE CV,,Manufactura,Guanajuato,1955,20.51961566118003,-100.6782841596037,1
+E783,Empresa japonesa,COMERCIALIZADORA GAB. S.A DE C.V.,,Manufactura,Guanajuato,1970,20.663627551020408,-101.31053673469388,1
+E784,Empresa japonesa,PROCESOS MODERNOS DE LEON S.A. DE C.V.,株式会社 山陽,Manufactura,Guanajuato,1984,21.0539,-101.624,1
+E785,Empresa japonesa,CERAMISTAS UNIDOS SA DE CV,,Manufactura,Guanajuato,1992,21.0273,-101.56652222222222,1
+E786,Empresa japonesa,Servilamina Summit Mexicana S.A.de C.V(SSM),住友商事グローバルメタルズ株式会社,Manufactura,Guanajuato,1992,20.619053333333333,-101.21385333333332,1
+E787,Empresa japonesa,"Juki America, INC",JUKI株式会社,Manufactura,Guanajuato,1993,21.1894,-101.7475,1
+E788,Empresa japonesa,OSG ROYCO S.A. DE C.V.,オーエスジー,Manufactura,Guanajuato,1994,20.985475,-101.44512083333332,1
+E789,Empresa japonesa,COMERCIALIZADORA ATCS S. DE R.L. DE C.V.,,Manufactura,Guanajuato,1997,21.0943125,-101.6038,1
+E790,Empresa japonesa,INDUSTRIAS MANUFACTURERAS M Y R S.A. DE C.V.,,Manufactura,Guanajuato,1997,20.6999,-101.3683,1
+E791,Empresa japonesa,PMP PROVEEDORA DE MATERIA PROMA S.A. DE C.V.,,Manufactura,Guanajuato,1997,21.10397142857143,-101.65994285714284,1
+E792,Empresa japonesa,YKK MEXICANA S.A. DE C.V.,YKK株式会社,Manufactura,Guanajuato,1999,20.6546,-101.28271428571428,1
+E793,Empresa japonesa,"FERRO MEXICANA S,A DE, C.V.",,Manufactura,Guanajuato,2001,21.118566666666663,-101.64383333333336,1
+E794,Empresa japonesa,SEPHNOS S.A. DE C.V.,,Manufactura,Guanajuato,2001,20.46899,-100.786855,1
+E795,Empresa japonesa,"SHI PLASTICO MACHINERY DE MEXICO, S.A. DE C.V.",住友重機械工業,Manufactura,Guanajuato,2001,21.008870361445787,-101.26424120481929,1
+E797,Empresa japonesa,"RYOBI RDCM, S DE R.L. DE C.V.",リョービ株式会社,Manufactura,Guanajuato,2007,20.79726666666667,-101.3312,1
+E798,Empresa japonesa,"FUJI SEAL PACKAGING DE MEXICO, S.A. DE C.V.",グループ会社・フジシールインターナショナル,Manufactura,Guanajuato,2008,20.79726666666667,-101.3312,1
+E800,Empresa japonesa,"MISA-National Metal Processing, S.A. de C.V.",伊藤忠丸紅鉄鋼,Manufactura,Guanajuato,2011,22.016571428571428,-102.27544285714283,1
+E801,Empresa japonesa,NICOMETAL,株式会社メタルワン,Manufactura,Guanajuato,2011,19.4451,-99.1461,1
+E802,Empresa japonesa,YAMADA-VISTAMEX,山田電器工業(株),Manufactura,Guanajuato,2011,20.5097,-100.6239,1
+E803,Empresa japonesa,"DAIKYONISHIKAWA MEXICANA S,A. DE. C.V.",大経西川株式会社,Manufactura,Guanajuato,2012,20.619053333333333,-101.21385333333332,1
+E805,Empresa japonesa,KOLBENSCHMIDT DE MEXICO S. DE T.L DE C.V.,Germany,Manufactura,Guanajuato,2012,20.561244444444444,-100.85856666666668,1
+E806,Empresa japonesa,"NIFCO STAFFING SERVICE, S. DE R.L. DE C.V.",NIFCO株式会社,Manufactura,Guanajuato,2012,20.657083333333333,-101.39638333333332,1
+E807,Empresa japonesa,"SANKO GOSEI MEXICO, S.A.DE C. V.",三光合成(株),Manufactura,Guanajuato,2012,20.4237,-100.7741,1
+E808,Empresa japonesa,"Tenryu Saw de Mexico, S.A. DE C,V",天龍製鋸株式会社,Manufactura,Guanajuato,2012,20.979,-101.4354,1
+E809,Empresa japonesa,TOMITA MEXICO S. DE R.L. DE C.V.,株式会社トミタ,Manufactura,Guanajuato,2012,21.157966666666667,-101.64206666666666,1
+E810,Empresa japonesa,"USUI INTERNATIONAL MANUFACTURING MEXICO, S.A. DE C.V.",臼井国際産業(株),Manufactura,Guanajuato,2012,20.985475,-101.44512083333332,1
+E811,Empresa japonesa,CIKAAUTXO DE MEXICO S DE RL DE C.V.,,Manufactura,Guanajuato,2013,21.0644,-101.6957,1
+E812,Empresa japonesa,DM Color Mexicana S.A. de C.V.,大日精化,Manufactura,Guanajuato,2013,21.008870361445787,-101.26424120481929,1
+E813,Empresa japonesa,"HANWA MEXICANA, S.A.",阪和興業(株),Manufactura,Guanajuato,2013,19.4451,-99.1461,1
+E814,Empresa japonesa,"Mentec World Mexic, S.A. DE C.V",株式会社メンテックワールド,Manufactura,Guanajuato,2013,20.588280549199087,-101.16198009153317,1
+E815,Empresa japonesa,"Metal One de México, S.A. de C.V.",(株)メタルワン,Manufactura,Guanajuato,2013,19.4451,-99.1461,1
+E817,Empresa japonesa,"Yushin America, Inc. Mexico branch",ユーシン精機,Manufactura,Guanajuato,2013,20.985475,-101.44512083333332,1
+E818,Empresa japonesa,"BIPC MEXICO, S.C.",事務革新パ-トナーズ,Manufactura,Guanajuato,2014,21.008870361445787,-101.26424120481929,1
+E819,Empresa japonesa,"DAIDO DMS MEXICO, S.A. DE C.V.",大同特殊鋼,Manufactura,Guanajuato,2014,20.985475,-101.44512083333332,1
+E820,Empresa japonesa,"FIESTAIWAI, S.A. DE C.V.",株式会社UACJ,Manufactura,Guanajuato,2014,20.79726666666667,-101.3312,1
+E821,Empresa japonesa,GOLDFIELD GROUP S.A. DE.C.V.,,Manufactura,Guanajuato,2014,20.681683333333336,-101.39979999999998,1
+E822,Empresa japonesa,ISS MEXICO MANUFACTURING S.A. DE C.V.,株式会社 飯野製作所,Manufactura,Guanajuato,2014,20.79726666666667,-101.3312,1
+E823,Empresa japonesa,"KOBELCO CH WIRE MEXICANA, S.A. DE C.V.",株式会社 神戸製鋼所,Manufactura,Guanajuato,2014,21.008870361445787,-101.26424120481929,1
+E824,Empresa japonesa,"NT TOOL DE MEXICO, S.A. DE C.V.",NTエヌティーツールー株式会社,Manufactura,Guanajuato,2014,21.102616666666663,-101.66200833333332,1
+E825,Empresa japonesa,"PLASESS MEXICO, S.A. DE C.V.",株式会社プラセス,Manufactura,Guanajuato,2014,20.79726666666667,-101.3312,1
+E827,Empresa japonesa,"UACJ MARKETING & PROCESSING MEXICO, S.A. DE C.V.",株式会社UACJ,Manufactura,Guanajuato,2014,32.43449999999999,-116.9582888888889,1
+E828,Empresa japonesa,"UBE Machinary México, S.A. DE C.V.",UBE株式会社,Manufactura,Guanajuato,2014,19.3928,-99.1729,1
+E829,Empresa japonesa,ARVIN,アルビンサンゴ株式会社,Manufactura,Guanajuato,2015,20.41933076923077,-101.22611538461538,1
+E830,Empresa japonesa,CORPORACION MITSUBA DE MEXICO S.A. DE. C.V.,株式会社ミツバ,Manufactura,Guanajuato,2015,20.985475,-101.44512083333332,1
+E831,Empresa japonesa,"EXEDY MEXICO AFTERMARKET SALES, S.A. DE C.V.",エクセディ株式会社,Manufactura,Guanajuato,2015,20.551884653465347,-100.63916485148516,1
+E832,Empresa japonesa,HARTING MEXICO MANUFACTURING S.A. DE C.V.,,Manufactura,Guanajuato,2015,20.985475,-101.44512083333332,1
+E833,Empresa japonesa,"HIROTAI AUTOMOTIVE TRIM, S.A. DE C.V.",ヒロタイ自動車株式会社,Manufactura,Guanajuato,2015,21.008870361445787,-101.26424120481929,1
+E834,Empresa japonesa,MACAUTO MEXICO S.A. DE C.V.,"Tainan, Taiwan",Manufactura,Guanajuato,2015,21.0855,-101.6667,1
+E835,Empresa japonesa,MAHLE SISTEMAS DE FILTRACION DE MEXICO S.A. DE C.V.,MAHLE GmbH,Manufactura,Guanajuato,2015,20.979,-101.4354,1
+E836,Empresa japonesa,"NS MACHINERY MEXICO, S.A. DE C.V.",日本産商株式会社,Manufactura,Guanajuato,2015,20.669375,-101.397925,1
+E837,Empresa japonesa,"PARKER TRUTEC MEXICANA, S.A. DE C.V.",パーカー ツルテック メキシカーナ,Manufactura,Guanajuato,2015,20.77435833333333,-101.3784,1
+E838,Empresa japonesa,"KURODA ELECTRIC MEXICO S,A. DE C.V.",黒田グループ株式会社,Manufactura,Guanajuato,2016,21.09326,-101.63472,1
+E839,Empresa japonesa,MD ELEKTRONIK DE MEXICO S. DE.R.L. DE C.V.,Republica Checa,Manufactura,Guanajuato,2016,21.1129,-101.7852,1
+E840,Empresa japonesa,"MIT GUANAJUATO HOLDING, S. DE R.L. DE C.V.",,Manufactura,Guanajuato,2016,20.51961566118003,-100.6782841596037,1
+E841,Empresa japonesa,NEWMAN TECHNOLOGY MEXICANA S.A. DE C.V.,USA,Manufactura,Guanajuato,2016,21.008870361445787,-101.26424120481929,1
+E843,Empresa japonesa,"TOYOTETSU DE MEXICO, S.A. DE C.V.",豊鉄株式会社,Manufactura,Guanajuato,2016,20.551884653465347,-100.63916485148516,1
+E844,Empresa japonesa,NSK RODAMIENTOS MEXICANA S.A. DE C.V.,日本精工(株),Manufactura,Guanajuato,2016,20.985475,-101.44512083333332,1
+E846,Empresa japonesa,"ELASTOMIX DE MEXICO, S.A. DE C.V.",株式会社エラストミックス,Manufactura,Guanajuato,2017,20.669948007246376,-101.37807173913043,1
+E847,Empresa japonesa,IK PLASTIC COMPOUND,稲畑ファインテック株式会社,Manufactura,Guanajuato,2017,20.985475,-101.44512083333332,1
+E848,Empresa japonesa,"O-WELL MEXICO COATINGS & ELECTRONICS, S.A. DE C.V.",オーウエル株式会社,Manufactura,Guanajuato,2017,21.008870361445787,-101.26424120481929,1
+E849,Empresa japonesa,"TAKAMAZ MACHINERY MEXICO, S.A. DE C.V.",高松機械工業株式会社,Manufactura,Guanajuato,2017,21.100900000000003,-101.62170666666668,1
+E850,Empresa japonesa,CONSORCIO INDUSTRIAL MEXICANO DE AUTOPARTES S.A. DE. C.V.,,Manufactura,Guanajuato,2018,19.29968333333333,-99.03565,1
+E851,Empresa japonesa,"JSRT MEXICO, S.A. DE C.V.",メキシコ日本文化センター,Manufactura,Guanajuato,2018,20.669948007246376,-101.37807173913043,1
+E852,Empresa japonesa,NIDEC MOBILITY MEXICO S DE RL DE CV,オムロンオートモーティブエレクト ロニクス(株),Manufactura,Guanajuato,2019,20.9794,-101.4164,1
+E853,Empresa japonesa,"SATO PRODUCTIVITY SOLUTIONS MEXICO, S.A. DE C.V.",サトー株式会社,Manufactura,Guanajuato,2019,20.985475,-101.44512083333332,1
+E854,Empresa japonesa,"SHIBAURA MACHINE MEXICO, S.A. DE C.V.",芝浦機械株式会社,Manufactura,Guanajuato,2019,21.100900000000003,-101.62170666666668,1
+E855,Empresa japonesa,"Vuteq Guanajuato Mexico, S.A.de C.V.",ビューテック,Manufactura,Guanajuato,2019,20.5646,-100.57504,1
+E856,Empresa japonesa,Mexico Yusei Machinery S.A.DE.C.V,株式会社友成機工,Manufactura,Guanajuato,2022,20.726896,-100.442388,1
+E857,Empresa japonesa,"SHOEI Industrial Heating Equipment Mexico, S.A. de C.V.",株式会社正英製作所,Manufactura,Guanajuato,2022,20.669948007246376,-101.37807173913043,1
+E858,Empresa japonesa,ARCOSA,"Arneses y Conexiones Bajio, Inc.",Manufactura,Guanajuato,,20.42198087745588,-101.21046273032525,1
+E859,Empresa japonesa,BAUMMAN SPRINGS DE LEON S DE RL DE CV,,Manufactura,Guanajuato,,21.113286666666667,-101.59338,1
+E860,Empresa japonesa,CURTIDOS VIREC S.A. DE. C.V.,,Manufactura,Guanajuato,,21.146933333333333,-101.62788888888888,1
+E861,Empresa japonesa,INTERNATIONAL PAPER MEXICO COMPANY S. DE R.L. DE C.V.,,Manufactura,Guanajuato,,19.6215,-99.3449,1
+E862,Empresa japonesa,L &V 5 MEXICO S. DE R.L. DE C.V.,Leggett & Platt,Manufactura,Guanajuato,,20.9666,-101.24963333333334,1
+E863,Empresa japonesa,"S.K. MATERIALS MEXICANA, S.A. DE C.V.",,Manufactura,Guanajuato,,20.669948007246376,-101.37807173913043,1
+E864,Empresa japonesa,STANT MANUFACTURERA DE MEXICO S.A. DE C.V.,USA,Manufactura,Guanajuato,,20.967438461538464,-100.62011153846152,1
+E865,Empresa japonesa,VITESCO TECHNOLOGIES MEXICO S. DE R.L. DE C.V.,Germany,Manufactura,Guanajuato,,20.985475,-101.44512083333332,1
+E866,Empresa japonesa,WURTH ELEKTRONIK MEXICO S. DE R.L. DE C.V.,"Niedernhall, Baden-Württemberg",Manufactura,Guanajuato,,20.79726666666667,-101.3312,1
+E867,Empresa japonesa,GALERIA PRODUCTORA DE COSMETICOS S. DE R.L DE C.V.,,Manufactura,Guanajuato,2015,20.5646,-100.57504,1
+E868,Empresa japonesa,"DISTRIBUIDORA MERCANTIL FPP, S.A. DE C.V.",,Minería y acero,Guanajuato,2000,21.10682071984436,-101.63936021400778,1
+E869,Empresa japonesa,HANWA STEEL SERVICE MEXICANA S.A. DE C.V.,阪和興業株式会社,Minería y acero,Guanajuato,2012,20.5097,-100.6239,1
+E870,Empresa japonesa,"NAKAGAWA SPECIAL STEEL MEXICO, S.A. DE C.V.",中川特殊鋼株式会社,Minería y acero,Guanajuato,2014,20.68262,-101.38534,1
+E871,Empresa japonesa,"ENEOS Materials Trading Mexico, S.A. de C.V.",ENEOSマテリアルトレーディング株式会社,Minería y acero,Guanajuato,2015,20.68262,-101.38534,1
+E872,Empresa japonesa,JFE Shoji Steel Service Center Bajio,JFE 商事,Minería y acero,Guanajuato,2019,20.91936666666667,-101.41790277777778,1
+E873,Empresa japonesa,Consulado General del Japón en León,在レオン日本国総領事館,"Educación, asociaciones y gobierno",Guanajuato,2015,21.118125,-101.6512,1
+E874,Empresa japonesa,"AMANO ENZYME DE MEXICO, S.A. DE C.V.",エンザイム(株),Salud y farmacéutica,Guanajuato,1976,20.669948007246376,-101.37807173913043,1
+E875,Empresa japonesa,"NAGASE ENTERPRISE MEXICO, S.A. DE C.V.",長瀬産業株式会社,Salud y farmacéutica,Guanajuato,2010,21.0247,-101.477,1
+E876,Empresa japonesa,Kanefusa Mexico S.A. DE C.V.,兼房株式会社,Comercio,Guanajuato,2013,20.987066666666667,-101.48686666666669,1
+E877,Empresa japonesa,"Global City Solutions, S.A. de C.V.",株式会社GLOBAL CITY,Comercio,Guanajuato,2014,21.2447,-101.6789,1
+E878,Empresa japonesa,"JSW PLASTICO MACHINERY MEXICO, S. DE R.L. DE C.V.",日本製鋼所,Comercio,Guanajuato,2018,20.985475,-101.44512083333332,1
+E879,Empresa japonesa,PROVEEDORA INTERNACIONAL DE LEON S.A. DE C.V.,,Comercio,Guanajuato,1994,21.079327777777777,-101.61979444444444,1
+E880,Empresa japonesa,Nakashima Shokai De Mexico. S.A. DE C.V.,ナカシマ,Comercio,Guanajuato,2019,20.669948007246376,-101.37807173913043,1
+E881,Empresa japonesa,"SAKURA JAPAMEX DISTRIBUTION, S.A. DE C.V.",,Comercio,Guanajuato,2016,20.6629,-101.39484545454546,1
+E882,Empresa japonesa,TOYOTA TSUSHO MEXICO S.A. DE C.V.,豊田通商株式会社,Comercio,Guanajuato,2012,20.985475,-101.44512083333332,1
+E883,Empresa japonesa,"NICHIRIN COUPLER TEC MEXICO, S.A. DE C.V.",株式会社ニチリン,Comercio,Guanajuato,2023,20.669375,-101.397925,1
+E884,Empresa japonesa,Yamazen Mexicana S.A. DE C.V.,株式会社山善,Comercio,Guanajuato,2013,21.008870361445787,-101.26424120481929,1
+E885,Empresa japonesa,"NACHI - TOKIWA MEXICO, S.A. DE C.V.",株式会社ナチ常盤,Comercio,Guanajuato,2016,21.079327777777777,-101.61979444444444,1
+E886,Empresa japonesa,Sankyo Kasei de Mexico S.A. DE C.V.,三京化成産業株式会社,Comercio,Guanajuato,2013,21.0247,-101.477,1
+E889,Empresa japonesa,"Yuasa Shoji Mexico, S.A. DE C.V.",ユアサ商事グループ,Comercio,Guanajuato,2013,21.10682071984436,-101.63936021400778,1
+E890,Empresa japonesa,Elematec Mexico S.A. DE C-V.,エレマテック株式会社,Comercio,Guanajuato,2010,21.10682071984436,-101.63936021400778,1
+E891,Empresa japonesa,"BYOKANE MEXICO, S.A. DE C.V.",株式会社鋲兼,Comercio,Guanajuato,2018,21.008870361445787,-101.26424120481929,1
+E892,Empresa japonesa,"Dengensha Mexico, S. de R.L. de C.V",電元社トーア,Comercio,Guanajuato,2013,21.1268,-101.6481,1
+E893,Empresa japonesa,"MAZDA LOGISTICA DE MEXICO, S.A. DE C.V.",マツダロジスティクス株式会社,Comercio,Guanajuato,2012,20.976314285714288,-101.2832619047619,1
+E896,Empresa japonesa,"CRISIS MANAGEMENT MEXICO, S. DE R.L. DE C.V.",,Servicios,Guanajuato,,21.008870361445787,-101.26424120481929,1
+E898,Empresa japonesa,Everis an NTT DATA Company,株式会社NTTデータ,Tecnología,Guanajuato,2021,21.112725,-101.6581,1
+E899,Empresa japonesa,"JYOHO SYSTEMS, S.A. DE C.V.",日本情報システム株式会社,Tecnología,Guanajuato,2017,20.6999,-101.3683,1
+E900,Empresa japonesa,"NET Arquitectura Administrativa, S.A de C.V.",,Tecnología,Guanajuato,2019,20.65,-101.2653,1
+E901,Empresa japonesa,"JAPAN BUSINESS SYSTEM, S.A. DE C.V.",日本ビジネスシステムズ,Tecnología,Guanajuato,2017,21.09326,-101.63472,1
+E902,Empresa japonesa,MARK WETBLUE S.A.P.I DE C.V.,,Textil,Guanajuato,2019,21.1005,-101.6662,1
+E903,Empresa japonesa,DISEÑOS DE MODA DMC S.A.DE C.V.,,Textil,Guanajuato,2002,21.1061,-101.68670000000002,1
+E904,Empresa japonesa,EUROAMERICANA DE CALZADO S.A. DE C.V.,,Textil,Guanajuato,1983,21.100900000000003,-101.62170666666668,1
+E905,Empresa japonesa,RODSON S.A. DE C.V.,,Textil,Guanajuato,,21.128756000000003,-101.67364,1
+E906,Empresa japonesa,TECNOLOGIA EN LA MODA S.A. DE C.V.,,Textil,Guanajuato,,21.100900000000003,-101.62170666666668,1
+E907,Empresa japonesa,Mitsubishi Logistics America Corporation Mexico Branch,三菱倉庫株式会社,Logística y transporte,Guanajuato,2007,20.68262,-101.38534,1
+E909,Empresa japonesa,"NIPPON STEEL TRADING MEXICO, S.A. DE C.V.",日鉄鋼管株式会社,Logística y transporte,Guanajuato,2012,20.985475,-101.44512083333332,1
+E911,Empresa japonesa,Meiko Trans de Mexico. S. de R.L. de C.V.,名港海運株式会社,Logística y transporte,Guanajuato,2014,20.68262,-101.38534,1
+E912,Empresa japonesa,"SANKYUU MEXICO, S.A. DE C.V.",物流情報サービス,Logística y transporte,Guanajuato,2015,20.987066666666667,-101.48686666666669,1
+E914,Empresa japonesa,"K LINE LOGISTIC SERVICE MEXICO, S.A. DE C.V.",川崎汽船株式会社,Logística y transporte,Guanajuato,2017,20.68262,-101.38534,1
+E915,Empresa japonesa,NIPPON STEEL TRADING COIL CENTER MEXICO S.A. DE C.V.,(株)日鉄物産,Logística y transporte,Guanajuato,2024,21.008870361445787,-101.26424120481929,1
+E916,Empresa japonesa,"NITTSU SHOJI MEXICO, S.A. DE C.V.",日通商事グループ,Logística y transporte,Guanajuato,2015,20.619053333333333,-101.21385333333332,1
+E917,Empresa japonesa,Yusen Logistics S.A. DE C.V.,郵船ロジスティクス株式会社,Logística y transporte,Guanajuato,1955,20.4979,-103.295575,1
+E918,Empresa japonesa,"NIPPON EXPRESS DE MEXICO, S.A. DE C.V. Guanajuato Branch NIPPON EXPRESS DE MEXICO, S.A. DE C.V. Guanajuato Silao Sales Branch",NIPPON EXPRESSホールディングス株式会社,Logística y transporte,Guanajuato,1990,20.5097,-100.6239,1
+E919,Empresa japonesa,"NISTRANS INTERNACIONAL DE MEXICO, S.DE R.L.DE C.V. Head Office",株式会社新日,Logística y transporte,Guanajuato,2000,20.985475,-101.44512083333332,1
+E920,Empresa japonesa,"ASAHI SHO-KO-SHA MEXICO, S.A. DE C.V.",株式会社 旭商工社,Automotriz,Guanajuato,2013,21.008870361445787,-101.26424120481929,1
+E921,Empresa japonesa,"KOMATSU MEXICANA, S.A. DE C.V.",コマツ産機,Construcción e inmobiliario,Hidalgo,1986,19.83636,-98.46799,1
+E922,Empresa japonesa,"GIANT MOTORS LATINOAMERICA, S.A. DE C.V.",,Automotriz,Hidalgo,2006,19.83636,-98.46799,1
+E923,Empresa japonesa,"Grupo Sakata Seed de Mexico, S.A. de C.V.",サカタのタネ,Agroalimentos,Jalisco,1993,20.69575333333333,-103.45511333333334,1
+E924,Empresa japonesa,KUBOTA MEXICO SA DE CV,株式会社クボタ,Agroalimentos,Jalisco,2017,20.4979,-103.295575,1
+E925,Empresa japonesa,"EARTHNOTE MEXICO, S.A. DE C.V.",,Agroalimentos,Jalisco,2019,20.75196638655462,-103.4612319327731,1
+E926,Empresa japonesa,"SUPER SORGHUM MEXICO, S.A. DE C.V.",,Agroalimentos,Jalisco,2017,20.649,-103.34520000000002,1
+E928,Empresa japonesa,"HONDA DE MEXICO, S.A. DE C.V.",本田技研工業株式会社,Automotriz,Jalisco,1985,20.53018235294118,-103.21462352941175,1
+E929,Empresa japonesa,Murata Electronics Trading Mexico S.A. de C.V.,株式会社村田製作所,Automotriz,Jalisco,2006,20.7776,-103.48795,1
+E930,Empresa japonesa,"Alpha Industry Jalisco, S.A. DE C.V.",(株)アルファ,Automotriz,Jalisco,2011,20.5078,-103.5994,1
+E932,Empresa japonesa,"ADVICS Manufacturing Mexico, S. de R.L. de C.V.",アドヴィックス,Automotriz,Jalisco,2014,21.431863414634147,-101.88703414634148,1
+E933,Empresa japonesa,"CCI MANUFACTURING MEXICO, S.A. DE C.V.",,Automotriz,Jalisco,2010,20.57260909090909,-103.40941818181818,1
+E934,Empresa japonesa,"AGC Automotive Glass México, S.A. de C.V.",旭硝子,Automotriz,Jalisco,1998,21.946,-100.8593,1
+E935,Empresa japonesa,"AP Technoglass de Mexico, S.A. de C.V..",旭硝子(株),Automotriz,Jalisco,1998,20.54211304347826,-103.2529231884058,1
+E936,Empresa japonesa,Hajime Precision Plastic Product de Mexico S.A. de C.V.,はじめ産業株式会社,Automotriz,Jalisco,2015,21.431863414634147,-101.88703414634148,1
+E937,Empresa japonesa,Nissinkakou Mexicana S.A. de C.V.,日新化工,Automotriz,Jalisco,2014,21.431863414634147,-101.88703414634148,1
+E938,Empresa japonesa,"SUMIDA COMPONENTS DE MEXICO, S.A. DE C.V..",スミダ,Automotriz,Jalisco,2013,20.787376,-103.45742,1
+E940,Empresa japonesa,"MATSUO INDUSTRIES MEXICO, S.A. DE C.V.",松尾製作所,Automotriz,Jalisco,2014,19.4407,-99.1964,1
+E941,Empresa japonesa,KUZEH THERMOSTAT DE MEXICO S.A DE C.V,クゼー,Automotriz,Jalisco,2014,21.431863414634147,-101.88703414634148,1
+E942,Empresa japonesa,"RADIAL LLANTAS, S.A.P.I. DE C.V.",丸紅株式会社,Automotriz,Jalisco,1971,20.6347,-103.4344,1
+E943,Empresa japonesa,"NPK FLUID CONTROL SYSTEMS MEXICO, S.A. DE C.V.",日本ピラーメキシコ株式会社,Automotriz,Jalisco,2016,21.431863414634147,-101.88703414634148,1
+E945,Empresa japonesa,Stanley Electric Manufacturing Mexico S.A. de C.V.,スタンレー電気,Automotriz,Jalisco,2015,21.431863414634147,-101.88703414634148,1
+E946,Empresa japonesa,"TOHOKU PIONEER DE MEXICO, S.A. DE C.V.",東北パイオニア株式会社,Automotriz,Jalisco,2016,21.431863414634147,-101.88703414634148,1
+E947,Empresa japonesa,"TOYO INK MEXICO, S.A. DE C.V.",artience株式会社,Automotriz,Jalisco,2015,20.642810444444443,-103.3408648888889,1
+E948,Empresa japonesa,"UMC ELECTRONICS MEXICO, S.A. DE C.V.",ユー・エム・シー・エレクトロニクス株式会社,Automotriz,Jalisco,2016,21.451723679060663,-101.92231154598826,1
+E949,Empresa japonesa,YASUNAGA MEXICO S.A. DE C.V.,株式会社安永,Automotriz,Jalisco,2015,21.431863414634147,-101.88703414634148,1
+E951,Empresa japonesa,"JCU AMERICA, S.A. DE C.V.",,Química,Jalisco,2007,20.642810444444443,-103.3408648888889,1
+E952,Empresa japonesa,PRODUCTOS Y SERVICIOS GLOBALES LEMAC,PSG株式会社,Construcción e inmobiliario,Jalisco,2004,20.6955,-103.4553,1
+E954,Empresa japonesa,VANTIVA SCS MEXICANA S DE RL DE CV,,Electrónica,Jalisco,1999,20.75196638655462,-103.4612319327731,1
+E955,Empresa japonesa,"TROPICALNET, S.A. DE C.V.",,Electrónica,Jalisco,2006,20.75196638655462,-103.4612319327731,1
+E956,Empresa japonesa,"TECHNICOLOR EXPORT DE MEXICO, S. DE R.L. DE C.V.",,Electrónica,Jalisco,1999,20.72035,-103.465025,1
+E957,Empresa japonesa,"ITO ELECTRONICS MEXICO, S.A. DE C.V.",伊藤電機株式会社,Electrónica,Jalisco,2016,20.6355,-103.3499,1
+E958,Empresa japonesa,"SOPORTE INTERNACIONAL, S.A. DE C.V.",SELINTO SOPORTE ELECTRICO INTERNACIONAL,Electrónica,Jalisco,2001,20.642810444444443,-103.3408648888889,1
+E959,Empresa japonesa,"SCI SISTEMAS CORPORATIVOS INSTITUCIONALES, S.A. DE C.V.",,Electrónica,Jalisco,2013,20.75196638655462,-103.4612319327731,1
+E960,Empresa japonesa,"SAKI AMERICA DE MEXICO, S.A. DE C.V.",株式会社サキコーポレーション,Electrónica,Jalisco,2023,20.69575333333333,-103.45511333333334,1
+E963,Empresa japonesa,"NH FOODS MEXICANA, S.A. DE C.V.",NHフーズ・メキシカーナ,Agroalimentos,Jalisco,1998,20.75196638655462,-103.4612319327731,1
+E964,Empresa japonesa,"SERVICIOS CORPORATIVOS SAUZA, S.A. DE C.V.",水と生きるSuntory,Agroalimentos,Jalisco,2005,20.69575333333333,-103.45511333333334,1
+E965,Empresa japonesa,"PRODUCTORA Y DISTRIBUIDORA DE AGAVE, S. DE R.L. DE C.V.",De Agave 株式会社,Agroalimentos,Jalisco,2009,20.6847,-103.2189,1
+E966,Empresa japonesa,"Tequila Sauza, S. DE R.L C.V.",水と生きるSuntory,Agroalimentos,Jalisco,1974,20.69575333333333,-103.45511333333334,1
+E967,Empresa japonesa,OTSUKA NUTRACEUTICAL MEXICO SA DE CV,大塚製薬株式会社,Salud y farmacéutica,Jalisco,2019,20.721433333333334,-103.31066666666668,1
+E968,Empresa japonesa,"MITSUI SOKO MEXICO, S.A. DE C.V.",三井倉庫ホールディングス,Logística y transporte,Jalisco,2014,20.65642,-103.45372,1
+E972,Empresa japonesa,LOGISTIC AND SERVICES OPERQUIM S.A DE C.V.,株式会社アスポ,Química,Jalisco,2008,20.6347,-103.4344,1
+E976,Empresa japonesa,"TORAY RESIN MEXICO, S.A. DE C.V.",東レ株式会社,Manufactura,Jalisco,2014,20.54211304347826,-103.2529231884058,1
+E977,Empresa japonesa,"MIYAZAKI SEIKO DE MEXICO, S.A. DE C.V.",宮崎精鋼,Manufactura,Jalisco,2016,21.431863414634147,-101.88703414634148,1
+E978,Empresa japonesa,"MIYAGAWA KASEI MEXICO, S.A. DE C.V.",宮川化成工業株式会社,Manufactura,Jalisco,2014,20.53018235294118,-103.21462352941175,1
+E979,Empresa japonesa,Q ENGINEERING PLASTIC PRODUCTS MEXICO S.A. DE C.V.,三菱ケミカルグループ,Manufactura,Jalisco,2012,20.662233333333333,-103.36866666666668,1
+E980,Empresa japonesa,"HAJIME INDUSTRIAL DE MEXICO, S. DE R.L. DE C.V.",ハジメ産業株式会社,Manufactura,Jalisco,2016,21.431863414634147,-101.88703414634148,1
+E983,Empresa japonesa,"PENAC DE MEXICO, S.A. DE C.V.",壽株式会社,Manufactura,Jalisco,2011,20.69575333333333,-103.45511333333334,1
+E984,Empresa japonesa,"TORAY INTERNATIONAL DE MEXICO, S.A. DE C.V.",東レインターナショナル株式会社,Manufactura,Jalisco,2016,20.53018235294118,-103.21462352941175,1
+E986,Empresa japonesa,"VST MEXICO, S.A. DE C.V.",株式会社ヴイ・エス・テクノロジー,Manufactura,Jalisco,2018,20.642810444444443,-103.3408648888889,1
+E987,Empresa japonesa,"TENTOTEN PV, S.A. DE C.V.",株式会社FULLCOMMISSION,Servicios,Jalisco,2011,20.690957916666665,-105.18786,1
+E991,Empresa japonesa,"RESTAURANTE SUNTORY DE ACAPULCO, S.A.",集グループ会社,Servicios,Guerrero,2008,16.8251,-99.764,1
+E993,Empresa japonesa,"KIORITZ DE MEXICO, S.A. DE C.V.",やまびこグループ,Agroalimentos,Estado de México,1991,19.718966666666667,-99.2868,1
+E994,Empresa japonesa,"TOYOTA TSUSHO CORPORATION DE MEXICO, S.A. DE C.V.",豊田通商株式会社,Automotriz,Estado de México,1990,19.63038333333333,-99.23065,1
+E995,Empresa japonesa,"TOYOTA TSUSHO MEXICO, S.A. DE C.V.",トヨタ自動車株式会社,Automotriz,Estado de México,1996,19.63038333333333,-99.23065,1
+E996,Empresa japonesa,"YAMAHA MOTOR CONSORCIO MEXICO, S.A. DE C.V.",ヤマハ発動機株式会社,Automotriz,Estado de México,1958,19.5643,-99.257,1
+E997,Empresa japonesa,MELCO de México S.A. DE C.V.,三菱電機,Automotriz,Estado de México,2014,19.55011111111111,-99.19171111111112,1
+E999,Empresa japonesa,"SUZUKI MOTOR DE MEXICO, S.A. DE C.V.",スズキ株式会社,Automotriz,Estado de México,1996,19.61343846153846,-99.14923076923075,1
+E1000,Empresa japonesa,"JSP INTERNATIONAL DE MEXICO, S.A. DE C.V.",株式会社JSP,Automotriz,Estado de México,1997,19.3624,-99.63113333333332,1
+E1001,Empresa japonesa,"AKIYAMA, S.A. DE C.V.",秋山株式会社,Automotriz,Estado de México,1997,19.28492,-99.66992,1
+E1002,Empresa japonesa,"OKT DE MEXICO, S.A. DE C.V.",株式会社置田鉄工所,Automotriz,Estado de México,2001,19.680157142857144,-99.17678571428571,1
+E1003,Empresa japonesa,"KIRIU MEXICANA, S.A. DE C.V.",株式会社キリウ,Automotriz,Estado de México,2006,19.3148,-99.4912,1
+E1004,Empresa japonesa,"KOYO MEXICANA, S.A. DE C.V.",株式会社ジェイテクト,Automotriz,Estado de México,2006,19.55011111111111,-99.19171111111112,1
+E1005,Empresa japonesa,"ADMINISTRACION MAGNETI MARELLI SISTEMI SOSPENSIONI MEXICANA, S. DE R.L.",N. A.,Automotriz,Estado de México,2008,19.711383582089557,-99.2836671641791,1
+E1006,Empresa japonesa,"MARELLI TEPOTZOTLAN MEXICO, S.A. DE C.V.",N. A.,Automotriz,Estado de México,2008,19.711383582089557,-99.2836671641791,1
+E1007,Empresa japonesa,"MARELLI TOLUCA MEXICO, S. DE R.L. DE C.V.",N. A.,Automotriz,Estado de México,2000,19.7326,-99.203,1
+E1008,Empresa japonesa,MARELLI AUTOMOTIVE LIGHTING TEPOTZOTLAN MEXICO S DE RL DE CV,マレリ株式会社,Automotriz,Estado de México,2019,19.7326,-99.203,1
+E1009,Empresa japonesa,"TAKEDA MEXICO, S.A. DE C.V.",武田薬品工業株式会社,Salud y farmacéutica,Estado de México,1964,19.4603,-99.2165,1
+E1010,Empresa japonesa,"MITSUBISHI ELECTRIC DE MEXICO, S.A. DE C.V.",三菱電機株式会社,Electrónica,Estado de México,1970,19.55011111111111,-99.19171111111112,1
+E1011,Empresa japonesa,"TECNO OPTIMO DE AMERICA, S.A. DE C.V.",第一商事株式会社,Electrónica,Estado de México,2015,19.4555,-99.2221,1
+E1012,Empresa japonesa,"YOKOGAWA DE MEXICO, S.A. DE C.V",横河電機株式会社,Electrónica,Estado de México,2005,19.4785,-99.2396,1
+E1013,Empresa japonesa,"HITEX CORPORATION, S.A. DE C.V.",N. A.,Electrónica,Estado de México,2014,20.025813333333332,-98.28819,1
+E1014,Empresa japonesa,"P&F MEXICANA, S.A. DE C.V.",N. A.,Electrónica,Estado de México,,19.67975,-101.23315,1
+E1015,Empresa japonesa,"PLANTA RIO BRAVO II, S. DE R.L. DE C.V.",Mahle Group,Energía,Estado de México,,19.3148,-99.4912,1
+E1016,Empresa japonesa,"MITUTOYO MEXICANA, S.A. DE C.V.",三豊製作所,Logística y transporte,Estado de México,1978,19.4785,-99.2396,1
+E1017,Empresa japonesa,"NISSIN COMMERCE, S.A. DE C.V.",日清食品 株,Agroalimentos,Estado de México,2004,19.2655,-99.5397,1
+E1018,Empresa japonesa,"NISSIN FOODS DE MEXICO, S.A. DE C.V.",日清食品 株,Agroalimentos,Estado de México,2004,19.2655,-99.5397,1
+E1019,Empresa japonesa,"YAKULT, S.A. DE C.V.","株式会社ヤクルト本社(Yakult Honsha Co.,Ltd.)",Agroalimentos,Estado de México,2004,19.33548,-99.10877,1
+E1021,Empresa japonesa,"MIT GAS MEXICO, S. DE R.L. DE C.V.",三井物産,Minería y acero,Estado de México,2009,19.36305,-99.57055,1
+E1022,Empresa japonesa,"NIPPON EXPRESS DE MEXICO, S.A. DE C.V. Cancun Office",日本通運,Logística y transporte,Estado de México,2015,19.77074285714286,-99.07664285714286,1
+E1023,Empresa japonesa,"CONSORCIO MANUFACTURERO, S.A.",N. A.,Minería y acero,Estado de México,1961,19.640666666666664,-99.1514111111111,1
+E1024,Empresa japonesa,"INDUSTRIAS MASS, S.A. DE C.V.",リンナイ株式会社,Manufactura,Estado de México,1964,19.532,-99.21254444444445,1
+E1025,Empresa japonesa,"TAKASAGO DE MEXICO, S.A. DE C.V.",高砂香科料工業株式会社,Manufactura,Estado de México,1980,19.5855,-99.1701,1
+E1027,Empresa japonesa,"MTD PRODUCTS, S.A. DE C.V.",,Manufactura,Estado de México,1998,19.55011111111111,-99.19171111111112,1
+E1028,Empresa japonesa,"TLV ENGINEERING, S.A. DE C.V.",株式会社テイエルブイ,Manufactura,Estado de México,2009,19.4702,-99.22855,1
+E1029,Empresa japonesa,"BYK CHEMIE DE MEXICO, S. DE R.L. DE C.V.",N. A.,Manufactura,Estado de México,2013,19.61343846153846,-99.14923076923075,1
+E1030,Empresa japonesa,"N.T.N. DE MEXICO, S.A.",NTN株式会社,Manufactura,Estado de México,2015,19.55011111111111,-99.19171111111112,1
+E1031,Empresa japonesa,"IGARASHI ELECTRIC WORKS MEXICO, S. DE R.L. DE C.V.",株式会社 五十嵐電機製作所,Manufactura,Estado de México,2016,19.53495,-99.2154875,1
+E1032,Empresa japonesa,"MEDUSE HOLDINGS, S. DE R.L. DE C.V.",N. A.,Manufactura,Estado de México,,19.5128,-99.2634,1
+E1033,Empresa japonesa,"MEDUSE SUBCORPORATION, S. DE R.L. DE C.V.",N. A.,Manufactura,Estado de México,,19.5128,-99.2634,1
+E1034,Empresa japonesa,"YUGAWA, S.A. DE C.V.",米川商事 鉾田第,Manufactura,Estado de México,,19.4625,-99.1682,1
+E1035,Empresa japonesa,"OSG ROYCO, S.A. DE C.V.",オーエスジー株式会社,Manufactura,Estado de México,1994,19.3476,-99.5624,1
+E1036,Empresa japonesa,"YAMAHA MOTOR DE MEXICO, S.A. DE C.V.",ヤマハ発動機株式会社,Comercio,Estado de México,1958,19.5643,-99.257,1
+E1037,Empresa japonesa,"ACEROS DE AKIYAMA, S.A. DE C.V.",,Comercio,Estado de México,1986,19.28492,-99.66992,1
+E1038,Empresa japonesa,"MAKITA MEXICO, S.A. DE C.V.",株式会社マキタ,Comercio,Estado de México,1994,19.307089977728285,-99.6515131403118,1
+E1039,Empresa japonesa,"FURUKAWA ELECTRIC MEXICO, S. DE R.L. DE C.V.",古川電工株式会社,Comercio,Estado de México,2003,19.51887142857143,-99.20409285714284,1
+E1040,Empresa japonesa,"JTEKT VENTAS MEXICO, S.A. DE C.V/",株式会社ジェイテクト,Comercio,Estado de México,2006,19.55011111111111,-99.19171111111112,1
+E1041,Empresa japonesa,"ARTLINE INTERNACIONAL, S.A. DE C.V.",シヤチハタ株式会社,Comercio,Estado de México,2010,19.623,-99.19142,1
+E1042,Empresa japonesa,"MIURA BOILER MEXICO, S.A. DE C.V.",三浦工業株式会社,Comercio,Estado de México,2011,19.4785,-99.2396,1
+E1043,Empresa japonesa,JFE SHOJI AMERICA LLC,JFE商事株式会社,Comercio,Estado de México,2014,19.473487252124645,-99.2734866855524,1
+E1044,Empresa japonesa,"RIMSA SAGINOMIYA, S.A. DE C.V.",リムサ・サギノミヤ,Comercio,Estado de México,2015,19.307089977728285,-99.6515131403118,1
+E1045,Empresa japonesa,"KONICA MINOLTA BUSINESS SOLUTIONS DE MEXICO, S.A. DE C.V.",コニカミノルタジャパン株式会社,Comercio,Estado de México,2019,19.55011111111111,-99.19171111111112,1
+E1046,Empresa japonesa,"SONY MUSIC PUBLISHING MEXICO, S.A. C.V.",ソニーグループ,Servicios,Estado de México,1995,19.4343,-99.1933,1
+E1047,Empresa japonesa,"SUNTORY MEXICANA, S.A. DE C.V.",サントリーグループ,Servicios,Estado de México,1980,19.3025,-98.88792,1
+E1048,Empresa japonesa,"KONNICH, S.A.P.I. DE C.V.",N. A.,Servicios,Estado de México,,19.5579,-99.2568,1
+E1049,Empresa japonesa,"KOGA INTERNACIONAL, S.A. DE C.V.",コガ日本株式会社,Textil,Estado de México,2014,19.369625,-99.6510875,1
+E1050,Empresa japonesa,"Grupo Industrial nks, S,A, DE C.V.",,Manufactura,Michoacán,1979,18.0884,-102.3752,1
+E1051,Empresa japonesa,"Productora mexicana de Tubería, S.A. DE C.V.",,Manufactura,Michoacán,1980,18.0884,-102.3752,1
+E1052,Empresa japonesa,"Agricola Moribito, S.P.R. DE R.L.",,Agroalimentos,Michoacán,2010,19.4367,-102.0214,1
+E1053,Empresa japonesa,Nissan CIVAC,日産自動車,Automotriz,Morelos,1966,18.94326666666667,-99.23106666666666,1
+E1054,Empresa japonesa,"SEKISUI S-LEC MEXICO, S.A. DE C.V.",積水化学工業株式会社,Automotriz,Morelos,1971,18.9098,-99.27824166666667,1
+E1055,Empresa japonesa,"MAYEKAWA DE MEXICO, S.A. DE C.V.","株式会社前川製作所 (MAYEKAWA MFG. CO., LTD.)",Manufactura,Morelos,1986,18.9236,-99.1676,1
+E1056,Empresa japonesa,"TOKAI DE MEXICO, S.A. DE C,V,",Tokai株式会社,Manufactura,Morelos,1986,18.9236,-99.1676,1
+E1057,Empresa japonesa,"HOCHIKI SERVICIOS, S. DE R.L. DE C.V.",ホーチキ株式会社,Manufactura,Morelos,2012,18.843120000000003,-99.23339,1
+E1058,Empresa japonesa,"HOCHIKI DE MEXICO, S.A. DE C.V.",ホーチキ株式会社,Manufactura,Morelos,2012,18.843120000000003,-99.23339,1
+E1060,Empresa japonesa,"CONFIA MEXICO, S.A. DE C.V.",,Servicios profesionales,Nuevo León,,25.754486848635235,-100.2691699751861,1
+E1061,Empresa japonesa,"YAZAKI MEXICO, S.A. DE C.V.",矢崎総業株式会社,Automotriz,Nuevo León,1982,25.73543333333333,-100.2134619047619,1
+E1062,Empresa japonesa,"YAZAKI SERVICE, S. DE R.L. DE C.V.",矢崎総業株式会社,Automotriz,Nuevo León,1982,25.73543333333333,-100.2134619047619,1
+E1064,Empresa japonesa,"NISSEI ADVANTECH MEXICO, S.A. DE C.V.",日精樹脂工業株式会社,Automotriz,Nuevo León,1995,25.72681542957043,-100.2007176948052,1
+E1065,Empresa japonesa,"TOYOTA TSUSHO NEXTY ELECTRONICS MEXICO, S.A. DE C.V.",株式会社ネクスティ エレクトロニクス,Automotriz,Nuevo León,1995,25.7485,-100.1735,1
+E1066,Empresa japonesa,"AISIN MEXICANA, S.A. DE C.V.",株式会社アイシン-,Automotriz,Nuevo León,1996,25.9421,-100.1855,1
+E1067,Empresa japonesa,"CORPORACION MITSUBA DE MEXICO, S.A. DE C.V.",株式会社ミツバ,Automotriz,Nuevo León,2000,25.78332,-100.18488,1
+E1068,Empresa japonesa,"SANKO MEXICO, S.A. DE C.V.",三光合成株式会社,Automotriz,Nuevo León,2000,25.78332,-100.18488,1
+E1069,Empresa japonesa,"PIOLAX MEXICANA, S.A. DE C.V.",連結海外子会社 株式会社パイオラックス,Automotriz,Nuevo León,2001,25.78332,-100.18488,1
+E1070,Empresa japonesa,"TAPEX MEXICANA, S.A. DE C.V.",豊田合成株式会社,Automotriz,Nuevo León,2001,25.724269836065574,-100.31319978142076,1
+E1071,Empresa japonesa,"NITTO DENKO DE MEXICO, S. DE R.L. DE C.V.",日東電工株式会社,Automotriz,Nuevo León,2002,25.78468235294118,-100.2832,1
+E1072,Empresa japonesa,"TOYOTA BOSHOJU MONTERREY, S.A. DE C.V.",トヨタ紡織株式会社,Automotriz,Nuevo León,2002,25.750933333333336,-100.37940000000002,1
+E1073,Empresa japonesa,"MARUEI DE MEXICO, S.A. DE C.V.",MARUEI株式会社,Automotriz,Nuevo León,2002,25.756091304347823,-100.15708260869566,1
+E1074,Empresa japonesa,"BRIDGESTONE NEUMATICOS DE MONTERREY, S.A. DE C.V.",ブリッヂストンタイヤ株式会社,Automotriz,Nuevo León,2005,25.9421,-100.1855,1
+E1075,Empresa japonesa,"KAYAKU SAFETY SYSTEMS DE MEXICO, S.A. DE C.V.",日本化薬グループ,Automotriz,Nuevo León,2007,26.05730909090909,-100.3150090909091,1
+E1076,Empresa japonesa,"NIPPON SEIKI DE MEXICO, S.A. DE C.V.",日本精機株式会社,Automotriz,Nuevo León,2008,25.720199999999995,-100.2135,1
+E1077,Empresa japonesa,"NGK CERAMICS MEXICO, S. DE R.L. DE C.V.",日本ガイシ株式会社,Automotriz,Nuevo León,2008,25.9421,-100.1855,1
+E1078,Empresa japonesa,"ARNECOM INDUSTRIAS, S.A. DE C.V.",矢崎総業株式会社,Automotriz,Nuevo León,2010,25.73543333333333,-100.2134619047619,1
+E1079,Empresa japonesa,"ARNECOM CENTRO, S.A. DE C.V.",矢崎総業株式会社,Automotriz,Nuevo León,2010,25.73543333333333,-100.2134619047619,1
+E1080,Empresa japonesa,"NITTO KOEI KOGYO MEXICO, S.A. DE C.V.",日東電工株式会社,Automotriz,Nuevo León,2010,25.78468235294118,-100.2832,1
+E1081,Empresa japonesa,"TT GREEN METALS MEXICO, S.A. DE C.V.",,Automotriz,Nuevo León,2011,21.0435,-101.5576,1
+E1082,Empresa japonesa,"HAMADEN MEXICO, S.A. DE C.V.",株式会社デンソー,Automotriz,Nuevo León,2014,25.986371428571427,-100.29588571428572,1
+E1083,Empresa japonesa,"CORPORACION TATSUMI DE MEXICO, S.A. DE C.V.",株式会社タツミ,Automotriz,Nuevo León,2015,25.78468235294118,-100.2832,1
+E1084,Empresa japonesa,"TOKAI RIKA MEXICO, S.A. DE C.V.",東海理化トウホク,Automotriz,Nuevo León,2015,25.986371428571427,-100.29588571428572,1
+E1085,Empresa japonesa,"VALOR MOTRIZ PREMIUM, S. DE R.L. DE C.V.",,Automotriz,Nuevo León,,25.6449,-100.311,1
+E1086,Empresa japonesa,"PANASONIC AUTOMOTIVE SYSTEMS MONTERREY MEXICO, S.A. DE C.V.",パナソニック株式会社,Automotriz,Nuevo León,,25.73962142857143,-100.1986392857143,1
+E1087,Empresa japonesa,"VALOR MOTRIZ, S. DE R.L. DE C.V.",豊田通商株式会社,Automotriz,Nuevo León,,25.6449,-100.311,1
+E1088,Empresa japonesa,"MASTER SEAT DE SANTA CATARINA, S. DE R.L. DE C.V.",,Automotriz,Nuevo León,,25.750933333333336,-100.37940000000002,1
+E1089,Empresa japonesa,"FUTAMURA MEXICO, S.A. DE C.V.",フタムラ化学株式会社,Química,Nuevo León,2010,25.75919090909091,-100.28042727272728,1
+E1090,Empresa japonesa,"SHOWA DENKO MATERIALS MEXICO, S.A. DE C.V.",株式会社レゾナック・ホールディングス,Química,Nuevo León,2012,25.1789,-99.8523,1
+E1091,Empresa japonesa,"RESONAC MATERIALS MEXICO, S.A. DE C.V.",株式会社レゾナック・ホールディングス,Química,Nuevo León,2023,25.1789,-99.8523,1
+E1092,Empresa japonesa,"SUNTAK PROJECT MANAGEMENT, S.A. DE C.V.",親会社であるサンタック・プロジェクト・マネージメント,Construcción e inmobiliario,Nuevo León,1999,25.8248,-100.1892,1
+E1093,Empresa japonesa,"IVY TEC, S. DE R.L. DE C.V.",Ivy Tec株式会社,Construcción e inmobiliario,Nuevo León,2014,25.6449,-100.311,1
+E1094,Empresa japonesa,"CONSTRUSER, S.A. DE C.V.",,Construcción e inmobiliario,Nuevo León,2019,25.705,-100.2841,1
+E1095,Empresa japonesa,"DENSO MEXICO, S.A. DE C.V.",株式会社デンソー,Electrónica,Nuevo León,1996,25.7771,-100.21028333333334,1
+E1097,Empresa japonesa,"ENERSYS DE MEXICO, S. DE R.L. DE C.V.",エナーシスジャパン,Energía,Nuevo León,1985,25.754486848635235,-100.2691699751861,1
+E1100,Empresa japonesa,"PANASONIC ENERGY MEXICO, S.A. DE C.V.",パナソニック エナジー貝塚(株),Energía,Nuevo León,,25.80555,-100.3248875,1
+E1101,Empresa japonesa,"NISSIN DENTAL PRODUCTS DE MEXICO, S. DE R.L. DE C.V.",株式会社ニッシン,Salud y farmacéutica,Nuevo León,2018,25.724269836065574,-100.31319978142076,1
+E1102,Empresa japonesa,"NISSIN DENTAL PRODUCTS, S. DE R.L. DE C.V.",株式会社ニッシン,Salud y farmacéutica,Nuevo León,2018,25.724269836065574,-100.31319978142076,1
+E1103,Empresa japonesa,"BASHAM, RINGE Y CORREA, S.C.",法律サービス,Servicios profesionales,Nuevo León,1912,25.6571,-100.348,1
+E1105,Empresa japonesa,SANCHEZ DEVANNY ESEVERRIM S.C.,アドバイジング・パ-トナー 日系企業サービス,Servicios profesionales,Nuevo León,2001,25.6571,-100.348,1
+E1107,Empresa japonesa,"AGENCIAS ADUANALES CONSOLIDADAS, S.C. (Segrove Agencia, S.A. de C.V.",,Logística y transporte,Nuevo León,1950,25.8158,-100.1538,1
+E1108,Empresa japonesa,"MOL BLUE OCEAN MEXICO, S.A. DE C.V.",商船三井,Logística y transporte,Nuevo León,2007,25.78332,-100.18488,1
+E1109,Empresa japonesa,"Toray International de Mexico, S.A. de C.V.",東レ株式会社,Logística y transporte,Nuevo León,2015,20.53018235294118,-103.21462352941175,1
+E1110,Empresa japonesa,"K LINE LOGISTIC SERVICE MEXICO, S.A. DE C.V.",川崎汽船株式会社,Logística y transporte,Nuevo León,2023,25.77870625,-100.19676875,1
+E1112,Empresa japonesa,"TAKATA DE MEXICO, S.A. DE C.V.",タカタ株式会社,Manufactura,Nuevo León,1994,25.78332,-100.18488,1
+E1113,Empresa japonesa,"TOTO MEXICO, S.A. DE C.V.",TOTO株式会社,Manufactura,Nuevo León,1997,25.9421,-100.1855,1
+E1114,Empresa japonesa,"NISHINAGA, S.A. DE C.V.",株式会社ニシナガ商会,Manufactura,Nuevo León,2000,25.7334,-100.3321,1
+E1115,Empresa japonesa,"SUGINO MACHINE MEXICO, S.A. DE C.V.",株式会社スギノマシン,Manufactura,Nuevo León,2007,25.6449,-100.311,1
+E1116,Empresa japonesa,"INOAC POLYTEC DE MEXICO, S.A. DE C.V.",株式会社イノアックコーポレーション,Manufactura,Nuevo León,2010,25.78332,-100.18488,1
+E1117,Empresa japonesa,"PIONEER MANUFACTURING DE MEXICO, S.A. DE C.V.",株式会社ソアー,Manufactura,Nuevo León,2013,25.7615,-100.28140000000002,1
+E1118,Empresa japonesa,"TORAY RESIN MEXICO, S.A. DE C.V.",東レ株式会社,Manufactura,Nuevo León,2014,25.67592317073171,-100.37727713414634,1
+E1119,Empresa japonesa,"MCNS POLYURETHANES MEXICO, S. DE R.L. DE C.V.",三井化学株式会社,Manufactura,Nuevo León,2015,26.091437883008357,-100.27868300835657,1
+E1120,Empresa japonesa,"HAKKAI MEXICO, S.A. DE C.V.",hakkai株式会社,Manufactura,Nuevo León,2016,25.78332,-100.18488,1
+E1121,Empresa japonesa,"SHI PLASTICS MACHINERY DE MEXICO, S.A. DE C.V.",住友重機械工業株式会社,Manufactura,Nuevo León,2016,25.73962142857143,-100.1986392857143,1
+E1122,Empresa japonesa,"DJK GLOBAL MEXICO, S.A. DE C.V.",第一実業株式会社,Manufactura,Nuevo León,2017,25.65605833333333,-100.35023333333334,1
+E1123,Empresa japonesa,"A4C-SANKIN PRECISION TUBE, S.A.P.I. DE C.V.",サンキン株式会社,Manufactura,Nuevo León,2017,25.7369,-99.9771,1
+E1124,Empresa japonesa,"TOYO CRANE DE MEXICO, S.A. DE C.V.",株式会社東陽,Manufactura,Nuevo León,2018,25.8158,-100.1538,1
+E1125,Empresa japonesa,"NIDEC GLOBAL APPLIANCE MEXICO SERVICES, S. DE R.L. DE C.V.",ニデック株式会社,Manufactura,Nuevo León,2019,25.7771,-100.21028333333334,1
+E1126,Empresa japonesa,"NIDEC MEXICO, S.A. DE C.V. SOFOM, E.N.R.",ニデック株式会社,Manufactura,Nuevo León,2019,22.138214285714287,-100.83333571428572,1
+E1127,Empresa japonesa,"FUJITA RASHI MEXICO, S.A. DE C.V.",藤田螺子工業株式会社,Manufactura,Nuevo León,2020,25.6449,-100.311,1
+E1128,Empresa japonesa,"EBARA PUMPS MEXICO, S.A. DE C.V.",株式会社 荏原製作所,Manufactura,Nuevo León,2020,25.719814093959734,-100.23716017897092,1
+E1130,Empresa japonesa,"PARTES DE PRECISION MITSUBA DE MEXICO, S.A. DE C.V.",株式会社ミツバ,Comercio,Nuevo León,2000,25.78332,-100.18488,1
+E1131,Empresa japonesa,"TECHNO STEEL PROCESSING DE MEXICO, S.A. DE C.V.",豊田通商株式会社,Comercio,Nuevo León,2003,25.7788,-100.2201,1
+E1133,Empresa japonesa,"ENAGIC DE MEXICO, S. DE R.L. DE C.V.",株式会社エナジックインターナショナル,Servicios,Nuevo León,1974,25.67592317073171,-100.37727713414634,1
+E1134,Empresa japonesa,"SOCIEDAD DE AGUAS HISPANO MEXICANA, S.A. DE C.V.",Grupo Almesa,Servicios,Nuevo León,2013,19.97455,-99.23735,1
+E1136,Empresa japonesa,"MARUKA MEXICO S.A. de C.V., Nuevo León OFFICE",株式会社マルカ,Manufactura,Nuevo León,2012,25.620225,-100.2722375,1
+E1137,Empresa japonesa,"SHOWA DENKO CARBON MEXICO HOLDING, S.A. DE C.V.",株式会社レゾナック・グラファイト・ジャパン,Electrónica,Nuevo León,2023,25.71511428571429,-100.31035714285714,1
+E1138,Empresa japonesa,"GRUPO MAZRRA, S.A. DE C.V.",,Textil,Puebla,1993,18.46199087301587,-97.41267857142856,1
+E1139,Empresa japonesa,KAUTEX TEXTRON DE MEXICO S. DE R.L. DE C.V.,Kautex Textron GmbH & Co. KG,Automotriz,Puebla,1997,19.13548,-98.24472,1
+E1140,Empresa japonesa,"ALPHA INDUSTRY PUEBLA, S.A. DE C.V.",株式会社アルファ,Automotriz,Puebla,2016,19.0946,-98.258,1
+E1141,Empresa japonesa,"JAPAN LIGHTS DE MEXICO, S.A. DE C.V.",株式会社日本クライメイトシステムズ,Automotriz,Puebla,2017,19.0139,-98.1863,1
+E1142,Empresa japonesa,"K LINE LOGISTIC SERVICE MEXICO, S.A. DE C.V.",川崎汽船株式会社,Logística y transporte,Querétaro,1991,20.673179171597635,-100.42376792899408,1
+E1143,Empresa japonesa,"CNH COMERCIAL, S.A. DE C.V.",CNHインダストリアル,Agroalimentos,Querétaro,1962,20.5881,-100.3881,1
+E1144,Empresa japonesa,"CNH COMPONENTES, S.A. DE C.V.",CNHインダストリアル,Agroalimentos,Querétaro,2010,20.5881,-100.3881,1
+E1145,Empresa japonesa,"CNH DE MEXICO, S.A. DE C.V.",CNHインダストリアル,Agroalimentos,Querétaro,2003,20.673179171597635,-100.42376792899408,1
+E1146,Empresa japonesa,"CNH INDUSTRIAL, S.A. DE C.V.",CNHインダストリアル,Agroalimentos,Querétaro,1963,20.5881,-100.3881,1
+E1147,Empresa japonesa,"ISHIMITSU INDUSTRY MEXICO, S.A. de C.V.",石光工業株式会社,Automotriz,Querétaro,2017,20.726896,-100.442388,1
+E1148,Empresa japonesa,COMPARTEC S.A.P.I. de C.V.,COMPARTEC S.A.P.I. de C.V.,Automotriz,Querétaro,2013,20.39904640322948,-99.97777578361053,1
+E1149,Empresa japonesa,"MC MACHINERY SYSTEMS DE MEXICO, S.A. DE C.V.",三菱商事テクノス,Automotriz,Querétaro,2015,20.57855185185185,-100.28946666666668,1
+E1150,Empresa japonesa,"K'MAC MEXICO, S.A. DE C.V.",神鋼商事 株式会社,Logística y transporte,Querétaro,1993,20.6386,-100.2534,1
+E1151,Empresa japonesa,"DAIFUKU DE MEXICO, S.A. DE C.V.",株式会社ダイフク,Automotriz,Querétaro,2013,20.6483,-100.3755,1
+E1152,Empresa japonesa,"AMADA ORII DE MEXICO, S.A. DE C.V.",株式会社アマダプレスシステム,Automotriz,Querétaro,2013,20.5286275,-100.4242725,1
+E1153,Empresa japonesa,"NISSAN FORKLIFT CORPORATION MEXICO, S.A. DE C.V.",日産自動車株式会社,Automotriz,Querétaro,2012,20.6964,-100.39055,1
+E1154,Empresa japonesa,"ELECTRONICA CLARION, S.A. DE C.V.",クラリオンライフサイクルソリュ-ションズ株式会社,Automotriz,Querétaro,2019,20.39904640322948,-99.97777578361053,1
+E1155,Empresa japonesa,"INABATA MEXICO, S.A. DE C.V.",稲畑産業株式会社,Manufactura,Querétaro,2012,20.6386,-100.2534,1
+E1156,Empresa japonesa,"MC PLASTICO TRADING DE MEXICO, S.A. DE C.V.",三菱商事グループ企業,Manufactura,Querétaro,2018,20.6483,-100.3755,1
+E1157,Empresa japonesa,"BROTHER INTERNATIONAL DE MEXICO, S.A. DE C.V.",ブラザー工業株式会社,Comercio,Querétaro,1992,20.7052,-100.45050625,1
+E1158,Empresa japonesa,"S-RIKO DE QUERETARO, S.A. P.I DE C.V.",住友理工株式会社,Automotriz,Querétaro,2021,20.57855185185185,-100.28946666666668,1
+E1159,Empresa japonesa,"MELCO LOGISTICS DE MEXICO, S.A. DE C.V.",三菱電機ロジスティクス株式会社,Logística y transporte,Querétaro,2014,20.4433,-99.9708,1
+E1160,Empresa japonesa,"MITSUBISHI ELECTRIC AUTOMOTIVE DE MEXICO, S.A. DE C.V.",三菱電機ロジスティクス株式会社,Manufactura,Querétaro,2015,20.6352,-100.4522,1
+E1161,Empresa japonesa,"HITACHI ASTEMO EL MARQUES, S. DE R.L. DE C.V.",日立ASTEMO株式会社,Manufactura,Querétaro,2013,20.726896,-100.442388,1
+E1162,Empresa japonesa,"KURASHIKI KAKO MEXICANA, S.A. DE C.V.",倉敷化工株式会社,Automotriz,Querétaro,2013,20.673179171597635,-100.42376792899408,1
+E1163,Empresa japonesa,TOYOTA INDUSTRIES COMMERCIAL LEASE S.A.P.I. DE C.V.,株式会社豊田自動織機,Automotriz,Querétaro,2013,20.5881,-100.3881,1
+E1164,Empresa japonesa,"DAIWA LIVING DE MEXICO, S.A. DE C.V.",大和リビング株式会社,Logística y transporte,Querétaro,2019,20.6483,-100.3755,1
+E1165,Empresa japonesa,"MISUMI MEXICO SERVICE, S. DE R.L. DE C.V.",株式会社ミスミグループ本社,Comercio,Querétaro,2017,20.57855185185185,-100.28946666666668,1
+E1166,Empresa japonesa,"MISUMI MEXICO, S. DE R.L. DE C.V.",株式会社ミスミグループ本社,Manufactura,Querétaro,2017,20.57855185185185,-100.28946666666668,1
+E1167,Empresa japonesa,MISUMI MEXICOM S. DE R.L. DE C.V.,株式会社ミスミグループ本社,Manufactura,Querétaro,2017,20.655012711864405,-100.27210508474576,1
+E1168,Empresa japonesa,"LUCK LAND DE MEXICO, S.A. DE C.V",株式会社ラックランド,Comercio,Querétaro,1992,20.643065909090907,-100.39123409090912,1
+E1169,Empresa japonesa,"MARUKA MEXICO S.A. de C.V., QUERETARO OFFICE",株式会社マルカ,Manufactura,Querétaro,2012,20.65964347826087,-100.45882608695652,1
+E1170,Empresa japonesa,"ASAHI KASEI PLASTICS MEXICO, S.A. DE C.V.",旭絹織株式会,Química,Querétaro,2016,20.6483,-100.3755,1
+E1171,Empresa japonesa,"MATSUMOTO TECNICA DE MEXICO, S.A. DE C.V.",マツモト産業株式会社,Manufactura,Querétaro,2012,20.621663636363635,-100.4351,1
+E1172,Empresa japonesa,"KATAYAMA MEXICO, S.A. DE C.V.",片山工業株式会社,Automotriz,Querétaro,2014,20.655012711864405,-100.27210508474576,1
+E1173,Empresa japonesa,"ALL WORLD MACHINERY SUPPLY, INC",ダイキン工業株式会社,Automotriz,Querétaro,1993,20.621663636363635,-100.4351,1
+E1174,Empresa japonesa,"ENT PRECISION MEXICO, S.A. DE C.V.",エントラスト株式会社,Automotriz,Querétaro,2018,20.673179171597635,-100.42376792899408,1
+E1175,Empresa japonesa,"HAYAKAWA ELECTRONICS DE MEXICO, S.A. DE C.V.",ハヤカワ電線工業株式会社,Automotriz,Querétaro,2019,20.5881,-100.3881,1
+E1177,Empresa japonesa,"AICELLO MEXICO, S.A. DE C.V.",株式会社アイセロ,Química,Querétaro,2013,20.57855185185185,-100.28946666666668,1
+E1178,Empresa japonesa,"JOHNAN DE MEXICO, S.A. DE C.V.",株式会社城南製作所,Automotriz,Querétaro,2008,20.979,-101.4354,1
+E1179,Empresa japonesa,"FUJI SYSTEMS MEXICO, S.A. DE C.V.",株式会社 不 二,Automotriz,Querétaro,2013,20.6483,-100.3755,1
+E1180,Empresa japonesa,"KAWATA MACHINERY MEXICO, S.A. DE C.V.",株式会社カワタ,Manufactura,Querétaro,2016,20.673179171597635,-100.42376792899408,1
+E1182,Empresa japonesa,"SEMILLAS TAKII DE MEXICO, S.A. DE C.V.",タキイ種苗株式会社,Agroalimentos,Querétaro,2021,20.492021428571427,-100.16791285714284,1
+E1183,Empresa japonesa,"FURUHASHI DE MEXICO, S.A. DE C.V.",株式会社古橋,Automotriz,Querétaro,2015,20.720963636363635,-100.41900454545454,1
+E1184,Empresa japonesa,"AUTOMANUFACTURAS DE QUERETARO, S.A.P.I. DE C.V.",株式会社共進,Automotriz,Querétaro,2006,20.57855185185185,-100.28946666666668,1
+E1185,Empresa japonesa,"SATO MEXICANA METAL, S. DE R.L. DE C.V.",佐藤金属株式会社,Automotriz,Querétaro,2017,20.55337727272727,-100.40420454545456,1
+E1186,Empresa japonesa,"HI-LEX MEXICANA, S.A. DE C.V.",株式会社ハイレックスコーポレーション,Automotriz,Querétaro,1993,20.57855185185185,-100.28946666666668,1
+E1187,Empresa japonesa,"HI-LEX CONTROLS DE MEXICO, S. DE R.L. DE C.V.",株式会社ハイレックスコーポレーション,Automotriz,Querétaro,1993,20.73585,-100.45483571428572,1
+E1188,Empresa japonesa,HONDA TRADING DE MEXICO S.A. DE C.V.,株式会社ホンダトレーディング,Logística y transporte,Querétaro,1998,20.6386,-100.2534,1
+E1189,Empresa japonesa,"SHIMIZU NORTH AMERICA, LLC, MEXICO BRANCH",清水建設株式会社,Agroalimentos,Querétaro,2023,20.63128888888889,-100.41445185185184,1
+E1190,Empresa japonesa,"LEVERAGES CAREER MEXICO, S.A. DE C.V.",レバレジーズ(株),Logística y transporte,Querétaro,2018,20.67692857142857,-100.42912857142858,1
+E1191,Empresa japonesa,"HITACHI AUTOMOTIVE SYSTEMS QUERETARO, S.A. DE C.V.",日立Astemo株式会社,Automotriz,Querétaro,2014,20.726896,-100.442388,1
+E1192,Empresa japonesa,"HITACHI AUTOMOTIVE SYSTEMS SAN JUAN DEL RIO, S.A. DE C.V.",日立ASTEMO株式会社,Automotriz,Querétaro,,20.385134969325154,-99.99247024539878,1
+E1193,Empresa japonesa,"HC-QUERETARO, S.A. DE C.V.",日立製作所,Automotriz,Querétaro,1994,20.57855185185185,-100.28946666666668,1
+E1194,Empresa japonesa,F&P MFG DE MEXICO S.A. DE C.V.,エフテック,Automotriz,Querétaro,2001,20.60197,-101.44354,1
+E1195,Empresa japonesa,"HARADA INDUSTRIES (MEXICO), S.A. DE C.V.",原田工業株式会社,Automotriz,Querétaro,1988,20.40282,-99.99461833333334,1
+E1197,Empresa japonesa,"KAMIGUMI MEXICO, S.A. DE C.V.",株式会社 上組,Logística y transporte,Querétaro,2015,20.57855185185185,-100.28946666666668,1
+E1198,Empresa japonesa,"MARUWA RELO AGENCY, S.A. DE C.V.",マルワリロエージェンシー,Construcción e inmobiliario,Querétaro,2015,20.6483,-100.3755,1
+E1199,Empresa japonesa,"BASHAM, RINGE Y CORREA, S.C.",アンダーソン・毛利・友常法律事務所,Servicios profesionales,Querétaro,1912,20.600366666666662,-100.37038333333334,1
+E1200,Empresa japonesa,"F.E.G. DE QUERETARO, S.A. DE C.V.",株式会社エフテック,Automotriz,Querétaro,2012,20.726896,-100.442388,1
+E1201,Empresa japonesa,"DJK GLOBAL MEXICO, S.A. DE C.V.",第一実業株式会社,Manufactura,Querétaro,1995,20.7052,-100.45050625,1
+E1202,Empresa japonesa,"AEG A1, S.A. DE C.V.",アキヤマエンジニアリング株式会社,Automotriz,Querétaro,2003,20.43272,-99.98648,1
+E1203,Empresa japonesa,"CIMAQ, S.A. DE C.V.",,Logística y transporte,Querétaro,2004,20.643065909090907,-100.39123409090912,1
+E1204,Empresa japonesa,MILAT S.A. DE C.V.,FÁBRICA DE CALZADO SIN NOMBRE,Textil,Querétaro,2014,20.5286275,-100.4242725,1
+E1205,Empresa japonesa,"MMC METAL DE MEXICO, S.A. DE C.V.",三菱マテリアル電子材料事業,Logística y transporte,Querétaro,1995,20.57855185185185,-100.28946666666668,1
+E1206,Empresa japonesa,"NACHI MEXICANA, S.A. DE C.V.",株式会社不二越,Manufactura,Querétaro,1982,20.59458571428572,-100.16778571428571,1
+E1207,Empresa japonesa,"NACHI TECHNOLOGY MEXICO, S.A. DE C.V.",株式会社不二越,Manufactura,Querétaro,2016,20.59458571428572,-100.16778571428571,1
+E1208,Empresa japonesa,"NADEX MEXICANA, S.A. DE C.V.",株式会社ナ・デックス,Manufactura,Querétaro,2013,20.673179171597635,-100.42376792899408,1
+E1209,Empresa japonesa,"NAKAMURA SHINWA ELECTRONICA MEXICANA, S.A. DE C.V.",中村電機工業株式会社,Automotriz,Querétaro,2018,20.637675677339903,-100.45221323891626,1
+E1210,Empresa japonesa,NEATON AUTO MEXICANAM S.A. DE C.V.,日本プラスト株式会社,Automotriz,Querétaro,2010,20.655012711864405,-100.27210508474576,1
+E1211,Empresa japonesa,NH INABATA S. DE R.L DE C.V.,"日本ホイスト株式会社""",Electrónica,Querétaro,2008,20.673179171597635,-100.42376792899408,1
+E1212,Empresa japonesa,"OXFORD WIRE & CABLE DE MEXICO, S.A. DE C.V.",ハヤカワ電線工業株式会社,Electrónica,Querétaro,2016,20.726896,-100.442388,1
+E1213,Empresa japonesa,"PATLITE MEXICO, S.A. DE C.V.",株式会社パトライト,Comercio,Querétaro,2019,20.720963636363635,-100.41900454545454,1
+E1214,Empresa japonesa,"POLYPLASTICS MARKETING MEXICO, S.A. DE C.V.",ポリプラスチックス株式会社,Manufactura,Querétaro,2013,20.673179171597635,-100.42376792899408,1
+E1215,Empresa japonesa,"RYOSHO MEXICO, S.A. DE C.V.",株式会社RYODEN,Electrónica,Querétaro,2016,20.720963636363635,-100.41900454545454,1
+E1216,Empresa japonesa,"SAKUMATOKUSHUKO, S. DE R.L. DE C.V.",佐久間特殊鋼株式会社,Automotriz,Querétaro,2020,20.720963636363635,-100.41900454545454,1
+E1217,Empresa japonesa,SANCHEZ DEVANNY ESEVERRI S.C.,アドバイジング・パ-トナー 日系企業サービス,Servicios profesionales,Querétaro,2014,20.7052,-100.45050625,1
+E1218,Empresa japonesa,"SANKYO MEXICANA, S.A. DE C.V.",三協精機工業株式会社,Manufactura,Querétaro,2016,20.55337727272727,-100.40420454545456,1
+E1219,Empresa japonesa,"SANSHO MEXICANA, S.A. DE C.V.",三晶株式会社,Automotriz,Querétaro,2012,20.726896,-100.442388,1
+E1220,Empresa japonesa,"SANWA ELECTRONICS MEXICO, S.A. DE C.V.",サンワサプライ株式会社,Automotriz,Querétaro,2015,20.5881,-100.3881,1
+E1221,Empresa japonesa,"SERVILAMINA SUMMIT MEXICANA, S.A. DE C.V.",住友商事グローバルメタルズ株式会社,Manufactura,Querétaro,2014,20.5881,-100.3881,1
+E1222,Empresa japonesa,"SHIMANO BIKE & FISHING MEXICO, S.A. DE C.V.",株式会社シマノ,Manufactura,Querétaro,2020,20.57855185185185,-100.28946666666668,1
+E1223,Empresa japonesa,"SHINWA ENGINEERING, S.A. DE C.V.",株式会社進和,Manufactura,Querétaro,2017,20.57855185185185,-100.28946666666668,1
+E1224,Empresa japonesa,"SHMM SERVICIOS, S.A. DE C.V.",住友商事グローバルメタルズ株式会社,Servicios profesionales,Querétaro,2019,20.673179171597635,-100.42376792899408,1
+E1225,Empresa japonesa,"S-MEX, S.A. DE C.V.",清水工業株式会社,Automotriz,Querétaro,1998,20.57855185185185,-100.28946666666668,1
+E1226,Empresa japonesa,"SSM SERVICIOS, S.A. DE C.V.",住友商事グローバルメタルズ株式会社,Manufactura,Querétaro,,20.54425,-100.41855,1
+E1227,Empresa japonesa,"STAR CASTING MEXICANA, S.A. DE C.V.",株式会社星ダイカスト,Manufactura,Querétaro,2016,20.57855185185185,-100.28946666666668,1
+E1228,Empresa japonesa,"STARLITEMEXICO, S.A. DE C.V.",スターライト工業株式会社,Automotriz,Querétaro,2014,20.720963636363635,-100.41900454545454,1
+E1230,Empresa japonesa,"TAIKISHA DE MEXICO, S.A. DE C.V.",株式会社 大気社,Automotriz,Querétaro,1990,20.6483,-100.3755,1
+E1231,Empresa japonesa,"TAKASAGO ENGINEERING MEXICO, S.A. DE C.V.",高砂香料工業株式会社,Construcción e inmobiliario,Querétaro,2015,20.720963636363635,-100.41900454545454,1
+E1232,Empresa japonesa,TERADAI MEXICO S.A. DE C.V.,株式会社 テラダイ,Manufactura,Querétaro,2002,20.5242,-100.2386,1
+E1233,Empresa japonesa,"TGK MEXICO, S.A. DE C.V.",株式会社テージーケー,Manufactura,Querétaro,2016,20.386384375,-99.975146875,1
+E1234,Empresa japonesa,"TOKYO ZAIRYO MEXICO, S.A. DE C.V.",東京材料株式会社,Automotriz,Querétaro,2014,20.6483,-100.3755,1
+E1235,Empresa japonesa,"TOPRE AUTOPARTS MEXICO, S.A. DE C.V.",東プレ株式会社,Automotriz,Querétaro,2012,20.386384375,-99.975146875,1
+E1236,Empresa japonesa,"TORAY RESIN MEXICO, S.A. DE C.V.",東レ株式会社,Manufactura,Querétaro,2014,20.673179171597635,-100.42376792899408,1
+E1237,Empresa japonesa,"TOYO AUTOMOTIVE PARTS DE MEXICO, S.A. DE C.V.",TOYO TIRE株式会社,Automotriz,Querétaro,2013,20.57855185185185,-100.28946666666668,1
+E1238,Empresa japonesa,"TOYOBO MC MEXICO, S.A. DE C.V.",東洋紡株式会社,Manufactura,Querétaro,2014,20.6483,-100.3755,1
+E1240,Empresa japonesa,"YOKOHAMA TIRE MEXICO, S. DE R.L. DE C.V.",横浜ゴム株式会社,Automotriz,Querétaro,2013,20.6483,-100.3755,1
+E1241,Empresa japonesa,"CANCUN KANKO, S.A. DE C.V.",メキシコ観光,Servicios,Quintana Roo,1968,20.9908,-86.9392,1
+E1242,Empresa japonesa,"KENSUKE AND SONS, S.A. DE C.V.",Kensuke and Sons,Servicios,Quintana Roo,,18.5001,-88.302,1
+E1243,Empresa japonesa,"CALEFACCIÓN Y VENTILACIÓN DEL SURESTE, S.A. DE C.V.",ダイキン工業株式会社,Electrónica,Quintana Roo,1951,21.0542,-86.8486,1
+E1244,Empresa japonesa,"CYVSA CANCUN, S.A. DE C.V.",ダイキン工業株式会社,Electrónica,Quintana Roo,2000,21.0542,-86.8486,1
+E1245,Empresa japonesa,"KUMAMON, S.A. DE C.V.",株式会社 公文教育研究会,"Educación, asociaciones y gobierno",Quintana Roo,1995,20.9908,-86.9392,1
+E1247,Empresa japonesa,Exploradores Karis de México A.C.,No Apply,"Educación, asociaciones y gobierno",Quintana Roo,2016,20.9908,-86.9392,1
+E1248,Empresa japonesa,"NIPPON EXPRESS DE MEXICO, S.A. DE C.V. Cancun Office",日本通運,Logística y transporte,Quintana Roo,2015,20.9908,-86.9392,1
+E1249,Empresa japonesa,"KUJAKU, S.A. DE C.V.",西坂 拓馬,Textil,Quintana Roo,,20.6296,-87.07896666666666,1
+E1250,Empresa japonesa,AOYAMA KANZAI KABUSHIKI KAISHA,株式会社青山関西,Logística y transporte,Quintana Roo,,20.9908,-86.9392,1
+E1251,Empresa japonesa,"H.I.S. GIRAS INTERNACIONALES MEXICO, S.A. DE C.V.",株式会社エイチ・アイ・エス,Servicios,Quintana Roo,2020,20.9908,-86.9392,1
+E1252,Empresa japonesa,"PODER CIBERJAPON, S.A. DE C.V.",,Servicios,Quintana Roo,,20.9908,-86.9392,1
+E1253,Empresa japonesa,"MEXICO T.F. AGENCIA, S.A. DE C.V.",メキシコトラベルファクトリー,Servicios,Quintana Roo,1994,20.9908,-86.9392,1
+E1254,Empresa japonesa,"LOWE FAMILY, S.A. DE C.V.",Industrias Lowe,Automotriz,Quintana Roo,2015,18.5001,-88.302,1
+E1255,Empresa japonesa,"TORU, S.A. DE C.V.",No Apply,Química,Quintana Roo,,20.9908,-86.9392,1
+E1256,Empresa japonesa,"MACAVI ENTERPRISES, S.A. DE C.V.",マガビ,Manufactura,Quintana Roo,1978,20.6296,-87.07896666666666,1
+E1257,Empresa japonesa,"KAISENYA MARISCOS, S.A. DE C.V.",海鮮や,Servicios,Quintana Roo,2017,21.0878,-86.8471,1
+E1258,Empresa japonesa,"SCUBA SUNRISE , S.A DE C.V.",Marina Sunrise,Servicios,Quintana Roo,1992,20.9908,-86.9392,1
+E1259,Empresa japonesa,"SHIMOGAMO, S.A. DE C.V.",山本飲食店,Servicios,Quintana Roo,2010,20.9908,-86.9392,1
+E1260,Empresa japonesa,"Musashi Auto Parts Mexico, S.A. de C.V.",武蔵精密工業,Automotriz,San Luis Potosí,2014,22.118,-100.9241,1
+E1261,Empresa japonesa,MIDORI AUTO LEATHER MEXICANA S.A. DE C.V.,南条装備工業(株) 49% ミドリ安全(株) 51%,Automotriz,San Luis Potosí,2005,22.118,-100.9241,1
+E1262,Empresa japonesa,Proactiva Medio Ambiente Mexico S.A. de C.V,ヴェオリア・ジェネッツ株式会社,Energía,San Luis Potosí,2017,21.83732857142857,-100.96837142857144,1
+E1263,Empresa japonesa,Metal Technology S.A. de C.V. Mexico,金属技研株式会社,Minería y acero,San Luis Potosí,2019,21.93457,-100.88099,1
+E1264,Empresa japonesa,"SURTEC & SUZUKI TECHNOLOGY MEXICANA, S.A. DE C.V.",サーテックカリヤ,Automotriz,San Luis Potosí,2014,21.928,-100.8778,1
+E1265,Empresa japonesa,"OTSCON MEXICO MANUFACTURING, SA. de C.V.",大塚工機,Automotriz,San Luis Potosí,2011,22.118,-100.9241,1
+E1266,Empresa japonesa,Aunde Boshoku de Mexico S.A. de C.V.,アウンデ紡織株式会社,Automotriz,San Luis Potosí,2014,22.4113,-101.11,1
+E1267,Empresa japonesa,"TOPY FASTENERS MEXICO, S.A. DE C.V.",トピーファスナー,Automotriz,San Luis Potosí,2015,21.928,-100.8778,1
+E1269,Empresa japonesa,TAXAN MEXICO S.A. DE C.V.,加賀電子株式会社,Tecnología,San Luis Potosí,2017,21.928,-100.8778,1
+E1270,Empresa japonesa,"KAGA ELECTRONICS CO., LTD",加賀電子株式会社,Electrónica,San Luis Potosí,2016,21.9564115942029,-101.32564710144928,1
+E1271,Empresa japonesa,"MITSUMI AUTOMOTIVE DE MEXICO, S.A. DE C.V.",ミツミ電機株式会社,Automotriz,San Luis Potosí,2017,22.118,-100.9241,1
+E1272,Empresa japonesa,"NAX MFG, S.A. DE C.V.",ニチアス(株),Automotriz,San Luis Potosí,2012,22.138214285714287,-100.83333571428572,1
+E1273,Empresa japonesa,"Toyoda Gosei Automotive Sealing Mexico, S.A. de C.V.",豊田合成オートモーティブシーリングメキシコ(株),Automotriz,San Luis Potosí,2008,22.4113,-101.11,1
+E1274,Empresa japonesa,HANKYUU HANSHIN EXPRESS MEXICO,阪急阪神エクスプレス,Logística y transporte,San Luis Potosí,2013,22.118,-100.9241,1
+E1275,Empresa japonesa,"NIDEC POWERTRAIN SYSTEMS DE MEXICO, S.A. de C.V.",日本電産トーソク,Automotriz,San Luis Potosí,2014,22.138214285714287,-100.83333571428572,1
+E1276,Empresa japonesa,"Productora Nacional de Redes, S.A. de C.V.",桃井製網株式会社,Agroalimentos,San Luis Potosí,1980,22.1513,-100.9766,1
+E1277,Empresa japonesa,"SIIX MEXICO, S.A DE C.V.",シークス株式会社,Electrónica,San Luis Potosí,2013,22.138214285714287,-100.83333571428572,1
+E1278,Empresa japonesa,"SISTEMAS DE ARNESES K & S MEXICANA, S.A. DE C.V.",住友電装株式会社,Manufactura,San Luis Potosí,2005,23.641333333333336,-100.60596666666667,1
+E1279,Empresa japonesa,SURTECKARIYA MEXICO S.A.DE C.V..,サーテックカリヤ,Automotriz,San Luis Potosí,2014,21.928,-100.8778,1
+E1280,Empresa japonesa,"IBIDEN Mexico, S.A. de C.V.",イビデン株式会社,Minería y acero,San Luis Potosí,2013,21.928,-100.8778,1
+E1281,Empresa japonesa,YAMAZEN MEXICANA S.A DE C.V.,株式会社山善,Manufactura,San Luis Potosí,2013,22.118,-100.9241,1
+E1282,Empresa japonesa,"DOWA THERMOTECH MEXICO, S.A. DE C.V.",DOWAメタルテック,Manufactura,San Luis Potosí,2015,21.928,-100.8778,1
+E1283,Empresa japonesa,"SOJITZ MARUZEN LOGISTICS MEXICO, S.A. DE C.V.",双日株式会社,Logística y transporte,San Luis Potosí,2016,22.118,-100.9241,1
+E1285,Empresa japonesa,TECHNO STATE S.A. DE C.V.,テクノステート,Automotriz,San Luis Potosí,2013,22.118,-100.9241,1
+E1286,Empresa japonesa,"North American Lighting Mexico,S.A. de C.V.",(株)小糸製作所,Automotriz,San Luis Potosí,2012,22.138214285714287,-100.83333571428572,1
+E1287,Empresa japonesa,"ASAHI SHO-KO-SHA MEXICO, S.A. DE C.V.",株式会社 旭商工社,Automotriz,San Luis Potosí,2013,22.1346,-100.951,1
+E1288,Empresa japonesa,"Daikin Airconditioning Mexico, S. de R.L. de C.V.",ダイキン工業,Manufactura,San Luis Potosí,2013,19.3663,-99.1852,1
+E1289,Empresa japonesa,"NISSIN MANUFACTURA DE MEXICO, S.A. DE C.V.",日進製作所,Automotriz,San Luis Potosí,2012,22.138214285714287,-100.83333571428572,1
+E1290,Empresa japonesa,DAIEI STAMPING MEXICANA S.A.DE C.V,大栄製作所,Automotriz,San Luis Potosí,2009,22.138214285714287,-100.83333571428572,1
+E1291,Empresa japonesa,HIROTEC MEXICO S.A. de C.V.,日立,Automotriz,San Luis Potosí,2019,22.138214285714287,-100.83333571428572,1
+E1292,Empresa japonesa,"CENTRAL MOTOR WHEEL MEXICO, S.A DE C.V",中央精機(株),Automotriz,San Luis Potosí,2013,22.138214285714287,-100.83333571428572,1
+E1293,Empresa japonesa,NITTA MOORE MEXICO S. de R.L. de C.V.,株式会社MonotaRO 株式会社MonotaRO,Automotriz,San Luis Potosí,2007,22.09874243653172,-100.8727928945261,1
+E1294,Empresa japonesa,TSK MOLDING MEXICO SA.DEC.V.,株式会社テイエスケイ,Manufactura,San Luis Potosí,2012,22.118,-100.9241,1
+E1295,Empresa japonesa,"NIPPON EXPRESS DE MEXICO, S.A. DE C.V. San Luis Potosi Sales Branch",日本通運,Logística y transporte,San Luis Potosí,2015,22.118,-100.9241,1
+E1296,Empresa japonesa,"Vuteq Service Mexico, S.A.de C.V.",ビューテック,Automotriz,San Luis Potosí,2012,21.946,-100.8593,1
+E1297,Empresa japonesa,"SOKO SEIREN MEXICANA,S.A.DE C.V.",セーレン株式会社,Automotriz,San Luis Potosí,2013,21.928,-100.8778,1
+E1298,Empresa japonesa,EKK Eagle Industry Mexico S.A. de C.V.,イーグル工業,Manufactura,San Luis Potosí,2012,21.928,-100.8778,1
+E1299,Empresa japonesa,Kintetsu World Express,近鉄エクスプレス,Logística y transporte,San Luis Potosí,2013,22.2589,-100.9318,1
+E1300,Empresa japonesa,Aisan Autopartes Mexico S.A DE C.V.,愛三工業(株),Automotriz,San Luis Potosí,2013,22.138214285714287,-100.83333571428572,1
+E1301,Empresa japonesa,Toyota Tsusho Mexico,豊田通商(株),Automotriz,San Luis Potosí,2012,20.985475,-101.44512083333332,1
+E1303,Empresa japonesa,FNA MECHATRONICS MEXICO S.A. DE C.V.,日邦産業,Electrónica,San Luis Potosí,2014,21.928,-100.8778,1
+E1304,Empresa japonesa,"JTEKT AUTOMOTIVE MEXICO, S.A. de C.V.",(株)ジェイテクト,Automotriz,San Luis Potosí,2014,22.138214285714287,-100.83333571428572,1
+E1305,Empresa japonesa,"JTEKT MACHINE SYSTEMS MEXICO, S.A.DE C.V.",株式会社ジェイテクトマシンシステム,Automotriz,San Luis Potosí,2015,22.138214285714287,-100.83333571428572,1
+E1306,Empresa japonesa,"AP Technoglass de Mexico, S.A. de C.V..",AGC株式会社,Automotriz,San Luis Potosí,2016,22.21985553097345,-100.95588993362831,1
+E1307,Empresa japonesa,"NAKAMURA SHINWA ELECTRONICA MEXICANA, S.A. DE C.V.",中村電機工業株式会社,Automotriz,San Luis Potosí,2018,22.21985553097345,-100.95588993362831,1
+E1308,Empresa japonesa,"FCC AUTOMOTIVE PARTS DE MEXICO, S.A. DE C.V.",(株)エフ・シー・シー,Automotriz,San Luis Potosí,2013,21.928,-100.8778,1
+E1309,Empresa japonesa,"Consorcio Agroindustrias del Norte, S. A. P. I. de C. V.(親会社)/Nueva Agroindustrias del Norte, S. A. de C. V.",三井物産(株),Agroalimentos,Sinaloa,2018,24.7022,-107.3325,1
+E1310,Empresa japonesa,Centro de Innovación y Excelencia Nacional,株式会社 サカタのタネ,Agroalimentos,Sinaloa,2022,24.627968376068377,-107.33628827838828,1
+E1312,Empresa japonesa,"NANSA TRADE, S.A. DE C.V.",,Agroalimentos,Sinaloa,2011,24.7022,-107.3325,1
+E1313,Empresa japonesa,"HIKAM TECNOLOGIA DE SINALOA, S.A. DE C.V.",ひかむテック株式会社,Electrónica,Sinaloa,1988,25.843105405405403,-108.18106306306306,1
+E1314,Empresa japonesa,"NASMEX, S.A. DE C.V.",株式会社ナ・デックス,Manufactura,Sinaloa,1989,25.8015,-108.9838,1
+E1315,Empresa japonesa,"PANKO DE MEXICO, S.A. DE C.V.",共栄フ-ド株式会社,Servicios,Sinaloa,,23.36045,-106.39546666666666,1
+E1316,Empresa japonesa,"LOGICPRO, S.A.P.I. DE C.V.",三井物産(株),Logística y transporte,Sinaloa,2018,24.7022,-107.3325,1
+E1317,Empresa japonesa,"INDUSTRIAL FESCO, S.A. DE C.V.",FESCO Transport Groupの親会社,Automotriz,Sonora,1997,27.083066666666667,-109.41756666666669,1
+E1318,Empresa japonesa,"MTD CONSUMER PRODUCTS MEXICO, S.A. DE C.V.",株式会社 ディーエルディー,Agroalimentos,Sonora,1998,31.11538823529412,-111.00791176470588,1
+E1319,Empresa japonesa,"A.K. AMERICA, S.A. DE C.V.",AAK Miyoshi Japan CO. Ltd.,Electrónica,Sonora,2015,31.1844,-110.9678,1
+E1320,Empresa japonesa,"CORRALES DE ENGORDA SIGEN, S.A. DE C.V.",Cedasa Carnes Calidad Sonora,Logística y transporte,Sonora,1997,30.575525,-112.270375,1
+E1322,Empresa japonesa,"GYRODATA DE MEXICO REAL STATE, S.A. DE C.V.",シュルンベルジェ株式会社,Minería y acero,Tabasco,2010,18.062916666666663,-92.90566666666666,1
+E1323,Empresa japonesa,"ALCOM ELECTRONICOS DE MEXICO, S.A. DE C.V.",アルプスアルパイン株式会社,Electrónica,Tamaulipas,1992,25.977842857142857,-98.37694285714284,1
+E1324,Empresa japonesa,"ALPS DE MEXICO, S. DE R.L. DE C.V.",アルプスアルパイン株式会社,Electrónica,Tamaulipas,1993,25.977842857142857,-98.37694285714284,1
+E1325,Empresa japonesa,"CAITAC ALTAMIRA, S.A. DE C.V.",カイタックグルー王,Textil,Tamaulipas,2015,22.5211,-98.0128,1
+E1326,Empresa japonesa,"CAITAC SERVICIOS DE ALTAMIRA, S.A. DE C.V.",カイタックグルー王,Química,Tamaulipas,2015,22.5211,-98.0128,1
+E1327,Empresa japonesa,"MATSUSHITA BATTERY INDUSTRIAL DE MEXICO, S.A. DE C.V.",パナソニック株式会社,Automotriz,Tamaulipas,1996,26.1163,-98.3649,1
+E1328,Empresa japonesa,"MEXICO CARBON MANUFACTURING, S.A. DE C.V.",株式会社ブリヂストン,Automotriz,Tamaulipas,2014,22.46453409090909,-97.99654545454544,1
+E1329,Empresa japonesa,"NAFTEK, S.A. DE C.V.",ナフテック,Energía,Tamaulipas,,25.9931,-98.349,1
+E1330,Empresa japonesa,"PANASONIC AUTOMOTIVE SYSTEMS DE MEXICO, S.A. DE C.V.",パナソニックオートモーティブシステム株式会社,Automotriz,Tamaulipas,1995,25.9931,-98.349,1
+E1331,Empresa japonesa,"PANASONIC AUTOMOTIVE SYSTEMS REYNOSA MEXICO, S.A. DE C.V.",パナソニックオートモーティブシステム株式会社,Automotriz,Tamaulipas,1995,25.9931,-98.349,1
+E1332,Empresa japonesa,"PLANTA ALTAMIRA SPV, S. DE R.L. DE C.V.",ロイヤル ヴォパック)社,Minería y acero,Tamaulipas,2006,22.46453409090909,-97.99654545454544,1
+E1333,Empresa japonesa,"SPV RIO BRAVO IV, S. DE R.L. DE C.V.",三井物産株式会社,Minería y acero,Tamaulipas,2005,25.72258076923077,-97.84644903846151,1
+E1334,Empresa japonesa,"TKR DE MEXICO, S.A. DE C.V.",株式会社TKR,Electrónica,Tamaulipas,2019,26.297,-98.6929,1
+E1335,Empresa japonesa,"TOYODA GOSEI RUBBER MEXICO, S.A. DE C.V.",豊田合成ラバーメキシコ,Automotriz,Tamaulipas,2013,25.761557142857143,-97.60635714285716,1
+E1336,Empresa japonesa,"DENSO TEN MEXICO, S.A. DE C.V.",株式会社デンソー,Automotriz,Tamaulipas,1996,25.977842857142857,-98.37694285714284,1
+E1338,Empresa japonesa,"PROEXI INTERNATIONAL DEL PACIFICO, S.C.",,Logística y transporte,Tamaulipas,1994,27.451558995815898,-99.5988970711297,1
+E1339,Empresa japonesa,"MIKUNI MEXICANA, S.A. DE C.V.",株式会社ミクニ,Automotriz,Tamaulipas,1996,26.0571,-98.3778,1
+E1340,Empresa japonesa,"SEKAI TECHNOLOGY, S.A. DE C.V.",世界テックのロジー株式会社,Servicios,Tamaulipas,2006,25.9931,-98.349,1
+E1341,Empresa japonesa,"Reynosa Industrial Park II (SEKAI TECHNOLOGY, S.A. DE C.V.)",世界テックのロジー株式会社,Servicios,Tamaulipas,2024,25.93367643835617,-98.33936301369864,1
+E1342,Empresa japonesa,"ALPINE SALES OF MEXICO, S.A. DE C.V.",アルプスアルパイン株式会社,Electrónica,Tamaulipas,1993,25.977842857142857,-98.37694285714284,1
+E1343,Empresa japonesa,Tapex Mexicana S.A. de C.V.,豊田合成ラバーメキシコ,Sin clasificar,Tamaulipas,2021,25.724752688172043,-97.59339462365593,1
+E1344,Empresa japonesa,"SE BORDNETEZE-MEXICO, S.A. DE C.V.",住友電工株式会社,Automotriz,Tlaxcala,2007,19.22,-98.19935,1
+E1345,Empresa japonesa,"CONSORCIO DE SERVICIOS INTERNACIONALES, SAPI de CV.",,Automotriz,Veracruz,2019,19.1699,-96.28025,1
+E1346,Empresa japonesa,"CSI WORLDWIDE, S.A. PROMOTORA DE INVERSION DE C.V.",CSI Group,Automotriz,Veracruz,2011,18.0117,-94.5086,1
+E1347,Empresa japonesa,"ELECTRICIDAD AGUILA DE TUXPAN, S. DE R.L. DE C.V.",Comision Federal de Electricidad,Energía,Veracruz,1999,19.1828123015873,-96.2087376984127,1
+E1348,Empresa japonesa,"ELECTRICIDAD SOL DE TUXPAN, S. DE R.L. DE C.V.",キューデン・インターナショナルと三菱商事,Energía,Veracruz,2006,19.1828123015873,-96.2087376984127,1
+E1349,Empresa japonesa,"GRUPO TOKIO, S.A. DE C.V.",,Comercio,Veracruz,1980,19.181,-96.1429,1
+E1350,Empresa japonesa,"INSTITUTO DE BIOTECNOLOGIA Y MEDIO AMBIENTE, S.C.",,"Educación, asociaciones y gobierno",Veracruz,2014,19.5295,-96.8934,1
+E1351,Empresa japonesa,"ABE YAMA MEXICO, S.A. DE C.V.",阿部山メキシコ,Agroalimentos,Yucatán,,20.95873333333333,-89.68209999999999,1
+E1352,Empresa japonesa,"AES MERIDA III, S. DE R.L. DE C.V.",双日株式会社,Energía,Yucatán,2000,20.8618,-89.6404,1
+E1353,Empresa japonesa,"COMPAÑIA DE GENERACION VALLADOLID, S. DE R.L. DE C.V.",三井物産株式会社,Energía,Yucatán,2006,20.965850000000003,-89.606875,1
+E1354,Empresa japonesa,"HONDA SURESTE, S.A. DE C.V.",本田グル=プ,Automotriz,Yucatán,1985,20.96134380403458,-89.62602608069164,1
+E1355,Empresa japonesa,"COMEDOR JAPONÉS TAMASHOKUDO, S. DE R.L. DE C.V.",大衆食堂『たま食堂』,Servicios,Yucatán,2018,20.96134380403458,-89.62602608069164,1
+E1356,Empresa japonesa,"UCHIYAMA MANUFACTURING DE YUCATAN, S.A. DE C.V.",内山工業株式会社,Manufactura,Yucatán,2021,21.0465,-89.7602,1
+E1357,Empresa japonesa,Valladolid III Combined Cycle,三井物産株式会社 と 株式会社JERA,Energía,Yucatán,2006,20.6636,-88.1838,1
+E1358,Empresa japonesa,COMEDOR JAPONÉS OKINI,大衆食堂[おーきに],Servicios,Yucatán,2021,20.96134380403458,-89.62602608069164,1
+E1359,Empresa japonesa,"YUSA AUTOPARTS MEXICO, S.A. DE C.V.",弊社は山下ゴム株式会社,Automotriz,Zacatecas,2010,22.75408,-102.49646,1
+E1360,Empresa japonesa,"KOIDE MEXICO, S.A. DE C.V.",小出鋼管株式会社,Manufactura,Zacatecas,2011,23.0098,-102.6511,1
+E1361,Empresa japonesa,"MURAKAMI MANUFACTURING MEXICO, S.A. DE C.V.",株式会社 村上開明堂,Automotriz,Zacatecas,2014,22.8443,-102.62306,1
+E1362,Empresa japonesa,Toyotsu Smelting Technology Mexico S.A. de C.V.,豊田通商株式会社,Manufactura,Zacatecas,2014,22.79705,-102.4442375,1
+E1363,Empresa japonesa,"GRUPO JEST, S.A. DE C.V.",豊田合成株式会社,Textil,Zacatecas,2015,22.79705,-102.4442375,1
+E1364,Empresa japonesa,"NAGAKURA ENGINEERING WORKS MEXICO, S.A. DE C.V.",株式会社長倉作所,Automotriz,Zacatecas,2015,22.995,-102.6651,1
+E1365,Empresa japonesa,"SUZUE LOGISTICS MEXICO, S.A. DE C.V.",鈴江コーポレーション株式会社,Logística y transporte,Zacatecas,2015,22.73805,-102.6115,1
+E1366,Empresa japonesa,"MITRE CALERA SOLAR, S. DE R.L. DE C.V.",三井物産株式会社,Energía,Zacatecas,2017,19.4451,-99.1461,1
+E1367,Empresa japonesa,"AHRESTY MEXICANA, S.A. DE C.V.",株式会社 アーレスティ,Automotriz,Zacatecas,2006,22.79705,-102.4442375,1
+E1368,Empresa japonesa,Konoike México,,Logística y transporte,Guanajuato,2021,20.985475,-101.44512083333332,1
+E1369,Empresa japonesa,"Suzuyo México, S. de R.L. de C.V.",,Logística y transporte,Guanajuato,2024,20.985475,-101.44512083333332,1
+E1370,Empresa japonesa,Kanematsu Mexico S. de R.L. de C.V.,Kanematsu Corporation,Comercio,Guanajuato,2014,20.985475,-101.44512083333332,1
+E1371,Empresa japonesa,PEC de México,,Automotriz,Guanajuato,2014,20.985475,-101.44512083333332,1
+E1372,Empresa japonesa,CHQ Wire México,,Automotriz,Guanajuato,2021,20.985475,-101.44512083333332,1
+E1373,Empresa japonesa,IKPC-MX,,Automotriz,Guanajuato,2012,20.985475,-101.44512083333332,1
+E1374,Empresa japonesa,MCS Mexicana,,Automotriz,Guanajuato,2013,20.985475,-101.44512083333332,1
+E1375,Empresa japonesa,NPAMX,,Automotriz,Guanajuato,2014,20.985475,-101.44512083333332,1
+E1376,Empresa japonesa,SAMU México,,Automotriz,Guanajuato,2019,20.985475,-101.44512083333332,1
+E1377,Empresa japonesa,ATECS Insert Molding México,ATECS / Nagase & Co. (JV),Automotriz,Guanajuato,,21.008870361445787,-101.26424120481929,1
+P1,Planta armadora,Nissan Aguascalientes A1,Nissan,Planta armadora,Aguascalientes,1992,21.817,-102.283,8
+P2,Planta armadora,Nissan Aguascalientes A2,Nissan,Planta armadora,Aguascalientes,2013,21.756,-102.262,8
+P3,Planta armadora,Nissan COMPAS (con Mercedes-Benz),Nissan,Planta armadora,Aguascalientes,2017,21.737,-102.29,8
+P4,Planta armadora,Nissan CIVAC,Nissan,Planta armadora,Morelos,1966,18.888,-99.168,8
+P5,Planta armadora,Toyota TMMBC,Toyota,Planta armadora,Baja California,2004,32.551,-116.585,8
+P6,Planta armadora,Toyota TMMGT,Toyota,Planta armadora,Guanajuato,2019,20.553,-100.687,8
+P7,Planta armadora,Honda Celaya,Honda,Planta armadora,Guanajuato,2014,20.523,-100.878,8
+P8,Planta armadora,Honda El Salto,Honda,Planta armadora,Jalisco,1995,20.519,-103.181,8
+P9,Planta armadora,Mazda Salamanca (MMVO),Mazda,Planta armadora,Guanajuato,2014,20.572,-101.197,8
