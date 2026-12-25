@@ -1,0 +1,19 @@
+# Never publish: private network layer, raw inputs, third-party reports
+Private/
+Raw/
+*.pbix
+*PRIVATE*
+Processed/ied_se/
+Processed/cluster_industrial/
+Processed/japanese_companies_mx.csv
+Processed/japanese_companies_mx_geo.csv
+Dashboards/PowerBI/fact_inversion_anunciada.csv
+Dashboards/PowerBI/fact_anunciado_estado.csv
+Dashboards/mapa_empresas_japonesas.html
+# Python / OS
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+# PDF export: kept local until all map visuals render in the export
+Dashboards/*.pdf
